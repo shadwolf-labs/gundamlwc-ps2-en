@@ -1,0 +1,105 @@
+// ste: Steiner Hardie
+ste00: All right! Beginning the mission!
+ste01: There!
+ste02: Too slow!
+ste03: You've left an opening!
+ste04: That's three!
+ste05: Kh! Not bad!
+ste06: The armor... That's a nuisance.
+ste07: Damage like this is no problem.
+ste08: So the enemy's desperate, too!
+ste09: Ugh! Not yet!
+ste10: Just one more step! I can't die yet!
+ste11: Has the mission... failed?!
+ste12: How unsightly of me.
+ste13: Enemy machine sighted! Right on schedule!
+ste14: All right! Enemy machine in range!
+ste15: You'll pay for that.
+ste16: I'll avenge you!
+ste17: Got one. Now for the leader's machine!
+ste18: Did that take care of one? That leaves...
+ste19: Mission complete. Returning to base!
+ste20: So it's settled, somehow. Pull out!
+ste22: I won't let you!
+ste23: I'll make use of this!
+ste24: How's this?
+ste25: A Gundam for Newtypes, eh? This is for Andy!
+// top: Topp
+top00: I didn't mean to fight, but it looks like I can't avoid it.
+top01: Go down!
+top02: There!
+top04: Got you!!
+top05: What? A direct hit!
+top06: My armor! Damn you!
+top07: Kh, I can't let my guard down.
+top09: Looks like I've run into one hell of an enemy.
+top10: Looks like they're completely serious.
+top11: In a place... like this...!!
+top12: How can this be!
+top13: Enemies? Come and get me!
+top14: Enemy mobile suit sighted!
+top15: Pull yourself together!
+top16: Looks like they don't mean to let us get away.
+top17: Hey, where's the leader's machine?
+top18: Small fry should stay out of this!
+top19: Got it? No point staying here. We're getting out!
+top20: I'm not so feeble that you can beat me!
+top21: Hmph! Amateur!
+top22: Go down!
+top23: I'm putting an end to this!
+top24: The finish!
+top25: Hah, I've run into a troublesome one.
+// vis: Visch Donahue, the Desert Lightning
+vis00: I have nothing left to protect, and no more doubts. Let's settle this!
+vis01: Too soft!
+vis02: You're open!
+vis03: You're mine!
+vis04: There! What's the matter?
+vis05: Not yet!
+vis06: It took my armor. Truly, my back is to the wall.
+vis07: Oh, so that's your move.
+vis08: You're as good as I thought!
+vis09: So you mean to fight to the very end.
+vis10: Kh, you do entertain me!
+vis11: Hmph. Has my devil's luck run out?
+vis12: To lose my own machine... I must be getting old.
+vis13: Found you!
+vis14: There is no opponent who can never be beaten!
+vis15: Well done.
+vis16: Kh, damn it. You'll pay for that!
+vis17: Only a fool loses his life in a hurry for glory!
+vis18: Hmph, your teamwork is weak.
+vis19: I thank God that I could fight you at the end!
+vis20: Remember the name of Visch Donahue, the Desert Lightning.
+vis21: Here I come!
+vis22: Hmph, that was a bad move!
+vis23: You did well. But...
+vis24: You can't dodge this blow!
+// you: Yuu Kajima
+you00: EXAM drives me onto the battlefield.
+you01: Take this!
+you02: There you are!
+you04: The finish!
+you06: Kh, my shield!
+you07: Not bad!
+you08: Kh, I can still fight!
+you09: What?!
+you10: Not yet!
+you11: Couldn't I handle this machine?
+you12: No choice! Ejecting!
+you13: Enemy machine sighted!
+you14: If I don't beat them, they'll beat me!
+you15: Tch, did they get you?!
+you16: Damn!
+you17: Enemy machine destroyed!
+you18: Enemy neutralized!
+you19: Mission complete!
+you20: Where is the next battlefield?
+you21: Here I go!
+you23: Pierce through!
+you24: You're open!
+you25: Did the two EXAMs call out to each other?
+you26: EXAM is resonating... Is the enemy a Newtype?!
+you27: EXAM System, stand by!
+leo05: Damn it!
+sir04: Why, you!

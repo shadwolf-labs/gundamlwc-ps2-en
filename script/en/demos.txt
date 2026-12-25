@@ -1,0 +1,74 @@
+// radio lines in the recorded battles: found by matching the clips' sound (work/xmatch.py), same English as the clip
+# demo01
+4.88-7.71 This is Larry. Enemy in sight.
+20.65-22.59 How's this!
+23.15-29.10 You Zeon bastards, don't think all Federation mobile suit pilots are amateurs!
+29.10-34.41 Heh heh, Ensign Larry, it's times like this when you mustn't rush.
+34.41-37.70 Kh! You got me good!
+40.46-41.99 At this distance...!
+41.99-44.60 Enemy machine destroyed! Now, who's next?!
+44.60-47.99 Kh, what a warm welcome...
+50.24-54.86 Enemy units approaching. This city is already deserted,
+54.86-60.43 so don't worry about damage to the buildings and use them as shields.
+60.43-62.16 The end!
+80.03-83.11 Not yet! I can still do it!
+83.93-87.66 This is Anish! I'm out. Take care of the rest!
+87.66-91.60 Anish's damage is increasing. It's dangerous.
+91.60-95.01 Pathetic, Anish. Well, get some rest.
+95.10-97.74 Tch! Defense is down!
+97.74-100.62 Kh, not yet!
+100.73-103.72 Veterans, every one of them.
+109.86-110.86 I'll show you!
+110.86-112.70 Still more coming?
+112.72-115.20 This is Larry. Enemy in sight.
+128.73-132.74 Commander, you're taking more hits. Be careful!
+139.38-141.05 At this distance...!
+# demo02
+0.10-2.90 Charge in and destroy the Big Tray.
+3.50-8.90 Its firepower is concentrated at the front, so try to get to its side or rear.
+21.89-24.55 This is Jake. Enemy machine sighted!
+32.92-35.44 Lucky shots are scary.
+41.13-44.82 This is Garsky. Got one. Next is...
+44.82-47.83 This is Garsky! Enemy machine sighted!
+50.28-51.58 There!!
+54.32-57.50 Take this! Jake Attack!
+62.49-65.26 Impossible... Me, of all people...
+65.26-67.76 Even the Big Tray can't take much more. One last push.
+67.76-71.20 Attack target confirmed destroyed. You did it!
+71.20-74.14 This is Garsky! Enemy machine sighted!
+74.14-78.38 Commander, the mission is complete. From now on you're permitted
+78.38-82.28 to leave the combat area. Please don't push yourself too hard.
+82.28-85.16 This is Garsky! Enemy machine sighted!
+85.16-87.20 Boss! Enemies!
+90.78-95.28 Good grief, they don't know when to give up.
+95.28-99.02 Still, they're just a bunch of amateurs.
+101.72-104.20 This is Jake. Enemy machine sighted!
+119.77-121.51 Too soft! Too soft!
+124.83-128.60 This is Garsky. Got one. Next is...
+# demo03
+1.21-4.12 There they are! Commander, enemies!
+4.20-6.82 All units, V Formation.
+6.84-9.40 Larry, moving up to the right front!
+10.84-12.43 At this distance...!
+12.43-15.21 Anish, watching the left front!
+25.15-26.63 At this distance...!
+26.63-28.21 At this distance...!
+28.21-31.12 There they are! Commander, enemies!
+36.24-38.96 Will this do it?!
+44.07-50.03 You Zeon bastards, don't think all Federation mobile suit pilots are amateurs!
+50.03-55.38 Heh heh, Ensign Larry, it's times like this when you mustn't rush.
+55.38-58.38 Oh! The enemy's desperate, too!
+58.38-61.22 Anish's machine is damaged!
+74.61-77.88 Enemy reinforcements confirmed! Be careful!
+# demo04
+33.22-36.07 Attack target spotted! Stay focused!
+36.07-38.33 Boss! Enemies!
+39.75-41.02 You're mine!
+41.02-42.44 You're mine!
+42.44-43.61 Take this!
+43.61-45.87 Boss! Enemies!
+52.98-57.70 Shall we teach the Federation boys what real mobile suit combat is?
+57.70-61.60 They're lucky to get lessons from us.
+62.73-64.69 That ought to be the end!
+75.30-79.14 This is Garsky. Got one. Next is...
+79.67-81.74 Can you dodge this?!

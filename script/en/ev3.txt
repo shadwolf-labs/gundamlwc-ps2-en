@@ -1,0 +1,249 @@
+// hya: Hayato Kobayashi
+hya00: Kai's doing it all alone, right? I can do it, too!
+hya01: P-please hit!
+hya03: How about this!
+hya05: Whoa! My balance...
+hya06: Whoa! M-my armor!
+hya07: Damn it! I won't lose over something like this!
+hya08: With this much damage I can still go on!
+hya09: Hold together! Please!
+hya10: They got me pretty badly, but I'll do it!
+hya11: Damn it! Move! Move!
+hya12: Damn it! I'm hit! Is this the end?!
+hya13: E-enemies! I've got no choice but to fight!
+hya14: There! The enemy!
+hya15: Damn, what should I do...
+hya16: You damned mobile suit! How dare you!
+hya17: Phew, enemy destroyed! Even I can do this much!
+hya18: Enemy destroyed!
+hya19: Did you see? If Amuro can do it, so can I!
+hya20: I-I did it! I beat an enemy!
+hya21: Now!
+hya22: Now's my chance! Go!
+hya23: I can do it! I can do it, too!
+hya24: Take this!!
+hya25: You Dom! You Dom!
+// jak: Jake Gunns
+jak00: For me, a mission like this is...
+jak01: Take this!
+jak02: You're mine!
+jak03: There!!
+jak04: I'll send you to the other side!
+jak05: Impossible... Me, of all people...
+jak06: Defense is down. That should make a fair handicap.
+jak07: You managed to hit me?
+jak08: Lucky shots are scary.
+jak09: Don't underestimate me!
+jak10: You're ten years too early to beat me!
+jak11: Kh, how humiliating. I'm abandoning my mobile suit.
+jak12: Impossible... E-ejecting...
+jak13: This is Jake. Enemy machine sighted!
+jak14: This is Jake. I found the enemy.
+jak15: Garsky! You damned Federation soldiers, you'll pay for that!
+jak16: Garsky, leave the rest to me.
+jak17: This is Jake. One machine dealt with.
+jak18: This is Jake. Enemy machine erased.
+jak19: This is Jake. One machine dealt with.
+jak20: This is Jake. Enemy machine erased.
+jak21: You're wide open!
+jak22: Take this! Jake Attack!
+jak23: I'll put you to sleep with my own hands!
+jak24: This is where we say goodbye.
+// kai: Kai Shiden
+kai00: Good grief. They call this a fighting force?
+kai01: There!
+kai02: Hit!
+kai04: You're not getting away!
+kai06: M-my armor... Is this mobile suit going to be all right?
+kai07: Damn! Not yet!
+kai08: What a klutz I am!
+kai09: Whoa! This may be a little bad.
+kai10: Oh no... It's not going to last...
+kai11: D-damn! I slipped up!
+kai12: Aagh! It's gonna blow!!
+kai14: Whoops, here they come, our enemies!
+kai15: Tch, so it's get them or be gotten!
+kai16: They got you? That was fast! Too fast!
+kai17: One order, coming right up! Okay, who's next?
+kai18: I did it! Serves you right!
+kai19: I-I did it! I destroyed the enemy!
+kai20: This is Kai! Guncannon! Enemy destroyed!
+kai21: E-even I can... Even I can!
+kai22: Here I go!
+kai23: I won't let you do as you please anymore!
+kai24: Don't you take me lightly!
+kai25: Miharu, I won't be sad anymore. I'll hit the enemy. Hard.
+// kar: Karen Joshua
+kar00: Let's see how good you are first. Go on, shoot away!
+kar01: Go!
+kar02: Damn it, hit!
+kar03: You won't get away!
+kar05: Ugh! What are you doing!
+kar06: My shield's gone. What a mess.
+kar07: Don't make me laugh. Is that all you've got?
+kar08: Kh, you're not taking me seriously, are you?
+kar09: It still moves. I'm grateful for what a mobile suit can take.
+kar10: Hmph, not bad at all.
+kar11: I've been made a fool of!
+kar12: Damn it!
+kar13: Enemy! Got you in sight!
+kar14: Here they come. Enemy mobile suit sighted!
+kar15: Damn, this one's going to be trouble.
+kar16: So that one was a cut above you!
+kar17: I'm telling you, you're just not good enough.
+kar18: Go and practice a little more.
+kar19: Ha! So it's finally settled!
+kar20: Phew, you really gave me a hard time.
+kar21: Come back when you're better!
+kar22: We're not on the same level!
+kar23: Damn you!
+kar24: You greenhorn!!
+kar25: Well, well. This one looks like it can fight.
+// kou: Kou Uraki
+kou00: I'm a pilot, too!
+kou01: All right!
+kou02: There!
+kou04: You're mine!
+kou06: M-my shield...
+kou07: I can't afford to lose!
+kou08: But I've got to do it!
+kou09: Damn it! I'm not going down that easily!
+kou10: Not yet!!
+kou11: The Core Fighter's... no good...
+kou13: Enemy machine sighted! Charging!
+kou14: This is Uraki. I've found the enemy!
+kou15: Ah, no!
+kou16: Damn it! Please be alive!
+kou17: Not this one either! Where's the real target?!
+kou18: I did it! Huh? No!
+kou19: Did I win? That's the Gundam for you.
+kou20: This battlefield... is hell!
+kou21: Take this!!!
+kou22: I won't let you do as you please!
+kou23: This will bring you down!
+kou24: How's that!!
+kou25: I knew it, it's the same Gundam type!
+// lay: White Dingo leader (Fang 1)
+lay00: I'll show you how a Federation MS pilot fights.
+lay01: There!
+lay02: Take this!
+lay04: I'll end it with this!
+lay05: Tch, damn!
+lay06: They got my shield? Then I'll win with mobility!
+lay07: This isn't someone I can take lightly.
+lay08: You're pretty good!
+lay09: This is nothing!
+lay10: Ugh, you got me good!
+lay11: This is Fang 1. Sorry! I'm ejecting!
+lay12: Kh, won't it work unless I rethink my tactics?!
+lay13: Enemy machine sighted!
+lay14: Fang 1, engaging!
+lay15: This happened with me around... I'm sorry.
+lay16: Our formation's broken! In that case...!
+lay17: The way I fight can't be wrong!
+lay18: You were out of luck.
+lay19: Fighting won't bring real peace of mind, but for now all we can do is fight.
+lay20: Sorry. Don't hold it against me.
+lay21: All right, now!
+lay22: There's such a thing as strategy!
+lay23: I can see all of you like that!
+lay24: This one blow will go right through you!
+// leo: White Dingo Fang 2
+leo00: All right, time to start my own battle. Going in!
+leo01: I'll hit you!
+leo02: You're mine!
+leo03: If it's close combat...!
+leo04: I just hope this is the end of it!
+leo06: Kh, my shield... I'm still all right, somehow.
+leo07: I only let my guard down a little.
+leo08: I'll have to be more careful than ever.
+leo09: It seems I've got no choice!
+leo10: It's frighteningly strong. But I can still go on!
+leo11: This is Fang 2! Unable to continue fighting!
+leo12: Looks like it'll be a long vacation.
+leo13: Enemy mobile suit sighted!
+leo14: Fang 2, ready for combat!
+leo15: Ugh, it can't be helped...
+leo16: And I thought we had the best team.
+leo17: You should do your job a little better.
+leo18: Enemy machine destroyed! Staying here on lookout!
+leo19: Hmph. As the army broadcast would put it: "After fierce fighting, a safe victory."
+leo20: In war, you sometimes have to make cruel choices.
+leo21: Not good! After them!
+leo22: Going in at full power!
+leo23: You're dangerous! I'll make sure you go down!
+leo24: If this hits, it's fatal!
+// mie: Mikhail Kaminsky (Cyclops Team)
+mie00: Come on, then! I'll teach you how to fight!
+mie01: Heh heh! You're mine!
+mie02: I'm itching to go!
+mie03: There!
+mie04: Hurry up and go to sleep.
+mie06: Hmph, did they get my armor?
+mie07: What?
+mie08: Heh heh heh. Is that supposed to be an attack?
+mie09: Ugh! That sobered me up!
+mie10: Not good! They'll give me hell when I get back!
+mie11: Oh no, maybe I had too much to drink.
+mie12: To think I'd mess up like this!
+mie13: Enemy sighted!
+mie14: In range! Come and get me!
+mie15: Hm? Ah, damn it!
+mie16: Th-this is bad!
+mie17: Now the credit's all mine.
+mie18: That was no challenge at all!
+mie19: That's what the Cyclops Team can do!
+mie20: Heh heh heh, mission complete.
+mie21: Here I come!
+mie22: Take this!
+mie23: I'll crush every last one of you!
+mie24: Hold still! It'll be over soon!
+mie25: You monster! I'll bust you up!
+// mik: White Dingo Fang 3
+mik00: You'll wear yourself out if you're so tense! Relax! Relax! Let's finish up quick and go home!
+mik01: You're mine!
+mik02: Got you!
+mik04: Come on! This one settles it!
+mik05: Kh! I blew it!
+mik06: Aagh! Defense is down! Somebody do something!
+mik07: Now I'll show you what I can really do!
+mik08: You're pretty good. Heh, I'm itching to go.
+mik09: There's no such thing as an easy job.
+mik10: You just don't know when to give up!
+mik11: This is no good! I'm ejecting!
+mik12: This is Fang 3! I blew it! Mission failed!
+mik13: This is Fang 3! I found the enemy!
+mik14: Right on the spot, face to face.
+mik15: Damn it! More work for me! Do I at least get a bonus?!
+mik16: Damn, I couldn't save you...
+mik17: All right! Target destroyed! Staying here on lookout!
+mik18: Enemy destroyed! That noisy one's quiet at last!
+mik19: I did it! For me, a mission like this is easy, easy!
+mik20: Phew, now I'm really tired. Let's go home!
+mik21: You left yourself wide open!
+mik22: Here I go, with all I've got!
+mik23: I've got to get them before they get me!
+mik24: There! Farewell fireworks for you!
+// nim: Nimbus Schterzen
+nim00: Let's settle which of us is the true knight!
+nim01: You don't know your place!
+nim02: Small fry!
+nim04: This is the end!
+nim05: Is it the difference in our machines?!
+nim06: Did they get my armor?! But still...
+nim07: I am a chosen knight. This is nothing!
+nim08: Ha ha ha ha! You can't bring me down with that!
+nim09: I will not lose to the likes of you!
+nim10: A direct hit? I took a direct hit?!
+nim11: Tch, so the difference in our machines shows!
+nim12: I am a knight. There's no way I could lose to one like you!
+nim13: Come to be my prey, have you?
+nim14: You're unlucky that I found you!
+nim15: Hmph, dead weight.
+nim16: Did they get you? No matter!
+nim17: Fool! This is your punishment!
+nim18: This is what happens when you come at me!
+nim19: Your mistake was challenging me!
+nim20: Regret it in the next world!
+nim21: You're in my way!
+nim22: This is the power of EXAM!

@@ -1,0 +1,151 @@
+tbz000: Leader's machine hit!
+tbz001: Commander! Damage is rising! Be careful!
+tbz002: Commander! Your machine won't last! Please eject!
+tbz003: Garsky is engaging the enemy!
+tbz004: Garsky's machine is heavily damaged...
+tbz005: Garsky's machine is wrecked! The pilot has ejected!
+tbz006: Jake is engaging the enemy!
+tbz007: Commander, Jake is in danger.
+tbz008: Jake's machine is wrecked! The pilot has ejected!
+tbz009: Commander, enemies have appeared.
+tbz010: Engaging the enemy! Good luck...
+tbz011: Operation complete. Splendid, Commander.
+tbz012: Operation complete.
+tbz013: All units, pulling out!
+tbz014: All units, pull out! Commander, I'm glad you're safe.
+tbz015: Commander, the target we're defending is under attack.
+tbz016: The defense target is in danger. Please step up your support.
+tbz017: Commander, the defense target... has been destroyed.
+tbz018: The defense target has left the combat area.
+tbz019: Attack target confirmed destroyed. You did it!
+tbz020: Attack target spotted! Stay focused!
+tbz021: Commander, the attack target is still intact. Keep at it.
+tbz022: The attack target is still intact. Keep at it...
+tbz023: Attack target lost!
+tbz024: I'm sorry, but the mission has failed.
+tbz025: All units, Arrow Formation!
+tbz026: All units, spread out!
+tbz027: Enemy reinforcements have appeared! Be on your guard!
+tbz028: Friendly units are requesting support.
+tbz029: Friendly units are fighting the enemy. Please support them.
+tbz030: Commander, the friendly units are nearly wiped out. We're the only ones left.
+tbz031: Commander, that's outside the combat area.
+tbz032: The leader's machine has left the combat area. Pulling out!
+tbz033: Oh no... You pushed yourself too hard...
+tbz034: Commander, the mission is complete. From now on you're permitted to leave the combat area. Please don't push yourself too hard.
+tbz035: Enemy strength is dropping. It looks like we can do it.
+tbz036: 15 minutes of operation time left.
+tbz037: 5 minutes of operation time left. Please hurry.
+tbz038: Operation time is up. I'm sorry, but we're leaving the front.
+tbz039: Be careful not to miss the Mideas as they pass. Let's shoot down as many as we can.
+tbz040: The target still seems to be hiding in this area. Find and destroy it before it gets away.
+tbz041: Charge in and destroy the Big Tray. Its firepower is concentrated at the front, so try to get to its side or rear.
+tbz042: Before the Gaws arrive, eliminate as many enemy units as you can, starting with those with the most firepower.
+tbz043: Our units have already passed. Now we only have to hold up the pursuing enemy for a set time. The city is deserted, so make good use of the buildings.
+tbz044: This is Jaburo, after all. Expect strong resistance, but clear away the enemy, find the entrance near the target and destroy it.
+tbz045: Before our drop units rush in, please destroy all the gun turrets and watch pillboxes in this area.
+tbz046: We've made it inside, at least. Next we have to find and destroy the armored hatch that leads to the next block.
+tbz047: Enemy units closing in fast. Defend the supplies and the Gallop, and wipe out the attackers.
+tbz048: The Zanzibar seems to be having trouble preparing for launch. Please keep the enemy from getting near.
+tbz049: We'll stay here as long as we can to buy time for the units pulling out. The enemy's numbers are overwhelming. Please fight cautiously. Take care.
+tbz050: Enemy units are already deployed. Please take back the Apsaras and protect it until friendly forces arrive.
+tbz051: Begin the assault. Destroy the Midea that seems to be carrying the target.
+tbz052: Wipe out the mobile suits defending the base and capture it. Please keep damage to the facilities low.
+tbz053: A white... mobile suit... Commander! It's the Gundam! Be careful!
+tbz054: The Gundam is destroyed! Amazing! You did it!
+tbz055: Commander, clear out the enemies around the Apsaras and make contact with it.
+tbz056: The Apsaras is secured. Commander, please defend it until the recovery unit arrives.
+tbz057: Aina... It's all right. Please leave it to us. Right, Commander?
+tbz058: The fighting is spreading around the Zanzibar. Please draw the enemy away.
+tbz059: So this is the Federation's war of numbers. We're in danger at this rate. Hold on!
+tbz060: The gun turrets seem to be taking heavy damage. Please support them.
+tbz061: The Magella Attacks in this sector have been wiped out. Our strength is down 10%.
+tbz062: The Gaws have entered the combat area. Please escort them.
+tbz063: A Gaw has been shot down!
+tbz064: The supplies are being destroyed. Please save at least one of them!
+tbz065: A high energy reading... It's going to explode! Be careful!
+tbz066: Oh no... Commander, it's terrible! The new mobile suit we were to attack is already running! Change of plan! Please destroy the new enemy mobile suit!
+tbz067: Ah, the Zanzibar can't launch... Oh no...
+tbz068: The Zanzibar has finished its launch preparations. Just a little more.
+# tbz069
+0 The Zanzibar has fired its boosters! We did it!
+4 "This is the Zanzibar. Thank you! We pray that you get out safely, too! Sieg Zeon!"
+tbz070: An unidentified enemy mobile suit is approaching. It's fast. It's just like... a Blue Reaper.
+tbz071: That's a Gundam-type mobile suit I've never seen before. Please be on your guard.
+tbz072: The enemy units in this sector have been destroyed. Now the Zanzibar can launch safely.
+tbz073: Commander, the container is empty.
+tbz074: This is Char Aznable of the Mad Angler Squadron. I'll support you!
+tbz075: Not bad. I wish I had a pilot as good as you among my own men.
+tbz076: I leave this place to you. I'm counting on you!
+tbz077: What's wrong? This shouldn't be the place where you die!
+tbz078: Oh, for my sake...
+tbz079: Oh no... Please be alive...
+tbz080: How long will this war go on...
+tbz081: This, too, is fate, isn't it...
+tbz082: There are a great many enemies. I can't put you in danger, too. Please leave. I will blow up the Apsaras.
+tbz083: I understand. But please don't push yourselves too hard.
+tbz084: Thank you so much. We didn't lose the precious machine or the test data. So this is how you fight.
+tbz085: Support unit, can you hear me? The Apsaras is hit!
+tbz086: This is the Apsaras. At this rate...
+tbz087: Ah, hurry! The Apsaras won't last any longer!
+tbz088: Boss, this is Garsky. Target detected. I'm sending you its position!
+tbz089: Phew! Commander, looks like the mission's a success!
+tbz090: Roger. I'll take the right rear.
+tbz091: All right, I'll spread out and go wild!
+tbz092: Shall we teach the Federation boys what real mobile suit combat is?
+tbz093: Commander, let's get this over with quickly!
+tbz094: Good grief, they don't know when to give up.
+tbz095: Ugh. Still more coming? They never learn.
+tbz096: Hey, hey, you still want more?
+tbz097: Argh! They just keep popping up, one after another!
+tbz098: So the Federation's been saving up all this time, huh?
+tbz099: Such numbers... Damn, this is nothing but brute force!
+tbz100: This is Jake. Target detected. Sending you its position.
+tbz101: Hmph, that was nothing much.
+tbz102: Got it. Jake, covering the left rear.
+tbz103: Roger. I'll do as I like, then.
+tbz104: They're lucky to get lessons from us.
+tbz105: Commander, don't you hold me back!
+tbz106: Still, they're just a bunch of amateurs.
+tbz107: It makes no difference how many small fry turn up.
+tbz108: These boys really never learn, do they, Garsky?
+tbz109: Even for me, this is tough. Commander, don't make the wrong decision.
+tbz110: True. But there is no victory for those without conviction.
+tbz111: One after another, you Federation scum!
+tbz112: Even the Big Tray can't take much more. One last push.
+tbz113: Commander, Colonel Norris of the Apsaras base has come to support us.
+tbz114: The Gaws are passing through the combat airspace. Please keep the enemy away from them.
+tbz115: It seems our air units will support us.
+tbz116: Friendly units approaching. They should enter the combat area in a few minutes.
+tbz117: Friendly units will reach the combat area in just a moment. Hold on!
+tbz118: You're the only one left, Commander!
+tbz119: Please get through this on your own!
+tbz120: A message from the Federation: the domed buildings seem to be nuclear storage. Please be careful.
+tbz121: The nuclear storage is taking more damage. If it explodes, we're done for, too. Be careful!
+tbz122: To get into Jaburo, we have no choice but to destroy this blast-proof armored hatch. Keep at it!
+tbz123: The armor is very strong, but it should only take a little more. Don't give up!
+tbz124: The mobile suits that came to intercept us in this sector seem to be wiped out. Now we only have to find and destroy the armored hatch.
+tbz125: The destruction of the gun turrets is going well.
+tbz126: The gun turrets in this sector have been cleared.
+tbz127: The destruction of the watch pillboxes is going well. Keep it up...
+tbz128: The watch pillboxes in this sector are wiped out!
+tbz129: Now all the watch pillboxes and gun turrets in this sector are wiped out. That should be the best possible support for the drop units' assault. Well done.
+tbz130: The mobile suits that came to intercept us in this sector seem to be wiped out. That should be enough support for the drop units.
+tbz131: The mobile suits in this sector seem to be wiped out. Now, if we can just destroy the armored hatch...
+tbz132: There's no sign of any more enemy mobile suits in this sector. That was a hard fight.
+tbz133: Ah! The Gallop has been destroyed! At least protect the supply containers that are left!
+tbz134: I'm sorry. All the supply containers have been destroyed.
+tbz135: Unit 1 is wrecked. The mission has failed.
+tbz136: Unit 2 is wrecked. The mission has failed.
+tbz137: The Big Tray is confirmed destroyed. Please withdraw when the time is right.
+tbz138: Withdrawal request confirmed. Both of you, please return to base. That was splendid.
+tbz139: The main attack target is the Big Tray. Please find and destroy it quickly.
+tbz140: I can't believe it. I never knew the two of you were this strong. I'm moved.
+tbz141: Please choose your mobile suits to suit this mission.
+tbz142: Mobile suit team, please sortie.
+tbz143: Mobile suit team, sortie! Commander, please take care.
+tbz144: I will register you as a Zeon mobile suit pilot.
+tbz145: Please choose the mission for your sortie.
+tbz146: All units, shift to V Formation.
+tbz147: Garsky, moving up to the right front!
+tbz148: Jake, moving to watch the left front.

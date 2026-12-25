@@ -1,0 +1,211 @@
+# bri_e00
+0 This mission is a diversion for Operation Odessa, the large-scale counteroffensive in Europe.
+7.2 Many units are now preparing to move out for the assembly points in Europe.
+13.2 When they start moving, diversions will be staged all over the world,
+18.2 so the enemy cannot work out our assembly points and targets.
+24.3 We will make a surprise attack on an enemy patrol unit in Canada.
+29.4 This is only a diversion, so you may leave the combat area after fighting for a set time.
+36 When to withdraw is up to you, Commander. Please consider your team's losses.
+# bri_e01
+0 A Big Tray-class land battleship due to take part in Operation Odessa
+4.6 is under repair at a supply base in the rear because of engine trouble.
+10.5 It is a sister ship of the Bataan, which carries General Revil.
+15.3 During Operation Odessa it will serve as a command relay point
+20.4 and as a double for the Bataan, so it is very important.
+25.4 But the main force stationed at the base has already left for Operation Odessa.
+31.8 If the enemy attacks, the remaining guards cannot protect the Big Tray alone.
+40 Your first objective is to protect the Big Tray.
+44 If enemy forces attack, wipe them out.
+# bri_e02
+0 We have learned the flight path of Gaw carriers loaded with vital supplies.
+5 They will pass over a point that the Kojima Battalion, investigating in Asia, believes to be a test site for a new enemy weapon.
+14.5 Your mission is to enter this point inside enemy-held territory,
+19 ambush the Gaw carriers and shoot them down.
+23.8 You may run into enemy mobile units, but your target is the Gaws.
+30 Once they are down you may withdraw, so please do not push yourself too hard.
+# bri_e03
+0 With the success of Operation Odessa, many of the defeated enemy units are moving to Asia.
+7 This mission is to lie in wait in a ruined city on their route
+11.4 and stop the enemy forces from joining up.
+16.6 The goal is to wipe out the enemy units themselves,
+20.6 so use buildings and other obstacles to avoid being hit
+24.8 and choose your tactics well against their greater numbers.
+# bri_e04
+0 In the mountain forests of Canada, a friendly recon unit met a large unidentified mobile weapon and suffered heavy losses.
+9.8 According to the pilots, it uses a special electromagnetic weapon that seems to be designed against mobile suits.
+17.9 Unfortunately, the machines that fought it were too badly damaged to give us detailed data.
+24.4 However, experts found signs that their outer armor was exposed to extreme heat of over 4,000 degrees.
+32.5 Our unit's purpose is to gather combat data with mobile suits.
+37.6 In keeping with that, your mission is to engage and destroy this weapon.
+44.6 You may withdraw once it is destroyed, but various other unidentified weapons have been sighted in this combat zone.
+55.4 If you encounter one, keep fighting and try to destroy it if you can, so we can gather data.
+# bri_e05
+0 One of our intelligence agents obtained secret Zeon information, and a friendly unit managed to pick the agent up.
+6.6 Pursued relentlessly by the enemy, they fled into the Himalayas, where we lost contact.
+14.8 Enemy units are still operating in the area, so we believe our people are alive.
+23.2 Your mission is to find this unit and help it leave the combat zone.
+# bri_e06
+0 The unit of Zeon's Red Comet has finally located Jaburo, the headquarters of the Federation Forces.
+10.3 A large force built around Gaw carriers appears to have already left California Base.
+19.2 Your mission is to defend the underground entrance of N Block from the expected enemy drop
+25 and to wipe out the mobile suits that land.
+# bri_e07
+0 We have almost finished sweeping up the mobile suits that landed in Zeon's drop on Jaburo,
+6.6 but some of the enemy seem to have broken into Jaburo itself.
+12.8 Your mission is to hold armored hatch E-22, which leads to the space dock and headquarters,
+19.4 and to wipe out the mobile suits that got in.
+24.6 If we get through this battle, the Federation's victory on Earth should be certain. Let's do our best!
+# bri_e08
+0 The military balance on Earth now leans completely toward the Federation.
+6.2 Most of the retreating Zeon remnants have given up on escaping to space
+11 and are preparing to hide in various places until they can strike back.
+16.4 Africa in particular has many underground facilities in old mines, and remnants are gathering there from all over.
+24.6 The base does not seem fully ready to take them in: supplies are kept in camouflaged tents set up outside,
+32 and inside a Gallop, a large land battleship that is probably the core of the force.
+38.4 The enemy will fight back, of course, but if we destroy the supplies, they can no longer sustain their units.
+47.8 You may withdraw once the objective is achieved, so please do not push yourself too hard.
+# bri_e09
+0 We have been ordered to join the operation to retake California Base, part of the sweep against Zeon.
+6.9 Our unit will take the space base away from the central area.
+13.2 A Zanzibar is being readied for launch on the large space catapult there.
+20.3 Since they are forcing a launch under such pressure, this Zanzibar may be carrying some vital cargo.
+30.2 The first objective of this mission is to stop the Zanzibar from launching.
+35.3 We want to stop it, not destroy it, so please destroy only its bridge.
+42.3 Do not attack the hull or the rear booster units. The whole area could be wiped out with it. Be very careful!
+# bri_e10
+0 The operation to retake California Base is finally in its last stage.
+4.2 This mission is simply to destroy enemy mobile suits in our assigned sector.
+11.5 California Base was also a mobile suit development base, so many powerful machines seem to remain there.
+19.7 We expect a severe battle of attrition for both sides. Please fight with caution.
+# bri_e11
+0 Intelligence has obtained the test schedule of a new Zeon weapon. The tests are now taking place in Asia.
+9.7 The 08th MS Team of the Kojima Battalion is the only unit that has fought it.
+15 They report a mobile weapon that can fly and is armed with powerful mega particle cannons.
+23.9 Your mission is to ambush it on its test flight route,
+28 destroy the flight unit on the underside, and capture it.
+34 If you judge that capture is impossible, attack the machine directly and shoot it down.
+# bri_e12
+0 A new mobile suit, developed in top secret for the final battle in space,
+5 will be sent up from a Federation shuttle base built on an iceberg in the Arctic Ocean.
+11.8 The base's defense force is inexperienced and is bound to have a hard fight if Zeon attacks.
+20.4 So we, with our combat experience, will stand guard as the key to the base's defense.
+27.6 This mission is a special order from the top. Please stay on your toes.
+# bri_e13
+0 Torrington Base, where the Federation tests mobile suits, is in Australia, the area hit worst by the colony drop.
+9 This is top secret, but the base seems to have a storage facility for nuclear weapons, which the Antarctic Treaty bans.
+18.4 Some of the Zeon units beaten at California Base have fled to Australia, so security has to be tightened.
+30.7 Your mission is to defend the facilities until the base guards have been reinforced.
+38.2 The enemy should not know what is stored there, so they may attack indiscriminately.
+44.3 If fighting breaks out, please be very careful that the facilities are not damaged.
+# bri_e14
+0 A Midea transport loaded with vital supplies has made a forced landing in the Gobi Desert due to engine trouble.
+7.4 Enemy units in the area have already started moving to get it.
+12.5 Your mission is to protect the Midea and intercept the attackers until its engine is repaired and it reaches safety.
+21.4 After the Midea has left, you may withdraw.
+24.5 Once either of you reaches the edge of the combat area, the withdrawal is approved and the mission ends.
+32.7 It is an extremely difficult mission, but if you two, the Federation's finest aces, work together, I believe you can do it.
+42.4 Please come back alive, both of you!
+# bri_e15
+0 You two will each lead a mobile suit platoon of three, with two wingmen, and fight a mock battle against each other.
+12.1 You will use Federation ground-type Gundams armed with machine guns.
+18 In battle, player 1's side is called the Blue Team and player 2's side the Red Team.
+26.3 As in normal combat, the markers show friends in blue and enemies in red.
+34 Red Team, please do not be misled by your team's name and take the blue markers for enemies.
+45 You win by destroying the enemy leader's machine,
+49.6 or by reaching a set number of points, scored by destroying enemy mobile suits and the mock targets on the field.
+60.7 The mock targets are painted in the team colors. Find and destroy those in the enemy's color.
+69.6 It pays to aim for mock targets and mobile suits worth many points.
+75.4 Now then, fight in a way that your friendship will survive the battle.
+# bri_z00
+0 We have picked up a formation of Midea transports that seem to be carrying vital Federation supplies.
+5.8 Your mission is to wait on their expected flight path and shoot them down.
+13.1 You may have to fight their escorts, but keep in mind that we want as many transports destroyed as possible.
+21.8 Once the Mideas have passed, withdraw at your own discretion, Commander.
+# bri_z01
+0 An enemy agent who stole our classified documents has joined a mobile unit sent to help them escape. They are now hiding in the Himalayas.
+9.7 Your mission is to find and wipe out this unit before it reaches enemy territory, so that nothing leaks out.
+18.7 You will be fighting on snowy mountains. Watch out for poor visibility and keep your mobile suit under control.
+# bri_z02
+0 In the mountains of Lithuania, our scouts have found a Federation supply base and a Big Tray-class land battleship waiting there.
+8.5 Our spy says General Revil will board one of this type when the Federation starts its major counteroffensive.
+18.1 There is no proof that this Big Tray is the real one, and the whole Federation is making suspicious moves,
+23.4 so we are told that no large force can be spared for the attack.
+28 Your mission is to attack the base with our team alone and destroy the Big Tray.
+33.1 You may withdraw once it is destroyed. Please judge by the situation.
+# bri_z03
+0 The Federation has spotted Gaw carriers that are transporting our precious supplies.
+6.3 The enemy is bold enough to deploy units for an ambush inside our own territory.
+12.9 Your mission is to attack the enemy along the flight path and protect the Gaws until they reach safety.
+20.2 Once the Gaws are safe, withdraw at your own discretion, Commander.
+# bri_z04
+0 After the defeat at Odessa, some of our retreating units are on their way to join us in Asia.
+6 But a Federation force is pursuing them relentlessly.
+10 We will hide in a ruined city in Asia and engage the Federation force when it rushes in after our units have passed.
+18 Your mission is to buy a set amount of time to cover their retreat.
+24.3 This will be real urban warfare. Make good use of obstacles and avoid being hit as much as you can.
+32.2 When withdrawal is permitted, choose your own moment to pull out, Commander.
+# bri_z05
+0 Captain Char of the Mad Angler Squadron has finally located the way into Jaburo,
+5 the Federation headquarters that our forces have long been searching for.
+10.2 To dispel the mood of defeat among our forces on Earth, a large-scale drop will be carried out.
+17.3 We will join the drop and find one of the entrances to the underground facilities.
+23 We will destroy it and secure a way in for the units behind us.
+# bri_z06
+0 Captain Char of the Mad Angler Squadron has finally located the way into Jaburo,
+5 the Federation headquarters that our forces have long been searching for.
+10 A force built around Gaw carriers will leave California Base, and mobile suits will make a large-scale drop.
+20.2 We will slip into enemy territory first, to make the drop as safe as we can.
+25 Before the drop units arrive, destroy the watch pillboxes and gun turrets in a set area.
+32 It is a race against time, so keep fighting with interceptors to a minimum and achieve the objective quickly.
+# bri_z07
+0 The attack on Jaburo, the Federation headquarters, is not going too well.
+5.4 To help the units that have entered the underground,
+8.6 we will go into the facility and destroy armored hatch E-22, which leads to the space dock.
+15 We expect strong resistance. To secure the advantage for the whole operation,
+20 clear out as many enemies in the block as you can before you destroy the armored hatch.
+# bri_z08
+0 The Federation has discovered one of the supply dumps we are preparing for the units that retreated to Africa.
+8.4 An old mine is being converted so that our units can hide there.
+12.6 Meanwhile the precious supplies sit above ground in camouflaged tents,
+17.2 and the Gallop, the unit's lifeline, is also parked in the open.
+21.8 The units to be taken in have not arrived yet, so there is no real defense force.
+27.3 Now that the enemy knows its location, the dump itself will have to be abandoned,
+33 but we cannot lose supplies meant for years in hiding.
+37 Your mission is to defend the Gallop and the supply containers in the camouflaged tents.
+# bri_z09
+0 At California Base, a Zanzibar, the last ship that will escape to space, is getting ready to launch.
+7 But the Federation started its operation to retake the base sooner than expected, and the base is now a battlefield.
+15.3 The Federation is throwing major forces at the central area, so we have none to spare to protect the Zanzibar.
+25.3 Your mission is to support the Zanzibar's launch.
+28.8 Always act first and intercept, so that as few enemies as possible get near the Zanzibar.
+# bri_z10
+0 California Base, Zeon's largest stronghold on Earth, is still under attack by the Federation.
+7.4 It is holding out somehow, but sadly its fall seems to be only a matter of time.
+14 To help the soldiers escaping from the base, we will act as decoys. Our mission is simply to destroy enemy mobile suits.
+22.9 Given the enemy's numbers, expect a severe battle of attrition. Use obstacles and fight as carefully as you can.
+33 It looks like this will be a long battle. Please, come back safely.
+# bri_z11
+0 The Apsaras, tested in Asia as a secret weapon for the attack on the Federation headquarters, Jaburo,
+7 was surprised by an enemy force during a test flight and made a forced landing. The units guarding it seem to have been wiped out.
+14.6 Your mission is to hurry to the crash point in the desert, recapture the Apsaras from the enemy,
+20.4 and protect it until the recovery unit arrives.
+# bri_z12
+0 We have found a Federation shuttle base on an iceberg in the Arctic Ocean.
+4.6 According to our spies, a brand-new mobile suit will be sent to space from here.
+11.4 We will wait for a Midea transport that seems to be carrying the cargo to reach this shuttle base, then attack.
+17.6 Destroy the Midea before the cargo is unloaded.
+21.5 The defense force will probably resist, but destroy the new mobile suit quickly and get out.
+# bri_z13
+0 In Australia, a Federation mobile suit test base has been discovered near the crater of the fallen colony.
+7.9 However, it is guarded a little too heavily for a mere test facility,
+12.8 so our superiors increasingly believe it is a disguised factory for new weapons.
+19.8 Our mission is to wipe out the defense force deployed at this base and capture it.
+27.5 An investigation team will go in afterwards, so please avoid damage to the base facilities as much as you can.
+# bri_z14
+0 In the Ahaggar Mountains of Africa, friendly units are surrounded by the Federation and in great danger.
+7 You two, among Zeon's finest aces, will strike the center of the enemy force
+12 and destroy its command post, a Big Tray-class land battleship.
+16 You may withdraw after that, but please also destroy as many enemy mobile suits as you can to support our units.
+24.9 Once the Big Tray is destroyed, the operation ends as soon as either of you touches the border of the combat area.
+35.2 If your machine is badly damaged and it seems hard to go on fighting, do not force yourself. Withdraw at once.
+42.6 It is a dangerous mission, but please join forces and do your best for the victory of Zeon.

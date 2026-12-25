@@ -1,0 +1,151 @@
+tbe000: Leader's machine hit. No effect on operation.
+tbe001: Commander, you're taking more hits. Be careful!
+tbe002: Commander! Your machine is at its limit! Please eject!
+tbe003: Larry is engaging the enemy!
+tbe004: Larry is in danger!
+tbe005: Larry's machine is wrecked! The pilot has ejected.
+tbe006: Anish's machine is damaged!
+tbe007: Anish's damage is increasing. It's dangerous.
+tbe008: Anish's machine is wrecked! The pilot seems to be safe.
+tbe009: Enemy machines have appeared!
+tbe010: Combat has begun. Good luck!
+tbe011: Mission accomplished! You did it, Commander!
+tbe012: Mission accomplished!
+tbe013: Thank you for your hard work. Please return to base.
+tbe014: Please return to base. Commander, I'm so glad you're safe.
+tbe015: Commander, the target we're defending is under enemy attack.
+tbe016: The defense target is taking more damage! It won't hold much longer!
+tbe017: Oh no! The defense target has been destroyed!
+tbe018: The defense target has safely left the combat area. "You saved us. Thank you!"
+tbe019: Attack target destroyed! You did it!
+tbe020: The attack target has appeared. Be on your guard!
+tbe021: Commander! The attack target is passing through the combat area. Please hurry!
+tbe022: The attack target is still intact. Keep at it!
+tbe023: The attack target has left the combat area.
+tbe024: Unfortunately, the mission has failed.
+tbe025: All units, Arrow Formation!
+tbe026: All units, spread out!
+tbe027: Enemy reinforcements confirmed! Be careful!
+tbe028: Friendly units are requesting support.
+tbe029: Friendly units are fighting the enemy! Please support them!
+tbe030: Commander, the friendly units are nearly wiped out. We'll have to manage on our own.
+tbe031: Commander! You're outside the combat area. Please come back!
+tbe032: The leader's machine has left the combat area! Withdrawing!
+tbe033: It seems we pushed too hard. We missed the right time to pull back.
+tbe034: Enemy recon plane shot down. That should reduce the enemy's ability to find us.
+tbe035: Mission complete. You are now permitted to withdraw from the combat area. The rest is up to you, Commander.
+tbe036: Enemy strength is dropping! Keep it up!
+tbe037: 15 minutes of operation time left.
+tbe038: 5 minutes of operation time left. Keep at it!
+tbe039: Operation time is up. Unfortunately, we have to pull out.
+tbe040: You've entered the combat area. Please be very careful.
+tbe041: Enemy units approaching. Prepare for combat. Don't let the enemy get near the Big Tray.
+tbe042: Enemy units are approaching. So far we see no sign of the Gaws. The rain makes it hard to see, so be careful.
+tbe043: Enemy units approaching. This city is already deserted, so don't worry about damage to the buildings and use them as shields.
+tbe044: You've entered the combat area. Please stay on your guard.
+tbe045: First, let's do everything we can to find the friendly machine. Visibility is poor, so be careful.
+tbe046: Enemy units approaching! Defend the entrance to the underground facility and intercept them!
+tbe047: Many enemies have broken in. Defend the armored hatch and wipe them out.
+tbe048: You've entered the combat area. Find the camouflaged supplies and destroy them.
+tbe049: We don't have much time. Head for the Zanzibar at once and destroy its bridge!
+tbe050: There still seem to be strong forces left at this base. Be cautious.
+tbe051: The target is large but seems to be very mobile. Make sure you bring it down.
+tbe052: Enemy units closing in fast! Please intercept!
+tbe053: Enemy mobile units approaching. Defend the nuclear storage and wipe out the enemy.
+tbe054: Unidentified mobile weapon approaching! I believe it's the target!
+tbe055: Commander, we've detected the defense target. I'm sending the data to your radar. Please make contact.
+# tbe056
+0 Defense target found!
+2 "Good to see you. The agent is safe with us,
+5 but this is the only machine left. Please guard us until we reach safety."
+11.5 Understood! Commander, please escort them until they leave the combat area.
+tbe057: The watch pillboxes are under attack. Please support them!
+tbe058: The pillboxes in this sector have been wiped out. The enemy is stronger than expected.
+tbe059: The gun turrets seem to be taking heavy damage. Please support them.
+tbe060: The gun turrets in this sector have been wiped out. Our firepower is reduced.
+tbe061: A Gaw has appeared! Be on your guard!
+tbe062: Gaw shot down! You did it!
+tbe063: New mobile suits have dropped from the Gaw.
+tbe064: It's going to explode! Don't get caught in it!
+tbe065: The new mobile suit Alex, which is to be sent to space, will join the interception. It's a precious machine, so please cover it.
+tbe066: The Zanzibar's launch has been stopped.
+tbe067: The Zanzibar is going to launch. Hurry and destroy the bridge!
+tbe068: Ah! The Zanzibar has fired its boosters! It can't be stopped anymore.
+tbe069: Unidentified enemy mobile suit approaching. That one machine has caused us heavy losses. Be careful!
+tbe070: A friendly prototype has sortied. The test pilot seems to have no combat experience, so please give support.
+tbe071: Begin combat! Good luck, everyone!
+tbe072: That's it! The Red Team wins!
+tbe073: Well done. The Blue Team wins!
+tbe074: That was a close match. This time it's a draw.
+tbe075: This is the Gundam of the White Base unit. I'll help you.
+tbe076: So the Federation has an ace pilot like you, too.
+tbe077: It seems the enemy got underground from another place. I'll head there, so please take care of things here!
+tbe078: This is Christina Mackenzie, test pilot of the new Gundam, the Alex. The Alex isn't in top form yet, so please support me.
+tbe079: Amazing. You really are used to combat.
+tbe080: Phew. I was worried because I'd never been in combat, but you saved me. Thank you.
+tbe081: I would rather not fight, if I could...
+tbe082: I don't want to shoot, but...
+tbe083: If you can, please surrender!
+tbe085: So you insist on fighting.
+tbe086: How reckless...
+tbe087: Ah, the plasma cylinder is falling!
+tbe088: Get away! Do you want to die?!
+tbe089: Commander, this is Larry. Target detected. Sending you its position!
+tbe090: All right, Commander, that seems to be the end of it.
+tbe091: Got it! Larry, taking the right rear!
+tbe092: Roger! Spreading out! Now I'll show what I can really do!
+tbe093: You Zeon bastards, don't think all Federation mobile suit pilots are amateurs!
+tbe094: All right! Shall we clean this up quickly?
+tbe095: Hey, hey! "Zeon has no soldiers left"? That was a lie!
+tbe096: Still more coming?
+tbe097: Damned Zeon, where did they have forces like these...
+tbe098: They're pretty stubborn.
+tbe099: Still more coming? You must be joking!
+tbe100: I wish they'd give it a rest.
+tbe101: This is Anish. Target found. Sending you its position!
+tbe102: Yes! And that's the end of that.
+tbe103: Roger. Leave the left rear to me.
+tbe104: This is Anish. Commander, please save me if I get into trouble.
+tbe105: Heh heh, Ensign Larry, it's times like this when you mustn't rush.
+tbe106: I'll do it! Of course I will!
+tbe107: Now, now, Ensign Larry. You'd better not speak ill of General Revil.
+tbe108: Good grief, I wish they'd let us rest a little.
+tbe109: Really. Commander, please don't miss the right time to pull back.
+tbe110: Commander, sometimes knowing when to pull back is what counts. Please.
+tbe111: They really just keep popping up like some kind of joke.
+tbe112: Still more? What is this, a one-day sale?
+tbe113: Don't attack the boosters, whatever you do! Aim for the bridge!
+tbe114: Avoid attacking the Zanzibar's hull. Destroy only the bridge.
+tbe115: The bridge will be silenced in a moment. Keep at it!
+tbe116: We've found a Gallop! That's an attack target, too! Please try to destroy it!
+tbe117: The Gallop is taking heavy damage. Just a little more!
+tbe118: Yes! The Gallop is silenced!
+tbe119: Supply container destroyed. Keep it up: find the rest and destroy them.
+tbe120: All the supply containers seem to be destroyed. You did it!
+tbe121: Unfortunately, your wingmen can no longer fight.
+tbe122: Stay calm! You can do it even on your own, Commander!
+tbe123: Time's up. Too bad. It's a draw.
+tbe124: 10 minutes left. It's a good match.
+tbe125: 5 minutes left. It's going to be a draw!
+tbe126: Unit 1 is wrecked. The mission has failed.
+tbe127: Unit 2 is wrecked. The mission has failed.
+tbe128: Heavy damage to the defense target! Please concentrate on protecting it.
+tbe129: Find the Midea that made the forced landing, and protect it until it's repaired and gets away. I believe you two can do it.
+tbe130: The Midea has left the combat area. Please withdraw when the time is right.
+tbe131: The Midea has taken off. Please escort it until it leaves the area.
+tbe132: The Midea is on the move! Don't let your guard down!
+tbe133: Withdrawal confirmed. Both of you, please pull out. That was splendid. Thank you for your hard work.
+tbe134: You've wiped out the enemy mobile suits. Amazing! I can't believe it!
+tbe135: The Blue Team takes the points! The Blue Team wins.
+tbe136: The Red Team has reached the required points! The Red Team wins!
+tbe137: Please choose your mobile suits with the mission in mind.
+tbe138: Mobile suit team, sortie. Please stay safe.
+tbe139: Mobile suit team, launch! Commander, please be back in time for dinner, okay?
+tbe140: I will register you as a Federation mobile suit pilot.
+tbe141: Now, please choose your mission.
+tbe142: All units, V Formation.
+tbe143: Larry, moving up to the right front!
+tbe144: Anish, watching the left front!
+tbe145: They're trying to pass as unidentified? Dirty tricks from the Federation...
+# tbe146
+=tbe043

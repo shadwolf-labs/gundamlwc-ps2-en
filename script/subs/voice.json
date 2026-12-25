@@ -1,0 +1,9132 @@
+{
+"bri_e00": [
+[
+0.0,
+7.2,
+"This mission is a diversion for Operation Odessa, the large-scale counteroffensive in Europe."
+],
+[
+7.2,
+13.2,
+"Many units are now preparing to move out for the assembly points in Europe."
+],
+[
+13.2,
+18.2,
+"When they start moving, diversions will be staged all over the world,"
+],
+[
+18.2,
+24.3,
+"so the enemy cannot work out our assembly points and targets."
+],
+[
+24.3,
+29.4,
+"We will make a surprise attack on an enemy patrol unit in Canada."
+],
+[
+29.4,
+36.0,
+"This is only a diversion, so you may leave the combat area after fighting for a set time."
+],
+[
+36.0,
+42.77,
+"When to withdraw is up to you, Commander. Please consider your team's losses."
+]
+],
+"bri_e01": [
+[
+0.0,
+4.6,
+"A Big Tray-class land battleship due to take part in Operation Odessa"
+],
+[
+4.6,
+10.5,
+"is under repair at a supply base in the rear because of engine trouble."
+],
+[
+10.5,
+15.3,
+"It is a sister ship of the Bataan, which carries General Revil."
+],
+[
+15.3,
+20.4,
+"During Operation Odessa it will serve as a command relay point"
+],
+[
+20.4,
+25.4,
+"and as a double for the Bataan, so it is very important."
+],
+[
+25.4,
+31.8,
+"But the main force stationed at the base has already left for Operation Odessa."
+],
+[
+31.8,
+40.0,
+"If the enemy attacks, the remaining guards cannot protect the Big Tray alone."
+],
+[
+40.0,
+44.0,
+"Your first objective is to protect the Big Tray."
+],
+[
+44.0,
+49.17,
+"If enemy forces attack, wipe them out."
+]
+],
+"bri_e02": [
+[
+0.0,
+5.0,
+"We have learned the flight path of Gaw carriers loaded with vital supplies."
+],
+[
+5.0,
+14.5,
+"They will pass over a point that the Kojima Battalion, investigating in Asia, believes to be a test site for a new enemy weapon."
+],
+[
+14.5,
+19.0,
+"Your mission is to enter this point inside enemy-held territory,"
+],
+[
+19.0,
+23.8,
+"ambush the Gaw carriers and shoot them down."
+],
+[
+23.8,
+30.0,
+"You may run into enemy mobile units, but your target is the Gaws."
+],
+[
+30.0,
+35.86,
+"Once they are down you may withdraw, so please do not push yourself too hard."
+]
+],
+"bri_e03": [
+[
+0.0,
+7.0,
+"With the success of Operation Odessa, many of the defeated enemy units are moving to Asia."
+],
+[
+7.0,
+11.4,
+"This mission is to lie in wait in a ruined city on their route"
+],
+[
+11.4,
+16.6,
+"and stop the enemy forces from joining up."
+],
+[
+16.6,
+20.6,
+"The goal is to wipe out the enemy units themselves,"
+],
+[
+20.6,
+24.8,
+"so use buildings and other obstacles to avoid being hit"
+],
+[
+24.8,
+29.6,
+"and choose your tactics well against their greater numbers."
+]
+],
+"bri_e04": [
+[
+0.0,
+9.8,
+"In the mountain forests of Canada, a friendly recon unit met a large unidentified mobile weapon and suffered heavy losses."
+],
+[
+9.8,
+17.9,
+"According to the pilots, it uses a special electromagnetic weapon that seems to be designed against mobile suits."
+],
+[
+17.9,
+24.4,
+"Unfortunately, the machines that fought it were too badly damaged to give us detailed data."
+],
+[
+24.4,
+32.5,
+"However, experts found signs that their outer armor was exposed to extreme heat of over 4,000 degrees."
+],
+[
+32.5,
+37.6,
+"Our unit's purpose is to gather combat data with mobile suits."
+],
+[
+37.6,
+44.6,
+"In keeping with that, your mission is to engage and destroy this weapon."
+],
+[
+44.6,
+55.4,
+"You may withdraw once it is destroyed, but various other unidentified weapons have been sighted in this combat zone."
+],
+[
+55.4,
+64.91,
+"If you encounter one, keep fighting and try to destroy it if you can, so we can gather data."
+]
+],
+"bri_e05": [
+[
+0.0,
+6.6,
+"One of our intelligence agents obtained secret Zeon information, and a friendly unit managed to pick the agent up."
+],
+[
+6.6,
+14.8,
+"Pursued relentlessly by the enemy, they fled into the Himalayas, where we lost contact."
+],
+[
+14.8,
+23.2,
+"Enemy units are still operating in the area, so we believe our people are alive."
+],
+[
+23.2,
+29.39,
+"Your mission is to find this unit and help it leave the combat zone."
+]
+],
+"bri_e06": [
+[
+0.0,
+10.3,
+"The unit of Zeon's Red Comet has finally located Jaburo, the headquarters of the Federation Forces."
+],
+[
+10.3,
+19.2,
+"A large force built around Gaw carriers appears to have already left California Base."
+],
+[
+19.2,
+25.0,
+"Your mission is to defend the underground entrance of N Block from the expected enemy drop"
+],
+[
+25.0,
+30.23,
+"and to wipe out the mobile suits that land."
+]
+],
+"bri_e07": [
+[
+0.0,
+6.6,
+"We have almost finished sweeping up the mobile suits that landed in Zeon's drop on Jaburo,"
+],
+[
+6.6,
+12.8,
+"but some of the enemy seem to have broken into Jaburo itself."
+],
+[
+12.8,
+19.4,
+"Your mission is to hold armored hatch E-22, which leads to the space dock and headquarters,"
+],
+[
+19.4,
+24.6,
+"and to wipe out the mobile suits that got in."
+],
+[
+24.6,
+32.57,
+"If we get through this battle, the Federation's victory on Earth should be certain. Let's do our best!"
+]
+],
+"bri_e08": [
+[
+0.0,
+6.2,
+"The military balance on Earth now leans completely toward the Federation."
+],
+[
+6.2,
+11.0,
+"Most of the retreating Zeon remnants have given up on escaping to space"
+],
+[
+11.0,
+16.4,
+"and are preparing to hide in various places until they can strike back."
+],
+[
+16.4,
+24.6,
+"Africa in particular has many underground facilities in old mines, and remnants are gathering there from all over."
+],
+[
+24.6,
+32.0,
+"The base does not seem fully ready to take them in: supplies are kept in camouflaged tents set up outside,"
+],
+[
+32.0,
+38.4,
+"and inside a Gallop, a large land battleship that is probably the core of the force."
+],
+[
+38.4,
+47.8,
+"The enemy will fight back, of course, but if we destroy the supplies, they can no longer sustain their units."
+],
+[
+47.8,
+54.09,
+"You may withdraw once the objective is achieved, so please do not push yourself too hard."
+]
+],
+"bri_e09": [
+[
+0.0,
+6.9,
+"We have been ordered to join the operation to retake California Base, part of the sweep against Zeon."
+],
+[
+6.9,
+13.2,
+"Our unit will take the space base away from the central area."
+],
+[
+13.2,
+20.3,
+"A Zanzibar is being readied for launch on the large space catapult there."
+],
+[
+20.3,
+30.2,
+"Since they are forcing a launch under such pressure, this Zanzibar may be carrying some vital cargo."
+],
+[
+30.2,
+35.3,
+"The first objective of this mission is to stop the Zanzibar from launching."
+],
+[
+35.3,
+42.3,
+"We want to stop it, not destroy it, so please destroy only its bridge."
+],
+[
+42.3,
+53.49,
+"Do not attack the hull or the rear booster units. The whole area could be wiped out with it. Be very careful!"
+]
+],
+"bri_e10": [
+[
+0.0,
+4.2,
+"The operation to retake California Base is finally in its last stage."
+],
+[
+4.2,
+11.5,
+"This mission is simply to destroy enemy mobile suits in our assigned sector."
+],
+[
+11.5,
+19.7,
+"California Base was also a mobile suit development base, so many powerful machines seem to remain there."
+],
+[
+19.7,
+26.09,
+"We expect a severe battle of attrition for both sides. Please fight with caution."
+]
+],
+"bri_e11": [
+[
+0.0,
+9.7,
+"Intelligence has obtained the test schedule of a new Zeon weapon. The tests are now taking place in Asia."
+],
+[
+9.7,
+15.0,
+"The 08th MS Team of the Kojima Battalion is the only unit that has fought it."
+],
+[
+15.0,
+23.9,
+"They report a mobile weapon that can fly and is armed with powerful mega particle cannons."
+],
+[
+23.9,
+28.0,
+"Your mission is to ambush it on its test flight route,"
+],
+[
+28.0,
+34.0,
+"destroy the flight unit on the underside, and capture it."
+],
+[
+34.0,
+39.72,
+"If you judge that capture is impossible, attack the machine directly and shoot it down."
+]
+],
+"bri_e12": [
+[
+0.0,
+5.0,
+"A new mobile suit, developed in top secret for the final battle in space,"
+],
+[
+5.0,
+11.8,
+"will be sent up from a Federation shuttle base built on an iceberg in the Arctic Ocean."
+],
+[
+11.8,
+20.4,
+"The base's defense force is inexperienced and is bound to have a hard fight if Zeon attacks."
+],
+[
+20.4,
+27.6,
+"So we, with our combat experience, will stand guard as the key to the base's defense."
+],
+[
+27.6,
+33.27,
+"This mission is a special order from the top. Please stay on your toes."
+]
+],
+"bri_e13": [
+[
+0.0,
+9.0,
+"Torrington Base, where the Federation tests mobile suits, is in Australia, the area hit worst by the colony drop."
+],
+[
+9.0,
+18.4,
+"This is top secret, but the base seems to have a storage facility for nuclear weapons, which the Antarctic Treaty bans."
+],
+[
+18.4,
+30.7,
+"Some of the Zeon units beaten at California Base have fled to Australia, so security has to be tightened."
+],
+[
+30.7,
+38.2,
+"Your mission is to defend the facilities until the base guards have been reinforced."
+],
+[
+38.2,
+44.3,
+"The enemy should not know what is stored there, so they may attack indiscriminately."
+],
+[
+44.3,
+49.74,
+"If fighting breaks out, please be very careful that the facilities are not damaged."
+]
+],
+"bri_e14": [
+[
+0.0,
+7.4,
+"A Midea transport loaded with vital supplies has made a forced landing in the Gobi Desert due to engine trouble."
+],
+[
+7.4,
+12.5,
+"Enemy units in the area have already started moving to get it."
+],
+[
+12.5,
+21.4,
+"Your mission is to protect the Midea and intercept the attackers until its engine is repaired and it reaches safety."
+],
+[
+21.4,
+24.5,
+"After the Midea has left, you may withdraw."
+],
+[
+24.5,
+32.7,
+"Once either of you reaches the edge of the combat area, the withdrawal is approved and the mission ends."
+],
+[
+32.7,
+42.4,
+"It is an extremely difficult mission, but if you two, the Federation's finest aces, work together, I believe you can do it."
+],
+[
+42.4,
+45.4,
+"Please come back alive, both of you!"
+]
+],
+"bri_e15": [
+[
+0.0,
+12.1,
+"You two will each lead a mobile suit platoon of three, with two wingmen, and fight a mock battle against each other."
+],
+[
+12.1,
+18.0,
+"You will use Federation ground-type Gundams armed with machine guns."
+],
+[
+18.0,
+26.3,
+"In battle, player 1's side is called the Blue Team and player 2's side the Red Team."
+],
+[
+26.3,
+34.0,
+"As in normal combat, the markers show friends in blue and enemies in red."
+],
+[
+34.0,
+45.0,
+"Red Team, please do not be misled by your team's name and take the blue markers for enemies."
+],
+[
+45.0,
+49.6,
+"You win by destroying the enemy leader's machine,"
+],
+[
+49.6,
+60.7,
+"or by reaching a set number of points, scored by destroying enemy mobile suits and the mock targets on the field."
+],
+[
+60.7,
+69.6,
+"The mock targets are painted in the team colors. Find and destroy those in the enemy's color."
+],
+[
+69.6,
+75.4,
+"It pays to aim for mock targets and mobile suits worth many points."
+],
+[
+75.4,
+81.49,
+"Now then, fight in a way that your friendship will survive the battle."
+]
+],
+"bri_z00": [
+[
+0.0,
+5.8,
+"We have picked up a formation of Midea transports that seem to be carrying vital Federation supplies."
+],
+[
+5.8,
+13.1,
+"Your mission is to wait on their expected flight path and shoot them down."
+],
+[
+13.1,
+21.8,
+"You may have to fight their escorts, but keep in mind that we want as many transports destroyed as possible."
+],
+[
+21.8,
+27.13,
+"Once the Mideas have passed, withdraw at your own discretion, Commander."
+]
+],
+"bri_z01": [
+[
+0.0,
+9.7,
+"An enemy agent who stole our classified documents has joined a mobile unit sent to help them escape. They are now hiding in the Himalayas."
+],
+[
+9.7,
+18.7,
+"Your mission is to find and wipe out this unit before it reaches enemy territory, so that nothing leaks out."
+],
+[
+18.7,
+24.79,
+"You will be fighting on snowy mountains. Watch out for poor visibility and keep your mobile suit under control."
+]
+],
+"bri_z02": [
+[
+0.0,
+8.5,
+"In the mountains of Lithuania, our scouts have found a Federation supply base and a Big Tray-class land battleship waiting there."
+],
+[
+8.5,
+18.1,
+"Our spy says General Revil will board one of this type when the Federation starts its major counteroffensive."
+],
+[
+18.1,
+23.4,
+"There is no proof that this Big Tray is the real one, and the whole Federation is making suspicious moves,"
+],
+[
+23.4,
+28.0,
+"so we are told that no large force can be spared for the attack."
+],
+[
+28.0,
+33.1,
+"Your mission is to attack the base with our team alone and destroy the Big Tray."
+],
+[
+33.1,
+39.25,
+"You may withdraw once it is destroyed. Please judge by the situation."
+]
+],
+"bri_z03": [
+[
+0.0,
+6.3,
+"The Federation has spotted Gaw carriers that are transporting our precious supplies."
+],
+[
+6.3,
+12.9,
+"The enemy is bold enough to deploy units for an ambush inside our own territory."
+],
+[
+12.9,
+20.2,
+"Your mission is to attack the enemy along the flight path and protect the Gaws until they reach safety."
+],
+[
+20.2,
+25.7,
+"Once the Gaws are safe, withdraw at your own discretion, Commander."
+]
+],
+"bri_z04": [
+[
+0.0,
+6.0,
+"After the defeat at Odessa, some of our retreating units are on their way to join us in Asia."
+],
+[
+6.0,
+10.0,
+"But a Federation force is pursuing them relentlessly."
+],
+[
+10.0,
+18.0,
+"We will hide in a ruined city in Asia and engage the Federation force when it rushes in after our units have passed."
+],
+[
+18.0,
+24.3,
+"Your mission is to buy a set amount of time to cover their retreat."
+],
+[
+24.3,
+32.2,
+"This will be real urban warfare. Make good use of obstacles and avoid being hit as much as you can."
+],
+[
+32.2,
+37.47,
+"When withdrawal is permitted, choose your own moment to pull out, Commander."
+]
+],
+"bri_z05": [
+[
+0.0,
+5.0,
+"Captain Char of the Mad Angler Squadron has finally located the way into Jaburo,"
+],
+[
+5.0,
+10.2,
+"the Federation headquarters that our forces have long been searching for."
+],
+[
+10.2,
+17.3,
+"To dispel the mood of defeat among our forces on Earth, a large-scale drop will be carried out."
+],
+[
+17.3,
+23.0,
+"We will join the drop and find one of the entrances to the underground facilities."
+],
+[
+23.0,
+28.28,
+"We will destroy it and secure a way in for the units behind us."
+]
+],
+"bri_z06": [
+[
+0.0,
+5.0,
+"Captain Char of the Mad Angler Squadron has finally located the way into Jaburo,"
+],
+[
+5.0,
+10.0,
+"the Federation headquarters that our forces have long been searching for."
+],
+[
+10.0,
+20.2,
+"A force built around Gaw carriers will leave California Base, and mobile suits will make a large-scale drop."
+],
+[
+20.2,
+25.0,
+"We will slip into enemy territory first, to make the drop as safe as we can."
+],
+[
+25.0,
+32.0,
+"Before the drop units arrive, destroy the watch pillboxes and gun turrets in a set area."
+],
+[
+32.0,
+39.88,
+"It is a race against time, so keep fighting with interceptors to a minimum and achieve the objective quickly."
+]
+],
+"bri_z07": [
+[
+0.0,
+5.4,
+"The attack on Jaburo, the Federation headquarters, is not going too well."
+],
+[
+5.4,
+8.6,
+"To help the units that have entered the underground,"
+],
+[
+8.6,
+15.0,
+"we will go into the facility and destroy armored hatch E-22, which leads to the space dock."
+],
+[
+15.0,
+20.0,
+"We expect strong resistance. To secure the advantage for the whole operation,"
+],
+[
+20.0,
+28.14,
+"clear out as many enemies in the block as you can before you destroy the armored hatch."
+]
+],
+"bri_z08": [
+[
+0.0,
+8.4,
+"The Federation has discovered one of the supply dumps we are preparing for the units that retreated to Africa."
+],
+[
+8.4,
+12.6,
+"An old mine is being converted so that our units can hide there."
+],
+[
+12.6,
+17.2,
+"Meanwhile the precious supplies sit above ground in camouflaged tents,"
+],
+[
+17.2,
+21.8,
+"and the Gallop, the unit's lifeline, is also parked in the open."
+],
+[
+21.8,
+27.3,
+"The units to be taken in have not arrived yet, so there is no real defense force."
+],
+[
+27.3,
+33.0,
+"Now that the enemy knows its location, the dump itself will have to be abandoned,"
+],
+[
+33.0,
+37.0,
+"but we cannot lose supplies meant for years in hiding."
+],
+[
+37.0,
+41.82,
+"Your mission is to defend the Gallop and the supply containers in the camouflaged tents."
+]
+],
+"bri_z09": [
+[
+0.0,
+7.0,
+"At California Base, a Zanzibar, the last ship that will escape to space, is getting ready to launch."
+],
+[
+7.0,
+15.3,
+"But the Federation started its operation to retake the base sooner than expected, and the base is now a battlefield."
+],
+[
+15.3,
+25.3,
+"The Federation is throwing major forces at the central area, so we have none to spare to protect the Zanzibar."
+],
+[
+25.3,
+28.8,
+"Your mission is to support the Zanzibar's launch."
+],
+[
+28.8,
+35.21,
+"Always act first and intercept, so that as few enemies as possible get near the Zanzibar."
+]
+],
+"bri_z10": [
+[
+0.0,
+7.4,
+"California Base, Zeon's largest stronghold on Earth, is still under attack by the Federation."
+],
+[
+7.4,
+14.0,
+"It is holding out somehow, but sadly its fall seems to be only a matter of time."
+],
+[
+14.0,
+22.9,
+"To help the soldiers escaping from the base, we will act as decoys. Our mission is simply to destroy enemy mobile suits."
+],
+[
+22.9,
+33.0,
+"Given the enemy's numbers, expect a severe battle of attrition. Use obstacles and fight as carefully as you can."
+],
+[
+33.0,
+38.24,
+"It looks like this will be a long battle. Please, come back safely."
+]
+],
+"bri_z11": [
+[
+0.0,
+7.0,
+"The Apsaras, tested in Asia as a secret weapon for the attack on the Federation headquarters, Jaburo,"
+],
+[
+7.0,
+14.6,
+"was surprised by an enemy force during a test flight and made a forced landing. The units guarding it seem to have been wiped out."
+],
+[
+14.6,
+20.4,
+"Your mission is to hurry to the crash point in the desert, recapture the Apsaras from the enemy,"
+],
+[
+20.4,
+25.33,
+"and protect it until the recovery unit arrives."
+]
+],
+"bri_z12": [
+[
+0.0,
+4.6,
+"We have found a Federation shuttle base on an iceberg in the Arctic Ocean."
+],
+[
+4.6,
+11.4,
+"According to our spies, a brand-new mobile suit will be sent to space from here."
+],
+[
+11.4,
+17.6,
+"We will wait for a Midea transport that seems to be carrying the cargo to reach this shuttle base, then attack."
+],
+[
+17.6,
+21.5,
+"Destroy the Midea before the cargo is unloaded."
+],
+[
+21.5,
+28.14,
+"The defense force will probably resist, but destroy the new mobile suit quickly and get out."
+]
+],
+"bri_z13": [
+[
+0.0,
+7.9,
+"In Australia, a Federation mobile suit test base has been discovered near the crater of the fallen colony."
+],
+[
+7.9,
+12.8,
+"However, it is guarded a little too heavily for a mere test facility,"
+],
+[
+12.8,
+19.8,
+"so our superiors increasingly believe it is a disguised factory for new weapons."
+],
+[
+19.8,
+27.5,
+"Our mission is to wipe out the defense force deployed at this base and capture it."
+],
+[
+27.5,
+34.8,
+"An investigation team will go in afterwards, so please avoid damage to the base facilities as much as you can."
+]
+],
+"bri_z14": [
+[
+0.0,
+7.0,
+"In the Ahaggar Mountains of Africa, friendly units are surrounded by the Federation and in great danger."
+],
+[
+7.0,
+12.0,
+"You two, among Zeon's finest aces, will strike the center of the enemy force"
+],
+[
+12.0,
+16.0,
+"and destroy its command post, a Big Tray-class land battleship."
+],
+[
+16.0,
+24.9,
+"You may withdraw after that, but please also destroy as many enemy mobile suits as you can to support our units."
+],
+[
+24.9,
+35.2,
+"Once the Big Tray is destroyed, the operation ends as soon as either of you touches the border of the combat area."
+],
+[
+35.2,
+42.6,
+"If your machine is badly damaged and it seems hard to go on fighting, do not force yourself. Withdraw at once."
+],
+[
+42.6,
+47.8,
+"It is a dangerous mission, but please join forces and do your best for the victory of Zeon."
+]
+],
+"ev_adm00": [
+[
+0.0,
+2.97,
+"We will show the world our cause!"
+]
+],
+"ev_adm01": [
+[
+0.0,
+1.31,
+"Go!"
+]
+],
+"ev_adm04": [
+[
+0.0,
+2.74,
+"I'll skewer you!"
+]
+],
+"ev_adm05": [
+[
+0.0,
+2.92,
+"Gah! I can't dodge them all!"
+]
+],
+"ev_adm06": [
+[
+0.0,
+3.94,
+"The Dom's armor! Curse you!"
+]
+],
+"ev_adm07": [
+[
+0.0,
+3.4,
+"Kh! But I must not falter!"
+]
+],
+"ev_adm08": [
+[
+0.0,
+3.78,
+"It still moves! I'll pay you back double!"
+]
+],
+"ev_adm09": [
+[
+0.0,
+3.88,
+"A tough one... but not yet!"
+]
+],
+"ev_adm10": [
+[
+0.0,
+5.6,
+"I won't die until I've fired my last shot!"
+]
+],
+"ev_adm11": [
+[
+0.0,
+4.99,
+"Wh-what an enemy! Kh... to fall halfway..."
+]
+],
+"ev_adm13": [
+[
+0.0,
+2.52,
+"Enemy machines sighted! Let's begin!"
+]
+],
+"ev_adm14": [
+[
+0.0,
+3.41,
+"Found you, mobile suit!"
+]
+],
+"ev_adm15": [
+[
+0.0,
+3.35,
+"Kh! I'll avenge you at once!"
+]
+],
+"ev_adm16": [
+[
+0.0,
+3.98,
+"What?! I won't forgive this!"
+]
+],
+"ev_adm17": [
+[
+0.0,
+2.82,
+"There's no time! Hurry, Commander!"
+]
+],
+"ev_adm18": [
+[
+0.0,
+3.59,
+"You're no match for me. Come at me all together!"
+]
+],
+"ev_adm19": [
+[
+0.0,
+2.66,
+"All right, have we won?"
+]
+],
+"ev_adm20": [
+[
+0.0,
+3.41,
+"I haven't survived this long for nothing!"
+]
+],
+"ev_adm21": [
+[
+0.0,
+2.8,
+"Look, over here!"
+]
+],
+"ev_adm23": [
+[
+0.0,
+1.92,
+"I'll shoot you down!"
+]
+],
+"ev_adm24": [
+[
+0.0,
+2.97,
+"Hmph, take this!"
+]
+],
+"ev_adm25": [
+[
+0.0,
+5.49,
+"Hmph, the latest model? But how good is the pilot?"
+]
+],
+"ev_aka00": [
+[
+0.0,
+3.36,
+"I'll show you the pride of the Mad Angler Squadron!"
+]
+],
+"ev_aka01": [
+[
+0.0,
+1.37,
+"Hit!"
+]
+],
+"ev_aka02": [
+[
+0.0,
+2.04,
+"Stop darting about!"
+]
+],
+"ev_aka03": [
+[
+0.0,
+2.14,
+"Damn you!"
+]
+],
+"ev_aka04": [
+[
+0.0,
+1.69,
+"Take this!"
+]
+],
+"ev_aka06": [
+[
+0.0,
+2.88,
+"Whoa! Where did it go?!"
+]
+],
+"ev_aka07": [
+[
+0.0,
+2.75,
+"That's hardly any damage!"
+]
+],
+"ev_aka08": [
+[
+0.0,
+3.33,
+"I'm not beaten yet!"
+]
+],
+"ev_aka09": [
+[
+0.0,
+3.66,
+"They have weapons like that?!"
+]
+],
+"ev_aka10": [
+[
+0.0,
+2.97,
+"Wh-what power!"
+]
+],
+"ev_aka12": [
+[
+0.0,
+3.26,
+"It wasn't supposed to be like this!"
+]
+],
+"ev_aka13": [
+[
+0.0,
+2.88,
+"There you are! You won't get away!"
+]
+],
+"ev_aka14": [
+[
+0.0,
+2.4,
+"An enemy mobile suit, eh?"
+]
+],
+"ev_aka15": [
+[
+0.0,
+2.39,
+"I won't let you do any more!"
+]
+],
+"ev_aka16": [
+[
+0.0,
+3.37,
+"A-answer me! Did they get you?!"
+]
+],
+"ev_aka17": [
+[
+0.0,
+2.95,
+"All right! A little more and we win!"
+]
+],
+"ev_aka18": [
+[
+0.0,
+2.49,
+"Hm?! Did I get it?!"
+]
+],
+"ev_aka19": [
+[
+0.0,
+2.44,
+"That was easier than I thought."
+]
+],
+"ev_aka20": [
+[
+0.0,
+3.09,
+"I've destroyed the enemy leader!"
+]
+],
+"ev_aka22": [
+[
+0.0,
+2.16,
+"Don't take me lightly!"
+]
+],
+"ev_aka23": [
+[
+0.0,
+1.91,
+"I'll finish you off!"
+]
+],
+"ev_aka24": [
+[
+0.0,
+2.07,
+"You insolent...!"
+]
+],
+"ev_aka25": [
+[
+0.0,
+4.13,
+"C-Captain Char?! No, that's impossible!"
+]
+],
+"ev_amr00": [
+[
+0.0,
+2.8,
+"Do this right, Amuro!"
+]
+],
+"ev_amr01": [
+[
+0.0,
+1.34,
+"Go down!!"
+]
+],
+"ev_amr02": [
+[
+0.0,
+1.25,
+"There!"
+]
+],
+"ev_amr03": [
+[
+0.0,
+1.36,
+"How's that?!"
+]
+],
+"ev_amr06": [
+[
+0.0,
+3.64,
+"Not yet! I've only lost my shield!"
+]
+],
+"ev_amr07": [
+[
+0.0,
+1.5,
+"I can still fight!"
+]
+],
+"ev_amr08": [
+[
+0.0,
+1.6,
+"I won't let you!"
+]
+],
+"ev_amr09": [
+[
+0.0,
+4.14,
+"Damn! I'm not going to lose in a place like this!"
+]
+],
+"ev_amr10": [
+[
+0.0,
+2.73,
+"Please, hold together!"
+]
+],
+"ev_amr11": [
+[
+0.0,
+4.19,
+"Move! Move, will you! Damn it!"
+]
+],
+"ev_amr12": [
+[
+0.0,
+3.46,
+"I'm the one who can handle the Gundam best!"
+]
+],
+"ev_amr13": [
+[
+0.0,
+1.27,
+"Found you!"
+]
+],
+"ev_amr14": [
+[
+0.0,
+1.45,
+"There?!"
+]
+],
+"ev_amr15": [
+[
+0.0,
+2.89,
+"They got you?! Damn it!"
+]
+],
+"ev_amr16": [
+[
+0.0,
+1.86,
+"Please be all right!"
+]
+],
+"ev_amr17": [
+[
+0.0,
+1.87,
+"I-I did it!"
+]
+],
+"ev_amr18": [
+[
+0.0,
+2.87,
+"One enemy mobile suit destroyed!"
+]
+],
+"ev_amr19": [
+[
+0.0,
+2.61,
+"Amuro, Gundam, returning to base!"
+]
+],
+"ev_amr20": [
+[
+0.0,
+2.3,
+"I-is it over...?"
+]
+],
+"ev_amr21": [
+[
+0.0,
+1.33,
+"Go!"
+]
+],
+"ev_amr22": [
+[
+0.0,
+1.82,
+"You won't get away!"
+]
+],
+"ev_amr23": [
+[
+0.0,
+3.2,
+"I'll do it! I'll do it!"
+]
+],
+"ev_amr24": [
+[
+0.0,
+2.03,
+"How careless of you!"
+]
+],
+"ev_amr25": [
+[
+0.0,
+2.27,
+"Damn Zaku!"
+]
+],
+"ev_amr26": [
+[
+0.0,
+3.5,
+"It's Char! I can't afford to be hit by him!"
+]
+],
+"ev_amr27": [
+[
+0.0,
+4.97,
+"This one's different! Its armor and power are nothing like a Zaku's!"
+]
+],
+"ev_ans00": [
+[
+0.0,
+3.11,
+"All right, it's showtime!"
+]
+],
+"ev_ans01": [
+[
+0.0,
+1.26,
+"There!"
+]
+],
+"ev_ans02": [
+[
+0.0,
+1.35,
+"There you are!"
+]
+],
+"ev_ans04": [
+[
+0.0,
+1.89,
+"This is the finish!"
+]
+],
+"ev_ans05": [
+[
+0.0,
+5.23,
+"H-hey, it's nothing serious..."
+]
+],
+"ev_ans06": [
+[
+0.0,
+3.65,
+"Whoa! Defense is down! Not good!"
+]
+],
+"ev_ans07": [
+[
+0.0,
+3.18,
+"Oh! The enemy's desperate, too!"
+]
+],
+"ev_ans08": [
+[
+0.0,
+3.39,
+"Kh! You got me good!"
+]
+],
+"ev_ans09": [
+[
+0.0,
+3.37,
+"This is Anish! I'm in a bit of trouble here!"
+]
+],
+"ev_ans10": [
+[
+0.0,
+3.18,
+"Not yet! I can still do it!"
+]
+],
+"ev_ans11": [
+[
+0.0,
+3.91,
+"This is Anish! I'm out. Take care of the rest!"
+]
+],
+"ev_ans12": [
+[
+0.0,
+3.28,
+"This is Anish! No good! I'm ejecting!"
+]
+],
+"ev_ans13": [
+[
+0.0,
+3.01,
+"There they are! Commander, enemies!"
+]
+],
+"ev_ans14": [
+[
+0.0,
+2.7,
+"This is Anish! I found the enemy!"
+]
+],
+"ev_ans15": [
+[
+0.0,
+3.7,
+"You slipped up, Ensign Larry."
+]
+],
+"ev_ans16": [
+[
+0.0,
+4.02,
+"Ensign Larry! Well, go on ahead and have some tea."
+]
+],
+"ev_ans17": [
+[
+0.0,
+4.13,
+"This is Anish! Enemy destroyed! How about that?"
+]
+],
+"ev_ans18": [
+[
+0.0,
+4.48,
+"This is Anish! Enemy down! At this rate, it'll be an easy win."
+]
+],
+"ev_ans19": [
+[
+0.0,
+4.13,
+"This is Anish! Enemy destroyed! How about that?"
+]
+],
+"ev_ans20": [
+[
+0.0,
+4.48,
+"This is Anish! Enemy down! At this rate, it'll be an easy win."
+]
+],
+"ev_ans21": [
+[
+0.0,
+2.1,
+"I can see right through you!"
+]
+],
+"ev_ans23": [
+[
+0.0,
+2.69,
+"You've had your way long enough!"
+]
+],
+"ev_ans24": [
+[
+0.0,
+2.82,
+"Will this do it?!"
+]
+],
+"ev_bar00": [
+[
+0.0,
+3.77,
+"I can't run away!"
+]
+],
+"ev_bar01": [
+[
+0.0,
+1.26,
+"How about this!"
+]
+],
+"ev_bar02": [
+[
+0.0,
+1.33,
+"There!"
+]
+],
+"ev_bar03": [
+[
+0.0,
+1.35,
+"Take this!!"
+]
+],
+"ev_bar06": [
+[
+0.0,
+1.63,
+"My shield..."
+]
+],
+"ev_bar07": [
+[
+0.0,
+2.23,
+"I have to be the one to do it."
+]
+],
+"ev_bar08": [
+[
+0.0,
+3.79,
+"I can't lose my nerve here!"
+]
+],
+"ev_bar09": [
+[
+0.0,
+3.81,
+"Don't underestimate a Zaku!"
+]
+],
+"ev_bar10": [
+[
+0.0,
+4.41,
+"Hey! Don't be so rough on my machine!"
+]
+],
+"ev_bar11": [
+[
+0.0,
+1.64,
+"Is this the end...?"
+]
+],
+"ev_bar12": [
+[
+0.0,
+1.68,
+"Damn it!"
+]
+],
+"ev_bar13": [
+[
+0.0,
+1.27,
+"Here they come!"
+]
+],
+"ev_bar14": [
+[
+0.0,
+1.2,
+"Found you!"
+]
+],
+"ev_bar15": [
+[
+0.0,
+2.2,
+"Did they... get you?"
+]
+],
+"ev_bar16": [
+[
+0.0,
+2.89,
+"Damn, it's my fault!"
+]
+],
+"ev_bar17": [
+[
+0.0,
+3.57,
+"Get them before they get me, or I'm the one who's done for!"
+]
+],
+"ev_bar18": [
+[
+0.0,
+2.51,
+"I'm no rookie anymore!"
+]
+],
+"ev_bar19": [
+[
+0.0,
+3.08,
+"Ha ha ha, this is a piece of cake!"
+]
+],
+"ev_bar20": [
+[
+0.0,
+3.9,
+"Even a Zaku can win. It's all in how you fight."
+]
+],
+"ev_bar21": [
+[
+0.0,
+2.66,
+"There!"
+]
+],
+"ev_bar22": [
+[
+0.0,
+2.08,
+"How's this!"
+]
+],
+"ev_bar23": [
+[
+0.0,
+1.7,
+"Go!"
+]
+],
+"ev_bar24": [
+[
+0.0,
+3.85,
+"All right, that's a good boy. Take this!"
+]
+],
+"ev_bar25": [
+[
+0.0,
+4.52,
+"I've got nothing against the pilot, but I'm going to take down the Gundam myself!"
+]
+],
+"ev_bob00": [
+[
+0.0,
+3.24,
+"I stake everything on this battle!"
+]
+],
+"ev_bob01": [
+[
+0.0,
+1.56,
+"There!"
+]
+],
+"ev_bob02": [
+[
+0.0,
+1.55,
+"Die!"
+]
+],
+"ev_bob04": [
+[
+0.0,
+2.58,
+"Go to sleep like a good boy!"
+]
+],
+"ev_bob05": [
+[
+0.0,
+1.91,
+"Wh-what?!"
+]
+],
+"ev_bob06": [
+[
+0.0,
+3.54,
+"Damage to the armor?!"
+]
+],
+"ev_bob07": [
+[
+0.0,
+3.51,
+"Th-this is nothing."
+]
+],
+"ev_bob08": [
+[
+0.0,
+3.2,
+"Don't think it will be that easy!"
+]
+],
+"ev_bob09": [
+[
+0.0,
+5.26,
+"I must see it through. I made a promise."
+]
+],
+"ev_bob10": [
+[
+0.0,
+3.59,
+"Not good. Any more than this and..."
+]
+],
+"ev_bob11": [
+[
+0.0,
+6.59,
+"At least I'll take you with me..."
+]
+],
+"ev_bob12": [
+[
+0.0,
+3.98,
+"How can this be!"
+]
+],
+"ev_bob13": [
+[
+0.0,
+4.45,
+"Hm? Something flickered. There!"
+]
+],
+"ev_bob14": [
+[
+0.0,
+3.26,
+"The enemy. So you were here."
+]
+],
+"ev_bob15": [
+[
+0.0,
+3.94,
+"As I thought, this won't be simple."
+]
+],
+"ev_bob16": [
+[
+0.0,
+5.66,
+"That one seems to be no ordinary pilot."
+]
+],
+"ev_bob17": [
+[
+0.0,
+2.61,
+"That wasn't the commander's machine."
+]
+],
+"ev_bob18": [
+[
+0.0,
+3.7,
+"One down. Victory is near!"
+]
+],
+"ev_bob19": [
+[
+0.0,
+4.69,
+"I-I did it! I got the commander's machine!"
+]
+],
+"ev_bob20": [
+[
+0.0,
+3.95,
+"With this, our long-cherished wish will be fulfilled!"
+]
+],
+"ev_bob21": [
+[
+0.0,
+2.74,
+"You're in the way!"
+]
+],
+"ev_bob22": [
+[
+0.0,
+3.0,
+"I won't let you!"
+]
+],
+"ev_bob23": [
+[
+0.0,
+3.2,
+"With this one shot!"
+]
+],
+"ev_bob24": [
+[
+0.0,
+2.42,
+"This will blow you away!"
+]
+],
+"ev_bob25": [
+[
+0.0,
+4.63,
+"So that's the Gundam. Accursed thing."
+]
+],
+"ev_bsv00": [
+[
+0.0,
+3.97,
+"The enemy should be around here. Let's go!"
+]
+],
+"ev_bsv01": [
+[
+0.0,
+1.64,
+"Why, you!"
+]
+],
+"ev_bsv02": [
+[
+0.0,
+1.52,
+"I'll hit it!"
+]
+],
+"ev_bsv04": [
+[
+0.0,
+2.23,
+"Take this!"
+]
+],
+"ev_bsv06": [
+[
+0.0,
+5.27,
+"M-my armor! Is it weaker than it looks?!"
+]
+],
+"ev_bsv07": [
+[
+0.0,
+2.9,
+"This much is still nothing!"
+]
+],
+"ev_bsv08": [
+[
+0.0,
+2.8,
+"Kh! That was a big hit!"
+]
+],
+"ev_bsv09": [
+[
+0.0,
+3.4,
+"They're resisting harder than I expected!"
+]
+],
+"ev_bsv10": [
+[
+0.0,
+3.93,
+"Heavy damage! Is there no backup?!"
+]
+],
+"ev_bsv12": [
+[
+0.0,
+4.22,
+"I'm hit! Impossible!!"
+]
+],
+"ev_bsv13": [
+[
+0.0,
+3.68,
+"Found you! I can't let you slip by!"
+]
+],
+"ev_bsv14": [
+[
+0.0,
+3.92,
+"That reading... enemy machines sighted!"
+]
+],
+"ev_bsv15": [
+[
+0.0,
+3.16,
+"Wh-what?! Th-they're strong!"
+]
+],
+"ev_bsv16": [
+[
+0.0,
+2.62,
+"Kh! They're pushing us back!"
+]
+],
+"ev_bsv17": [
+[
+0.0,
+2.33,
+"How's that? Did you see?"
+]
+],
+"ev_bsv18": [
+[
+0.0,
+3.79,
+"The enemy is still off guard. If we strike, it's now!"
+]
+],
+"ev_bsv19": [
+[
+0.0,
+3.08,
+"Yes! The operation is a success!"
+]
+],
+"ev_bsv20": [
+[
+0.0,
+3.69,
+"Leader's machine destroyed! Just as planned!"
+]
+],
+"ev_bsv21": [
+[
+0.0,
+2.19,
+"I'll smash you!"
+]
+],
+"ev_bsv22": [
+[
+0.0,
+2.49,
+"Can you dodge this?!"
+]
+],
+"ev_bsv23": [
+[
+0.0,
+1.89,
+"I'll break you to pieces!"
+]
+],
+"ev_bsv24": [
+[
+0.0,
+2.33,
+"I won't go easy on you!"
+]
+],
+"ev_bsv25": [
+[
+0.0,
+4.57,
+"So that's the Federation's White Devil. I can't let my guard down!"
+]
+],
+"ev_cha00": [
+[
+0.0,
+8.23,
+"Heh heh heh. I'll teach you that the performance of a mobile suit is not what decides a battle!"
+]
+],
+"ev_cha01": [
+[
+0.0,
+0.95,
+"How's that?!"
+]
+],
+"ev_cha02": [
+[
+0.0,
+1.36,
+"Too soft!"
+]
+],
+"ev_cha03": [
+[
+0.0,
+1.13,
+"Too slow!"
+]
+],
+"ev_cha05": [
+[
+0.0,
+1.84,
+"The balancer's gone?!"
+]
+],
+"ev_cha06": [
+[
+0.0,
+2.66,
+"Kh, did they get my shield?!"
+]
+],
+"ev_cha07": [
+[
+0.0,
+1.19,
+"Not bad!"
+]
+],
+"ev_cha09": [
+[
+0.0,
+1.63,
+"It's not over yet!"
+]
+],
+"ev_cha10": [
+[
+0.0,
+1.41,
+"This is no joke!"
+]
+],
+"ev_cha11": [
+[
+0.0,
+1.99,
+"I don't want to admit it."
+]
+],
+"ev_cha12": [
+[
+0.0,
+2.77,
+"A direct hit? I'm ejecting!"
+]
+],
+"ev_cha13": [
+[
+0.0,
+3.88,
+"Found you! I am in luck."
+]
+],
+"ev_cha14": [
+[
+0.0,
+1.26,
+"There!"
+]
+],
+"ev_cha15": [
+[
+0.0,
+1.34,
+"They got you?!"
+]
+],
+"ev_cha17": [
+[
+0.0,
+1.98,
+"War is merciless!"
+]
+],
+"ev_cha18": [
+[
+0.0,
+3.13,
+"Sorry, but I can't let you do that."
+]
+],
+"ev_cha19": [
+[
+0.0,
+2.51,
+"Who do you think I am?"
+]
+],
+"ev_cha20": [
+[
+0.0,
+3.75,
+"This is why they call me the Red Comet."
+]
+],
+"ev_cha21": [
+[
+0.0,
+1.37,
+"I won't let you!"
+]
+],
+"ev_cha22": [
+[
+0.0,
+1.53,
+"You will die!"
+]
+],
+"ev_cha23": [
+[
+0.0,
+1.17,
+"Go down!"
+]
+],
+"ev_cha24": [
+[
+0.0,
+2.25,
+"You are dangerous!"
+]
+],
+"ev_cha25": [
+[
+0.0,
+3.96,
+"Kh! Are the Federation's mobile suits monsters?"
+]
+],
+"ev_cha26": [
+[
+0.0,
+4.9,
+"Ha ha ha ha! It is your father's fault!"
+]
+],
+"ev_cha27": [
+[
+0.0,
+1.6,
+"All show!"
+]
+],
+"ev_crs00": [
+[
+0.0,
+2.93,
+"You'd better not take a test pilot lightly."
+]
+],
+"ev_crs01": [
+[
+0.0,
+1.22,
+"Hit!"
+]
+],
+"ev_crs02": [
+[
+0.0,
+0.98,
+"How about this!"
+]
+],
+"ev_crs04": [
+[
+0.0,
+1.55,
+"This is the end!"
+]
+],
+"ev_crs05": [
+[
+0.0,
+2.17,
+"Kh! Not yet!"
+]
+],
+"ev_crs06": [
+[
+0.0,
+3.77,
+"Even without a shield, the Alex's mobility will..."
+]
+],
+"ev_crs07": [
+[
+0.0,
+2.52,
+"Uh, you're good."
+]
+],
+"ev_crs08": [
+[
+0.0,
+3.7,
+"Ugh! Now it's my turn!"
+]
+],
+"ev_crs09": [
+[
+0.0,
+6.35,
+"Kh, for the honor of the G-4 unit, I can't lose!"
+]
+],
+"ev_crs10": [
+[
+0.0,
+2.93,
+"I won't run!"
+]
+],
+"ev_crs11": [
+[
+0.0,
+3.97,
+"Can't I handle the Alex?"
+]
+],
+"ev_crs12": [
+[
+0.0,
+3.14,
+"They got me... The Alex..."
+]
+],
+"ev_crs13": [
+[
+0.0,
+1.42,
+"Enemy sighted!"
+]
+],
+"ev_crs14": [
+[
+0.0,
+2.78,
+"There! I'm attacking now!"
+]
+],
+"ev_crs15": [
+[
+0.0,
+1.48,
+"They got you?!"
+]
+],
+"ev_crs16": [
+[
+0.0,
+2.19,
+"What's wrong? Don't tell me..."
+]
+],
+"ev_crs17": [
+[
+0.0,
+3.89,
+"Even I can handle the Alex!"
+]
+],
+"ev_crs18": [
+[
+0.0,
+2.78,
+"The rest are... there!"
+]
+],
+"ev_crs19": [
+[
+0.0,
+3.59,
+"Nobody but a Newtype could beat this Alex!"
+]
+],
+"ev_crs20": [
+[
+0.0,
+3.61,
+"You did well, considering you were up against the Alex."
+]
+],
+"ev_crs21": [
+[
+0.0,
+2.89,
+"No choice, then. Here I go!"
+]
+],
+"ev_crs22": [
+[
+0.0,
+1.32,
+"Please hit!"
+]
+],
+"ev_crs23": [
+[
+0.0,
+2.21,
+"This will finish it!"
+]
+],
+"ev_crs24": [
+[
+0.0,
+2.26,
+"I can't let you do any more!"
+]
+],
+"ev_crs25": [
+[
+0.0,
+3.36,
+"A Gundam? Are you Ensign Amuro?"
+]
+],
+"ev_crs26": [
+[
+0.0,
+4.0,
+"Unit 6... The Mudrock is finished?!"
+]
+],
+"ev_crs27": [
+[
+0.0,
+6.48,
+"A Gundam I don't know... It's strong... but I can't lose!"
+]
+],
+"ev_eig00": [
+[
+0.0,
+3.5,
+"I'll show you what my Gundam can do!"
+]
+],
+"ev_eig02": [
+[
+0.0,
+2.18,
+"I'll finish you off!"
+]
+],
+"ev_eig04": [
+[
+0.0,
+1.8,
+"Go!!"
+]
+],
+"ev_eig06": [
+[
+0.0,
+3.83,
+"My armor! Damn, then I'll win with mobility!"
+]
+],
+"ev_eig07": [
+[
+0.0,
+2.17,
+"Kh, I won't lose!"
+]
+],
+"ev_eig08": [
+[
+0.0,
+2.8,
+"As if a Gundam could fall to something like that!"
+]
+],
+"ev_eig09": [
+[
+0.0,
+2.8,
+"Damn, what do I do..."
+]
+],
+"ev_eig10": [
+[
+0.0,
+2.11,
+"Wh-what?!"
+]
+],
+"ev_eig11": [
+[
+0.0,
+5.3,
+"I-impossible! A Gundam can't be beaten!"
+]
+],
+"ev_eig12": [
+[
+0.0,
+3.15,
+"Am I going down?! Why?!!"
+]
+],
+"ev_eig13": [
+[
+0.0,
+1.47,
+"Enemy sighted!"
+]
+],
+"ev_eig14": [
+[
+0.0,
+2.59,
+"Enemies? Here they come again!"
+]
+],
+"ev_eig15": [
+[
+0.0,
+3.93,
+"Damn! I'll pay you back for this!"
+]
+],
+"ev_eig16": [
+[
+0.0,
+2.58,
+"They got you?! No way!"
+]
+],
+"ev_eig17": [
+[
+0.0,
+1.46,
+"Enemy destroyed!"
+]
+],
+"ev_eig18": [
+[
+0.0,
+2.0,
+"One enemy destroyed!"
+]
+],
+"ev_eig19": [
+[
+0.0,
+3.56,
+"Heh! As if a Gundam could ever lose!"
+]
+],
+"ev_eig20": [
+[
+0.0,
+1.84,
+"Mission complete!"
+]
+],
+"ev_eig21": [
+[
+0.0,
+2.14,
+"How about this!"
+]
+],
+"ev_eig22": [
+[
+0.0,
+1.99,
+"Take this!"
+]
+],
+"ev_eig23": [
+[
+0.0,
+2.8,
+"Behold the power of the Gundam!"
+]
+],
+"ev_eig24": [
+[
+0.0,
+2.03,
+"Try and take this!"
+]
+],
+"ev_eig25": [
+[
+0.0,
+3.15,
+"Let's see whose Gundam is stronger!"
+]
+],
+"ev_fil00": [
+[
+0.0,
+5.47,
+"Well then, shall we get going? Work, work."
+]
+],
+"ev_fil01": [
+[
+0.0,
+2.14,
+"There you go!"
+]
+],
+"ev_fil02": [
+[
+0.0,
+1.97,
+"Got you!"
+]
+],
+"ev_fil04": [
+[
+0.0,
+2.57,
+"I'll finish it with this one!"
+]
+],
+"ev_fil05": [
+[
+0.0,
+3.22,
+"Whoops, that was close."
+]
+],
+"ev_fil06": [
+[
+0.0,
+2.5,
+"Tch, my shield..."
+]
+],
+"ev_fil07": [
+[
+0.0,
+2.76,
+"Hey, hey, give me a break."
+]
+],
+"ev_fil08": [
+[
+0.0,
+4.2,
+"Kh, the enemy's fighting back harder than I thought."
+]
+],
+"ev_fil09": [
+[
+0.0,
+3.64,
+"Good grief, this has turned into a real mess."
+]
+],
+"ev_fil10": [
+[
+0.0,
+3.44,
+"Kh, they're desperate, too."
+]
+],
+"ev_fil11": [
+[
+0.0,
+3.36,
+"Ah, this one's had it. I'm ejecting!"
+]
+],
+"ev_fil12": [
+[
+0.0,
+4.6,
+"Damn, am I going to die in an iron coffin?"
+]
+],
+"ev_fil13": [
+[
+0.0,
+2.52,
+"Here comes the enemy."
+]
+],
+"ev_fil14": [
+[
+0.0,
+2.96,
+"Tch, guess I've got no choice..."
+]
+],
+"ev_fil15": [
+[
+0.0,
+4.3,
+"Good grief. Well, leave the rest to me."
+]
+],
+"ev_fil16": [
+[
+0.0,
+5.29,
+"Did they get you? You'll catch a cold if you sleep there."
+]
+],
+"ev_fil17": [
+[
+0.0,
+3.62,
+"That's what you get for sneaking around over there."
+]
+],
+"ev_fil18": [
+[
+0.0,
+3.3,
+"Enemies like these won't give me any trouble."
+]
+],
+"ev_fil19": [
+[
+0.0,
+4.59,
+"Sorry. I've decided that when I die, it'll be in bed."
+]
+],
+"ev_fil20": [
+[
+0.0,
+3.01,
+"Well, that's about how it's done."
+]
+],
+"ev_fil21": [
+[
+0.0,
+1.71,
+"Don't be mad!"
+]
+],
+"ev_fil23": [
+[
+0.0,
+2.76,
+"There! You're mine!"
+]
+],
+"ev_fil24": [
+[
+0.0,
+2.34,
+"Don't hold it against me!"
+]
+],
+"ev_fil25": [
+[
+0.0,
+7.91,
+"Wh-what? The output's rising. So this is EXAM. Can anyone handle a thing like this?"
+]
+],
+"ev_gad00": [
+[
+0.0,
+4.69,
+"To think that I, from the supply corps, have to fight."
+]
+],
+"ev_gad01": [
+[
+0.0,
+1.86,
+"You're green!"
+]
+],
+"ev_gad02": [
+[
+0.0,
+1.48,
+"Too slow!"
+]
+],
+"ev_gad04": [
+[
+0.0,
+2.83,
+"Take this!"
+]
+],
+"ev_gad05": [
+[
+0.0,
+3.99,
+"Not yet, not yet!"
+]
+],
+"ev_gad06": [
+[
+0.0,
+2.4,
+"Did they get my armor?!"
+]
+],
+"ev_gad07": [
+[
+0.0,
+3.94,
+"This much damage can be fixed in no time!"
+]
+],
+"ev_gad08": [
+[
+0.0,
+3.13,
+"Bah, just a scratch!"
+]
+],
+"ev_gad09": [
+[
+0.0,
+3.44,
+"Ooh... You're good!"
+]
+],
+"ev_gad10": [
+[
+0.0,
+3.1,
+"Hah, it still moves!"
+]
+],
+"ev_gad11": [
+[
+0.0,
+4.04,
+"To think that I would make such a blunder!"
+]
+],
+"ev_gad12": [
+[
+0.0,
+4.7,
+"Aagh! What a mobile suit..."
+]
+],
+"ev_gad13": [
+[
+0.0,
+3.09,
+"I've found the enemy! Leave this to me!"
+]
+],
+"ev_gad14": [
+[
+0.0,
+3.79,
+"There you are, enemy mobile suit!"
+]
+],
+"ev_gad15": [
+[
+0.0,
+3.92,
+"Oh, come on! What are you dawdling for?!"
+]
+],
+"ev_gad16": [
+[
+0.0,
+3.9,
+"They got you?! They got you, you say?!"
+]
+],
+"ev_gad17": [
+[
+0.0,
+4.55,
+"Ha ha ha ha! Green! You're still green!"
+]
+],
+"ev_gad18": [
+[
+0.0,
+4.41,
+"Heh heh heh. It's been a while since my last kill mark."
+]
+],
+"ev_gad19": [
+[
+0.0,
+4.16,
+"I'm not so slow that the likes of you can beat me!"
+]
+],
+"ev_gad20": [
+[
+0.0,
+7.59,
+"Ha ha ha! This Zaku has come through a hundred battles!"
+]
+],
+"ev_gad21": [
+[
+0.0,
+2.95,
+"This is how I fight!"
+]
+],
+"ev_gad22": [
+[
+0.0,
+4.2,
+"Rank amateur! You don't see what's around you!"
+]
+],
+"ev_gad23": [
+[
+0.0,
+2.37,
+"I'll throw everything I've got at you!"
+]
+],
+"ev_gad24": [
+[
+0.0,
+3.26,
+"I'll bring you down with one blow!"
+]
+],
+"ev_gad25": [
+[
+0.0,
+5.16,
+"Is that it?! The mobile suit the Federation built!"
+]
+],
+"ev_gar00": [
+[
+0.0,
+4.8,
+"Ground combat isn't to my taste, but it's a good chance to make a name for myself."
+]
+],
+"ev_gar01": [
+[
+0.0,
+1.39,
+"You're mine!"
+]
+],
+"ev_gar02": [
+[
+0.0,
+1.28,
+"Go down!"
+]
+],
+"ev_gar04": [
+[
+0.0,
+2.24,
+"Just a failure after all!"
+]
+],
+"ev_gar05": [
+[
+0.0,
+3.23,
+"Me, losing my cool?"
+]
+],
+"ev_gar06": [
+[
+0.0,
+3.36,
+"Did they get my shield?"
+]
+],
+"ev_gar07": [
+[
+0.0,
+3.04,
+"It seems to be on a whole other level from any mobile suit so far."
+]
+],
+"ev_gar08": [
+[
+0.0,
+2.07,
+"Tougher than I thought."
+]
+],
+"ev_gar09": [
+[
+0.0,
+3.99,
+"Like this I can't face my sister!"
+]
+],
+"ev_gar10": [
+[
+0.0,
+2.78,
+"I, too, am a man of the house of Zabi!"
+]
+],
+"ev_gar11": [
+[
+0.0,
+4.21,
+"Glory to the Principality of Zeon!"
+]
+],
+"ev_gar12": [
+[
+0.0,
+2.49,
+"Icelina! Forgive me!"
+]
+],
+"ev_gar13": [
+[
+0.0,
+1.97,
+"Beginning my attack now!"
+]
+],
+"ev_gar14": [
+[
+0.0,
+2.88,
+"The enemy! The credit for this will be mine!"
+]
+],
+"ev_gar15": [
+[
+0.0,
+2.63,
+"It seems we must rethink our plan."
+]
+],
+"ev_gar16": [
+[
+0.0,
+2.81,
+"What?! They got you?!"
+]
+],
+"ev_gar17": [
+[
+0.0,
+3.53,
+"We must bring down their leader and stop them..."
+]
+],
+"ev_gar18": [
+[
+0.0,
+1.4,
+"Did you see that?!"
+]
+],
+"ev_gar19": [
+[
+0.0,
+2.2,
+"I won! Icelina!"
+]
+],
+"ev_gar20": [
+[
+0.0,
+3.72,
+"With this, my honor is saved."
+]
+],
+"ev_gar21": [
+[
+0.0,
+1.78,
+"I'll bring you down!"
+]
+],
+"ev_gar22": [
+[
+0.0,
+2.19,
+"Let me have my moment of glory!"
+]
+],
+"ev_gar23": [
+[
+0.0,
+2.26,
+"With this I'm sure to win!"
+]
+],
+"ev_gar24": [
+[
+0.0,
+4.49,
+"You monster! Fall! Fall!"
+]
+],
+"ev_gar25": [
+[
+0.0,
+3.74,
+"Curse the Federation! What a mobile suit they've built!"
+]
+],
+"ev_gar26": [
+[
+0.0,
+2.74,
+"Char, you set me up! Char!"
+]
+],
+"ev_gar27": [
+[
+0.0,
+4.18,
+"This excuse for a mobile suit is worth the Zeon Cross?!"
+]
+],
+"ev_gia00": [
+[
+0.0,
+4.28,
+"Curse them, where have they crept off to?"
+]
+],
+"ev_gia01": [
+[
+0.0,
+2.36,
+"Not bad, mobile suit!"
+]
+],
+"ev_gia02": [
+[
+0.0,
+1.52,
+"We can do it!"
+]
+],
+"ev_gia04": [
+[
+0.0,
+2.65,
+"You can't pull off a trick like this!"
+]
+],
+"ev_gia05": [
+[
+0.0,
+2.28,
+"Uh! Not bad!"
+]
+],
+"ev_gia06": [
+[
+0.0,
+2.44,
+"Damn! My armor!"
+]
+],
+"ev_gia07": [
+[
+0.0,
+1.8,
+"You got me good!"
+]
+],
+"ev_gia08": [
+[
+0.0,
+3.87,
+"That's the Dom for you. Barely a scratch!"
+]
+],
+"ev_gia09": [
+[
+0.0,
+4.56,
+"That pilot is a Newtype, no doubt about it!"
+]
+],
+"ev_gia11": [
+[
+0.0,
+2.9,
+"W-without avenging my comrades..."
+]
+],
+"ev_gia12": [
+[
+0.0,
+2.8,
+"To only this many mobile suits..."
+]
+],
+"ev_gia13": [
+[
+0.0,
+3.56,
+"Enemy in sight! Beginning my attack now!"
+]
+],
+"ev_gia14": [
+[
+0.0,
+1.78,
+"There they are!"
+]
+],
+"ev_gia15": [
+[
+0.0,
+9.52,
+"Th-they got you?! O soul, fly to space and drift forever in joy."
+]
+],
+"ev_gia16": [
+[
+0.0,
+1.74,
+"Did you take a direct hit?!"
+]
+],
+"ev_gia17": [
+[
+0.0,
+2.22,
+"Hmph! Too soft!"
+]
+],
+"ev_gia18": [
+[
+0.0,
+2.6,
+"You had the bad luck to meet me!"
+]
+],
+"ev_gia19": [
+[
+0.0,
+3.61,
+"This is Gaia of the Black Tri-Stars. Target destroyed!"
+]
+],
+"ev_gia20": [
+[
+0.0,
+3.09,
+"Ha ha ha, that's how it's done!"
+]
+],
+"ev_gia21": [
+[
+0.0,
+2.35,
+"Here I come!"
+]
+],
+"ev_gia22": [
+[
+0.0,
+1.41,
+"Take this!"
+]
+],
+"ev_gia23": [
+[
+0.0,
+2.86,
+"All right, I'll finish you here!"
+]
+],
+"ev_gia24": [
+[
+0.0,
+1.71,
+"How about this!"
+]
+],
+"ev_gia25": [
+[
+0.0,
+4.86,
+"Hmph! The Federation's mobile suit isn't what the rumors make it out to be!"
+]
+],
+"ev_gia26": [
+[
+0.0,
+3.56,
+"What?! It used me as a stepping stone?!"
+]
+],
+"ev_gia27": [
+[
+0.0,
+3.12,
+"Hit the mobile suit with a Jet Stream Attack!"
+]
+],
+"ev_gne00": [
+[
+0.0,
+3.25,
+"Once I've earned some glory, I'll have it made."
+]
+],
+"ev_gne02": [
+[
+0.0,
+1.68,
+"Take this!"
+]
+],
+"ev_gne03": [
+[
+0.0,
+1.94,
+"I've got to do it..."
+]
+],
+"ev_gne04": [
+[
+0.0,
+1.87,
+"Go down!"
+]
+],
+"ev_gne05": [
+[
+0.0,
+2.43,
+"M-my balance..."
+]
+],
+"ev_gne06": [
+[
+0.0,
+2.52,
+"Kh, my armor!"
+]
+],
+"ev_gne07": [
+[
+0.0,
+3.29,
+"Wh-what a mobile suit!"
+]
+],
+"ev_gne08": [
+[
+0.0,
+3.01,
+"Whoa! What was that just now?!"
+]
+],
+"ev_gne09": [
+[
+0.0,
+2.74,
+"Help me!"
+]
+],
+"ev_gne10": [
+[
+0.0,
+3.23,
+"Damn it, what the hell is this?!"
+]
+],
+"ev_gne11": [
+[
+0.0,
+4.01,
+"I-I don't want to die!"
+]
+],
+"ev_gne13": [
+[
+0.0,
+4.6,
+"This mobile suit's scared."
+]
+],
+"ev_gne14": [
+[
+0.0,
+2.43,
+"Enemy mobile suit sighted!"
+]
+],
+"ev_gne15": [
+[
+0.0,
+1.79,
+"They got you already?!"
+]
+],
+"ev_gne16": [
+[
+0.0,
+3.55,
+"At this rate, the enemy will only..."
+]
+],
+"ev_gne17": [
+[
+0.0,
+1.91,
+"What a pushover."
+]
+],
+"ev_gne18": [
+[
+0.0,
+4.24,
+"Heh heh, the sooner you take out an enemy, the better."
+]
+],
+"ev_gne19": [
+[
+0.0,
+3.93,
+"I did it! I got the enemy!"
+]
+],
+"ev_gne20": [
+[
+0.0,
+3.61,
+"Now I'll get that promotion, too."
+]
+],
+"ev_gne21": [
+[
+0.0,
+2.55,
+"Take this, I said!"
+]
+],
+"ev_gne23": [
+[
+0.0,
+3.32,
+"I'll do it. No matter how thick its armor is."
+]
+],
+"ev_gne24": [
+[
+0.0,
+2.88,
+"If we're going to hit them, it's now!"
+]
+],
+"ev_gne25": [
+[
+0.0,
+3.58,
+"A new model? Weren't they just parts?"
+]
+],
+"ev_gsk00": [
+[
+0.0,
+3.2,
+"All right, shall we begin?"
+]
+],
+"ev_gsk01": [
+[
+0.0,
+2.12,
+"There!"
+]
+],
+"ev_gsk02": [
+[
+0.0,
+1.63,
+"You're mine!"
+]
+],
+"ev_gsk03": [
+[
+0.0,
+1.35,
+"Too soft!"
+]
+],
+"ev_gsk04": [
+[
+0.0,
+2.06,
+"That ought to be the end!"
+]
+],
+"ev_gsk05": [
+[
+0.0,
+3.26,
+"Hey, hey, that hurts."
+]
+],
+"ev_gsk06": [
+[
+0.0,
+5.73,
+"Whoa! Defense is down! Well, it's no big problem."
+]
+],
+"ev_gsk07": [
+[
+0.0,
+3.31,
+"Even a bad shot hits if he fires enough, I guess."
+]
+],
+"ev_gsk08": [
+[
+0.0,
+3.59,
+"You hit me? Not bad."
+]
+],
+"ev_gsk09": [
+[
+0.0,
+2.79,
+"I felt that one a little!"
+]
+],
+"ev_gsk10": [
+[
+0.0,
+2.55,
+"Shouldn't let my guard down."
+]
+],
+"ev_gsk11": [
+[
+0.0,
+3.92,
+"Sorry, Commander! I'm ejecting!"
+]
+],
+"ev_gsk12": [
+[
+0.0,
+4.15,
+"Boss! I blew it! I'm ejecting!"
+]
+],
+"ev_gsk13": [
+[
+0.0,
+2.36,
+"Boss! Enemies!"
+]
+],
+"ev_gsk14": [
+[
+0.0,
+3.11,
+"This is Garsky! Enemy machine sighted!"
+]
+],
+"ev_gsk15": [
+[
+0.0,
+4.28,
+"Jake, what happened to your usual spirit?"
+]
+],
+"ev_gsk16": [
+[
+0.0,
+4.89,
+"Ha ha, looks like you got careless, Jake."
+]
+],
+"ev_gsk17": [
+[
+0.0,
+3.94,
+"This is Garsky. Got one. Next is..."
+]
+],
+"ev_gsk18": [
+[
+0.0,
+2.81,
+"It's Garsky! I took one down!"
+]
+],
+"ev_gsk19": [
+[
+0.0,
+3.94,
+"This is Garsky. Got one. Next is..."
+]
+],
+"ev_gsk20": [
+[
+0.0,
+2.81,
+"It's Garsky! I took one down!"
+]
+],
+"ev_gsk21": [
+[
+0.0,
+3.17,
+"Come on, come on, your guard is weak!"
+]
+],
+"ev_gsk22": [
+[
+0.0,
+1.84,
+"Too soft! Too soft!"
+]
+],
+"ev_gsk23": [
+[
+0.0,
+2.78,
+"Sorry, but it's my job."
+]
+],
+"ev_gsk24": [
+[
+0.0,
+2.17,
+"Can you dodge this?!"
+]
+],
+"ev_hya00": [
+[
+0.0,
+3.46,
+"Kai's doing it all alone, right? I can do it, too!"
+]
+],
+"ev_hya01": [
+[
+0.0,
+2.42,
+"P-please hit!"
+]
+],
+"ev_hya03": [
+[
+0.0,
+1.56,
+"How about this!"
+]
+],
+"ev_hya05": [
+[
+0.0,
+2.41,
+"Whoa! My balance..."
+]
+],
+"ev_hya06": [
+[
+0.0,
+2.91,
+"Whoa! M-my armor!"
+]
+],
+"ev_hya07": [
+[
+0.0,
+3.3,
+"Damn it! I won't lose over something like this!"
+]
+],
+"ev_hya08": [
+[
+0.0,
+3.21,
+"With this much damage I can still go on!"
+]
+],
+"ev_hya09": [
+[
+0.0,
+1.97,
+"Hold together! Please!"
+]
+],
+"ev_hya10": [
+[
+0.0,
+3.95,
+"They got me pretty badly, but I'll do it!"
+]
+],
+"ev_hya11": [
+[
+0.0,
+4.68,
+"Damn it! Move! Move!"
+]
+],
+"ev_hya12": [
+[
+0.0,
+4.34,
+"Damn it! I'm hit! Is this the end?!"
+]
+],
+"ev_hya13": [
+[
+0.0,
+3.24,
+"E-enemies! I've got no choice but to fight!"
+]
+],
+"ev_hya14": [
+[
+0.0,
+2.08,
+"There! The enemy!"
+]
+],
+"ev_hya15": [
+[
+0.0,
+3.0,
+"Damn, what should I do..."
+]
+],
+"ev_hya16": [
+[
+0.0,
+2.81,
+"You damned mobile suit! How dare you!"
+]
+],
+"ev_hya17": [
+[
+0.0,
+4.63,
+"Phew, enemy destroyed! Even I can do this much!"
+]
+],
+"ev_hya18": [
+[
+0.0,
+1.79,
+"Enemy destroyed!"
+]
+],
+"ev_hya19": [
+[
+0.0,
+4.22,
+"Did you see? If Amuro can do it, so can I!"
+]
+],
+"ev_hya20": [
+[
+0.0,
+3.3,
+"I-I did it! I beat an enemy!"
+]
+],
+"ev_hya21": [
+[
+0.0,
+1.16,
+"Now!"
+]
+],
+"ev_hya22": [
+[
+0.0,
+2.49,
+"Now's my chance! Go!"
+]
+],
+"ev_hya23": [
+[
+0.0,
+2.76,
+"I can do it! I can do it, too!"
+]
+],
+"ev_hya24": [
+[
+0.0,
+1.74,
+"Take this!!"
+]
+],
+"ev_hya25": [
+[
+0.0,
+2.83,
+"You Dom! You Dom!"
+]
+],
+"ev_jak00": [
+[
+0.0,
+2.92,
+"For me, a mission like this is..."
+]
+],
+"ev_jak01": [
+[
+0.0,
+1.45,
+"Take this!"
+]
+],
+"ev_jak02": [
+[
+0.0,
+1.5,
+"You're mine!"
+]
+],
+"ev_jak03": [
+[
+0.0,
+1.4,
+"There!!"
+]
+],
+"ev_jak04": [
+[
+0.0,
+2.13,
+"I'll send you to the other side!"
+]
+],
+"ev_jak05": [
+[
+0.0,
+3.24,
+"Impossible... Me, of all people..."
+]
+],
+"ev_jak06": [
+[
+0.0,
+3.64,
+"Defense is down. That should make a fair handicap."
+]
+],
+"ev_jak07": [
+[
+0.0,
+1.83,
+"You managed to hit me?"
+]
+],
+"ev_jak08": [
+[
+0.0,
+2.62,
+"Lucky shots are scary."
+]
+],
+"ev_jak09": [
+[
+0.0,
+3.53,
+"Don't underestimate me!"
+]
+],
+"ev_jak10": [
+[
+0.0,
+3.23,
+"You're ten years too early to beat me!"
+]
+],
+"ev_jak11": [
+[
+0.0,
+5.18,
+"Kh, how humiliating. I'm abandoning my mobile suit."
+]
+],
+"ev_jak12": [
+[
+0.0,
+3.87,
+"Impossible... E-ejecting..."
+]
+],
+"ev_jak13": [
+[
+0.0,
+2.76,
+"This is Jake. Enemy machine sighted!"
+]
+],
+"ev_jak14": [
+[
+0.0,
+2.67,
+"This is Jake. I found the enemy."
+]
+],
+"ev_jak15": [
+[
+0.0,
+4.55,
+"Garsky! You damned Federation soldiers, you'll pay for that!"
+]
+],
+"ev_jak16": [
+[
+0.0,
+3.54,
+"Garsky, leave the rest to me."
+]
+],
+"ev_jak17": [
+[
+0.0,
+2.87,
+"This is Jake. One machine dealt with."
+]
+],
+"ev_jak18": [
+[
+0.0,
+2.82,
+"This is Jake. Enemy machine erased."
+]
+],
+"ev_jak19": [
+[
+0.0,
+2.87,
+"This is Jake. One machine dealt with."
+]
+],
+"ev_jak20": [
+[
+0.0,
+2.82,
+"This is Jake. Enemy machine erased."
+]
+],
+"ev_jak21": [
+[
+0.0,
+1.96,
+"You're wide open!"
+]
+],
+"ev_jak22": [
+[
+0.0,
+4.23,
+"Take this! Jake Attack!"
+]
+],
+"ev_jak23": [
+[
+0.0,
+3.09,
+"I'll put you to sleep with my own hands!"
+]
+],
+"ev_jak24": [
+[
+0.0,
+3.0,
+"This is where we say goodbye."
+]
+],
+"ev_kai00": [
+[
+0.0,
+3.81,
+"Good grief. They call this a fighting force?"
+]
+],
+"ev_kai01": [
+[
+0.0,
+1.14,
+"There!"
+]
+],
+"ev_kai02": [
+[
+0.0,
+1.19,
+"Hit!"
+]
+],
+"ev_kai04": [
+[
+0.0,
+1.51,
+"You're not getting away!"
+]
+],
+"ev_kai06": [
+[
+0.0,
+3.88,
+"M-my armor... Is this mobile suit going to be all right?"
+]
+],
+"ev_kai07": [
+[
+0.0,
+2.15,
+"Damn! Not yet!"
+]
+],
+"ev_kai08": [
+[
+0.0,
+1.99,
+"What a klutz I am!"
+]
+],
+"ev_kai09": [
+[
+0.0,
+3.31,
+"Whoa! This may be a little bad."
+]
+],
+"ev_kai10": [
+[
+0.0,
+2.88,
+"Oh no... It's not going to last..."
+]
+],
+"ev_kai11": [
+[
+0.0,
+2.48,
+"D-damn! I slipped up!"
+]
+],
+"ev_kai12": [
+[
+0.0,
+3.18,
+"Aagh! It's gonna blow!!"
+]
+],
+"ev_kai14": [
+[
+0.0,
+3.6,
+"Whoops, here they come, our enemies!"
+]
+],
+"ev_kai15": [
+[
+0.0,
+3.64,
+"Tch, so it's get them or be gotten!"
+]
+],
+"ev_kai16": [
+[
+0.0,
+3.27,
+"They got you? That was fast! Too fast!"
+]
+],
+"ev_kai17": [
+[
+0.0,
+3.33,
+"One order, coming right up! Okay, who's next?"
+]
+],
+"ev_kai18": [
+[
+0.0,
+2.81,
+"I did it! Serves you right!"
+]
+],
+"ev_kai19": [
+[
+0.0,
+3.74,
+"I-I did it! I destroyed the enemy!"
+]
+],
+"ev_kai20": [
+[
+0.0,
+3.34,
+"This is Kai! Guncannon! Enemy destroyed!"
+]
+],
+"ev_kai21": [
+[
+0.0,
+3.2,
+"E-even I can... Even I can!"
+]
+],
+"ev_kai22": [
+[
+0.0,
+1.28,
+"Here I go!"
+]
+],
+"ev_kai23": [
+[
+0.0,
+2.64,
+"I won't let you do as you please anymore!"
+]
+],
+"ev_kai24": [
+[
+0.0,
+2.47,
+"Don't you take me lightly!"
+]
+],
+"ev_kai25": [
+[
+0.0,
+5.57,
+"Miharu, I won't be sad anymore. I'll hit the enemy. Hard."
+]
+],
+"ev_kar00": [
+[
+0.0,
+5.14,
+"Let's see how good you are first. Go on, shoot away!"
+]
+],
+"ev_kar01": [
+[
+0.0,
+1.34,
+"Go!"
+]
+],
+"ev_kar02": [
+[
+0.0,
+2.12,
+"Damn it, hit!"
+]
+],
+"ev_kar03": [
+[
+0.0,
+1.43,
+"You won't get away!"
+]
+],
+"ev_kar05": [
+[
+0.0,
+2.26,
+"Ugh! What are you doing!"
+]
+],
+"ev_kar06": [
+[
+0.0,
+3.44,
+"My shield's gone. What a mess."
+]
+],
+"ev_kar07": [
+[
+0.0,
+2.97,
+"Don't make me laugh. Is that all you've got?"
+]
+],
+"ev_kar08": [
+[
+0.0,
+3.32,
+"Kh, you're not taking me seriously, are you?"
+]
+],
+"ev_kar09": [
+[
+0.0,
+4.57,
+"It still moves. I'm grateful for what a mobile suit can take."
+]
+],
+"ev_kar10": [
+[
+0.0,
+3.53,
+"Hmph, not bad at all."
+]
+],
+"ev_kar11": [
+[
+0.0,
+2.79,
+"I've been made a fool of!"
+]
+],
+"ev_kar12": [
+[
+0.0,
+2.1,
+"Damn it!"
+]
+],
+"ev_kar13": [
+[
+0.0,
+2.46,
+"Enemy! Got you in sight!"
+]
+],
+"ev_kar14": [
+[
+0.0,
+4.61,
+"Here they come. Enemy mobile suit sighted!"
+]
+],
+"ev_kar15": [
+[
+0.0,
+4.44,
+"Damn, this one's going to be trouble."
+]
+],
+"ev_kar16": [
+[
+0.0,
+2.89,
+"So that one was a cut above you!"
+]
+],
+"ev_kar17": [
+[
+0.0,
+3.33,
+"I'm telling you, you're just not good enough."
+]
+],
+"ev_kar18": [
+[
+0.0,
+2.66,
+"Go and practice a little more."
+]
+],
+"ev_kar19": [
+[
+0.0,
+3.35,
+"Ha! So it's finally settled!"
+]
+],
+"ev_kar20": [
+[
+0.0,
+3.73,
+"Phew, you really gave me a hard time."
+]
+],
+"ev_kar21": [
+[
+0.0,
+1.76,
+"Come back when you're better!"
+]
+],
+"ev_kar22": [
+[
+0.0,
+2.25,
+"We're not on the same level!"
+]
+],
+"ev_kar23": [
+[
+0.0,
+1.63,
+"Damn you!"
+]
+],
+"ev_kar24": [
+[
+0.0,
+2.17,
+"You greenhorn!!"
+]
+],
+"ev_kar25": [
+[
+0.0,
+3.99,
+"Well, well. This one looks like it can fight."
+]
+],
+"ev_kou00": [
+[
+0.0,
+1.82,
+"I'm a pilot, too!"
+]
+],
+"ev_kou01": [
+[
+0.0,
+1.03,
+"All right!"
+]
+],
+"ev_kou02": [
+[
+0.0,
+1.23,
+"There!"
+]
+],
+"ev_kou04": [
+[
+0.0,
+2.01,
+"You're mine!"
+]
+],
+"ev_kou06": [
+[
+0.0,
+2.28,
+"M-my shield..."
+]
+],
+"ev_kou07": [
+[
+0.0,
+2.93,
+"I can't afford to lose!"
+]
+],
+"ev_kou08": [
+[
+0.0,
+3.02,
+"But I've got to do it!"
+]
+],
+"ev_kou09": [
+[
+0.0,
+3.96,
+"Damn it! I'm not going down that easily!"
+]
+],
+"ev_kou10": [
+[
+0.0,
+2.14,
+"Not yet!!"
+]
+],
+"ev_kou11": [
+[
+0.0,
+3.55,
+"The Core Fighter's... no good..."
+]
+],
+"ev_kou13": [
+[
+0.0,
+2.97,
+"Enemy machine sighted! Charging!"
+]
+],
+"ev_kou14": [
+[
+0.0,
+2.8,
+"This is Uraki. I've found the enemy!"
+]
+],
+"ev_kou15": [
+[
+0.0,
+1.97,
+"Ah, no!"
+]
+],
+"ev_kou16": [
+[
+0.0,
+2.89,
+"Damn it! Please be alive!"
+]
+],
+"ev_kou17": [
+[
+0.0,
+3.45,
+"Not this one either! Where's the real target?!"
+]
+],
+"ev_kou18": [
+[
+0.0,
+3.44,
+"I did it! Huh? No!"
+]
+],
+"ev_kou19": [
+[
+0.0,
+4.24,
+"Did I win? That's the Gundam for you."
+]
+],
+"ev_kou20": [
+[
+0.0,
+3.68,
+"This battlefield... is hell!"
+]
+],
+"ev_kou21": [
+[
+0.0,
+1.93,
+"Take this!!!"
+]
+],
+"ev_kou22": [
+[
+0.0,
+2.03,
+"I won't let you do as you please!"
+]
+],
+"ev_kou23": [
+[
+0.0,
+1.94,
+"This will bring you down!"
+]
+],
+"ev_kou24": [
+[
+0.0,
+1.66,
+"How's that!!"
+]
+],
+"ev_kou25": [
+[
+0.0,
+3.65,
+"I knew it, it's the same Gundam type!"
+]
+],
+"ev_lay00": [
+[
+0.0,
+4.21,
+"I'll show you how a Federation MS pilot fights."
+]
+],
+"ev_lay01": [
+[
+0.0,
+1.41,
+"There!"
+]
+],
+"ev_lay02": [
+[
+0.0,
+1.33,
+"Take this!"
+]
+],
+"ev_lay04": [
+[
+0.0,
+2.18,
+"I'll end it with this!"
+]
+],
+"ev_lay05": [
+[
+0.0,
+1.94,
+"Tch, damn!"
+]
+],
+"ev_lay06": [
+[
+0.0,
+3.9,
+"They got my shield? Then I'll win with mobility!"
+]
+],
+"ev_lay07": [
+[
+0.0,
+2.35,
+"This isn't someone I can take lightly."
+]
+],
+"ev_lay08": [
+[
+0.0,
+2.48,
+"You're pretty good!"
+]
+],
+"ev_lay09": [
+[
+0.0,
+2.12,
+"This is nothing!"
+]
+],
+"ev_lay10": [
+[
+0.0,
+2.87,
+"Ugh, you got me good!"
+]
+],
+"ev_lay11": [
+[
+0.0,
+3.76,
+"This is Fang 1. Sorry! I'm ejecting!"
+]
+],
+"ev_lay12": [
+[
+0.0,
+4.69,
+"Kh, won't it work unless I rethink my tactics?!"
+]
+],
+"ev_lay13": [
+[
+0.0,
+1.56,
+"Enemy machine sighted!"
+]
+],
+"ev_lay14": [
+[
+0.0,
+2.54,
+"Fang 1, engaging!"
+]
+],
+"ev_lay15": [
+[
+0.0,
+2.82,
+"This happened with me around... I'm sorry."
+]
+],
+"ev_lay16": [
+[
+0.0,
+3.13,
+"Our formation's broken! In that case...!"
+]
+],
+"ev_lay17": [
+[
+0.0,
+2.81,
+"The way I fight can't be wrong!"
+]
+],
+"ev_lay18": [
+[
+0.0,
+1.81,
+"You were out of luck."
+]
+],
+"ev_lay19": [
+[
+0.0,
+5.9,
+"Fighting won't bring real peace of mind, but for now all we can do is fight."
+]
+],
+"ev_lay20": [
+[
+0.0,
+3.2,
+"Sorry. Don't hold it against me."
+]
+],
+"ev_lay21": [
+[
+0.0,
+2.02,
+"All right, now!"
+]
+],
+"ev_lay22": [
+[
+0.0,
+2.18,
+"There's such a thing as strategy!"
+]
+],
+"ev_lay23": [
+[
+0.0,
+2.1,
+"I can see all of you like that!"
+]
+],
+"ev_lay24": [
+[
+0.0,
+2.85,
+"This one blow will go right through you!"
+]
+],
+"ev_leo00": [
+[
+0.0,
+5.24,
+"All right, time to start my own battle. Going in!"
+]
+],
+"ev_leo01": [
+[
+0.0,
+1.08,
+"I'll hit you!"
+]
+],
+"ev_leo02": [
+[
+0.0,
+1.42,
+"You're mine!"
+]
+],
+"ev_leo03": [
+[
+0.0,
+1.82,
+"If it's close combat...!"
+]
+],
+"ev_leo04": [
+[
+0.0,
+2.31,
+"I just hope this is the end of it!"
+]
+],
+"ev_leo06": [
+[
+0.0,
+5.37,
+"Kh, my shield... I'm still all right, somehow."
+]
+],
+"ev_leo07": [
+[
+0.0,
+2.19,
+"I only let my guard down a little."
+]
+],
+"ev_leo08": [
+[
+0.0,
+3.54,
+"I'll have to be more careful than ever."
+]
+],
+"ev_leo09": [
+[
+0.0,
+2.58,
+"It seems I've got no choice!"
+]
+],
+"ev_leo10": [
+[
+0.0,
+4.62,
+"It's frighteningly strong. But I can still go on!"
+]
+],
+"ev_leo11": [
+[
+0.0,
+3.15,
+"This is Fang 2! Unable to continue fighting!"
+]
+],
+"ev_leo12": [
+[
+0.0,
+3.76,
+"Looks like it'll be a long vacation."
+]
+],
+"ev_leo13": [
+[
+0.0,
+2.23,
+"Enemy mobile suit sighted!"
+]
+],
+"ev_leo14": [
+[
+0.0,
+2.32,
+"Fang 2, ready for combat!"
+]
+],
+"ev_leo15": [
+[
+0.0,
+2.9,
+"Ugh, it can't be helped..."
+]
+],
+"ev_leo16": [
+[
+0.0,
+3.59,
+"And I thought we had the best team."
+]
+],
+"ev_leo17": [
+[
+0.0,
+2.96,
+"You should do your job a little better."
+]
+],
+"ev_leo18": [
+[
+0.0,
+3.77,
+"Enemy machine destroyed! Staying here on lookout!"
+]
+],
+"ev_leo19": [
+[
+0.0,
+6.68,
+"Hmph. As the army broadcast would put it: \"After fierce fighting, a safe victory.\""
+]
+],
+"ev_leo20": [
+[
+0.0,
+4.56,
+"In war, you sometimes have to make cruel choices."
+]
+],
+"ev_leo21": [
+[
+0.0,
+1.89,
+"Not good! After them!"
+]
+],
+"ev_leo22": [
+[
+0.0,
+1.66,
+"Going in at full power!"
+]
+],
+"ev_leo23": [
+[
+0.0,
+2.91,
+"You're dangerous! I'll make sure you go down!"
+]
+],
+"ev_leo24": [
+[
+0.0,
+2.29,
+"If this hits, it's fatal!"
+]
+],
+"ev_mie00": [
+[
+0.0,
+3.46,
+"Come on, then! I'll teach you how to fight!"
+]
+],
+"ev_mie01": [
+[
+0.0,
+2.5,
+"Heh heh! You're mine!"
+]
+],
+"ev_mie02": [
+[
+0.0,
+1.97,
+"I'm itching to go!"
+]
+],
+"ev_mie03": [
+[
+0.0,
+1.45,
+"There!"
+]
+],
+"ev_mie04": [
+[
+0.0,
+2.3,
+"Hurry up and go to sleep."
+]
+],
+"ev_mie06": [
+[
+0.0,
+3.05,
+"Hmph, did they get my armor?"
+]
+],
+"ev_mie07": [
+[
+0.0,
+2.01,
+"What?"
+]
+],
+"ev_mie08": [
+[
+0.0,
+3.9,
+"Heh heh heh. Is that supposed to be an attack?"
+]
+],
+"ev_mie09": [
+[
+0.0,
+3.61,
+"Ugh! That sobered me up!"
+]
+],
+"ev_mie10": [
+[
+0.0,
+3.79,
+"Not good! They'll give me hell when I get back!"
+]
+],
+"ev_mie11": [
+[
+0.0,
+3.02,
+"Oh no, maybe I had too much to drink."
+]
+],
+"ev_mie12": [
+[
+0.0,
+3.48,
+"To think I'd mess up like this!"
+]
+],
+"ev_mie13": [
+[
+0.0,
+1.82,
+"Enemy sighted!"
+]
+],
+"ev_mie14": [
+[
+0.0,
+3.19,
+"In range! Come and get me!"
+]
+],
+"ev_mie15": [
+[
+0.0,
+2.81,
+"Hm? Ah, damn it!"
+]
+],
+"ev_mie16": [
+[
+0.0,
+2.55,
+"Th-this is bad!"
+]
+],
+"ev_mie17": [
+[
+0.0,
+2.95,
+"Now the credit's all mine."
+]
+],
+"ev_mie18": [
+[
+0.0,
+2.74,
+"That was no challenge at all!"
+]
+],
+"ev_mie19": [
+[
+0.0,
+3.37,
+"That's what the Cyclops Team can do!"
+]
+],
+"ev_mie20": [
+[
+0.0,
+3.9,
+"Heh heh heh, mission complete."
+]
+],
+"ev_mie21": [
+[
+0.0,
+2.37,
+"Here I come!"
+]
+],
+"ev_mie22": [
+[
+0.0,
+1.92,
+"Take this!"
+]
+],
+"ev_mie23": [
+[
+0.0,
+3.44,
+"I'll crush every last one of you!"
+]
+],
+"ev_mie24": [
+[
+0.0,
+3.36,
+"Hold still! It'll be over soon!"
+]
+],
+"ev_mie25": [
+[
+0.0,
+3.42,
+"You monster! I'll bust you up!"
+]
+],
+"ev_mik00": [
+[
+0.0,
+5.78,
+"You'll wear yourself out if you're so tense! Relax! Relax! Let's finish up quick and go home!"
+]
+],
+"ev_mik01": [
+[
+0.0,
+1.44,
+"You're mine!"
+]
+],
+"ev_mik02": [
+[
+0.0,
+1.24,
+"Got you!"
+]
+],
+"ev_mik04": [
+[
+0.0,
+3.62,
+"Come on! This one settles it!"
+]
+],
+"ev_mik05": [
+[
+0.0,
+1.77,
+"Kh! I blew it!"
+]
+],
+"ev_mik06": [
+[
+0.0,
+4.51,
+"Aagh! Defense is down! Somebody do something!"
+]
+],
+"ev_mik07": [
+[
+0.0,
+2.67,
+"Now I'll show you what I can really do!"
+]
+],
+"ev_mik08": [
+[
+0.0,
+3.8,
+"You're pretty good. Heh, I'm itching to go."
+]
+],
+"ev_mik09": [
+[
+0.0,
+2.89,
+"There's no such thing as an easy job."
+]
+],
+"ev_mik10": [
+[
+0.0,
+3.69,
+"You just don't know when to give up!"
+]
+],
+"ev_mik11": [
+[
+0.0,
+2.84,
+"This is no good! I'm ejecting!"
+]
+],
+"ev_mik12": [
+[
+0.0,
+3.75,
+"This is Fang 3! I blew it! Mission failed!"
+]
+],
+"ev_mik13": [
+[
+0.0,
+3.14,
+"This is Fang 3! I found the enemy!"
+]
+],
+"ev_mik14": [
+[
+0.0,
+2.46,
+"Right on the spot, face to face."
+]
+],
+"ev_mik15": [
+[
+0.0,
+4.9,
+"Damn it! More work for me! Do I at least get a bonus?!"
+]
+],
+"ev_mik16": [
+[
+0.0,
+2.92,
+"Damn, I couldn't save you..."
+]
+],
+"ev_mik17": [
+[
+0.0,
+5.2,
+"All right! Target destroyed! Staying here on lookout!"
+]
+],
+"ev_mik18": [
+[
+0.0,
+4.81,
+"Enemy destroyed! That noisy one's quiet at last!"
+]
+],
+"ev_mik19": [
+[
+0.0,
+4.4,
+"I did it! For me, a mission like this is easy, easy!"
+]
+],
+"ev_mik20": [
+[
+0.0,
+4.15,
+"Phew, now I'm really tired. Let's go home!"
+]
+],
+"ev_mik21": [
+[
+0.0,
+2.25,
+"You left yourself wide open!"
+]
+],
+"ev_mik22": [
+[
+0.0,
+2.06,
+"Here I go, with all I've got!"
+]
+],
+"ev_mik23": [
+[
+0.0,
+2.28,
+"I've got to get them before they get me!"
+]
+],
+"ev_mik24": [
+[
+0.0,
+2.85,
+"There! Farewell fireworks for you!"
+]
+],
+"ev_nim00": [
+[
+0.0,
+3.2,
+"Let's settle which of us is the true knight!"
+]
+],
+"ev_nim01": [
+[
+0.0,
+1.86,
+"You don't know your place!"
+]
+],
+"ev_nim02": [
+[
+0.0,
+1.37,
+"Small fry!"
+]
+],
+"ev_nim04": [
+[
+0.0,
+1.74,
+"This is the end!"
+]
+],
+"ev_nim05": [
+[
+0.0,
+1.95,
+"Is it the difference in our machines?!"
+]
+],
+"ev_nim06": [
+[
+0.0,
+2.75,
+"Did they get my armor?! But still..."
+]
+],
+"ev_nim07": [
+[
+0.0,
+4.15,
+"I am a chosen knight. This is nothing!"
+]
+],
+"ev_nim08": [
+[
+0.0,
+4.59,
+"Ha ha ha ha! You can't bring me down with that!"
+]
+],
+"ev_nim09": [
+[
+0.0,
+3.99,
+"I will not lose to the likes of you!"
+]
+],
+"ev_nim10": [
+[
+0.0,
+4.54,
+"A direct hit? I took a direct hit?!"
+]
+],
+"ev_nim11": [
+[
+0.0,
+3.83,
+"Tch, so the difference in our machines shows!"
+]
+],
+"ev_nim12": [
+[
+0.0,
+6.42,
+"I am a knight. There's no way I could lose to one like you!"
+]
+],
+"ev_nim13": [
+[
+0.0,
+2.64,
+"Come to be my prey, have you?"
+]
+],
+"ev_nim14": [
+[
+0.0,
+2.53,
+"You're unlucky that I found you!"
+]
+],
+"ev_nim15": [
+[
+0.0,
+2.64,
+"Hmph, dead weight."
+]
+],
+"ev_nim16": [
+[
+0.0,
+3.05,
+"Did they get you? No matter!"
+]
+],
+"ev_nim17": [
+[
+0.0,
+2.96,
+"Fool! This is your punishment!"
+]
+],
+"ev_nim18": [
+[
+0.0,
+2.71,
+"This is what happens when you come at me!"
+]
+],
+"ev_nim19": [
+[
+0.0,
+3.41,
+"Your mistake was challenging me!"
+]
+],
+"ev_nim20": [
+[
+0.0,
+3.67,
+"Regret it in the next world!"
+]
+],
+"ev_nim21": [
+[
+0.0,
+1.92,
+"You're in my way!"
+]
+],
+"ev_nim22": [
+[
+0.0,
+2.38,
+"This is the power of EXAM!"
+]
+],
+"ev_nim23": [
+[
+0.0,
+2.31,
+"Face the judgment of EXAM!"
+]
+],
+"ev_nim24": [
+[
+0.0,
+2.74,
+"Be judged by my hand!"
+]
+],
+"ev_nim25": [
+[
+0.0,
+4.09,
+"EXAM need only live up to my expectations!"
+]
+],
+"ev_nim26": [
+[
+0.0,
+3.06,
+"EXAM System, stand by!"
+]
+],
+"ev_nor00": [
+[
+0.0,
+7.05,
+"A man's life is measured by what he has achieved. I shall carry out this mission splendidly!"
+]
+],
+"ev_nor01": [
+[
+0.0,
+1.42,
+"You're mine!"
+]
+],
+"ev_nor02": [
+[
+0.0,
+1.29,
+"There!"
+]
+],
+"ev_nor04": [
+[
+0.0,
+1.87,
+"I win!"
+]
+],
+"ev_nor05": [
+[
+0.0,
+1.7,
+"Heh, not bad!"
+]
+],
+"ev_nor06": [
+[
+0.0,
+2.59,
+"I never needed a shield!"
+]
+],
+"ev_nor07": [
+[
+0.0,
+2.45,
+"Hmph, is that all!"
+]
+],
+"ev_nor08": [
+[
+0.0,
+3.2,
+"Ha ha ha! You entertain me!"
+]
+],
+"ev_nor09": [
+[
+0.0,
+4.41,
+"Lady Aina, I have found the place where I shall die."
+]
+],
+"ev_nor10": [
+[
+0.0,
+2.48,
+"It's about time I made my move!"
+]
+],
+"ev_nor11": [
+[
+0.0,
+2.56,
+"Hmph! How careless of me!"
+]
+],
+"ev_nor12": [
+[
+0.0,
+4.38,
+"To be beaten proves one incompetent as a soldier."
+]
+],
+"ev_nor13": [
+[
+0.0,
+2.66,
+"Hmph, here they come!"
+]
+],
+"ev_nor14": [
+[
+0.0,
+3.25,
+"The enemy? Their numbers mean nothing!"
+]
+],
+"ev_nor15": [
+[
+0.0,
+3.63,
+"Hm? It seems I played around too much."
+]
+],
+"ev_nor16": [
+[
+0.0,
+3.6,
+"They got you! That's what comes of being bound by gravity!"
+]
+],
+"ev_nor17": [
+[
+0.0,
+2.23,
+"Hmph, sorry about that."
+]
+],
+"ev_nor18": [
+[
+0.0,
+2.86,
+"This is my duty as a soldier!"
+]
+],
+"ev_nor19": [
+[
+0.0,
+1.55,
+"You lose!"
+]
+],
+"ev_nor20": [
+[
+0.0,
+3.28,
+"Ha ha ha! I've won!"
+]
+],
+"ev_nor21": [
+[
+0.0,
+2.82,
+"You're wide open!"
+]
+],
+"ev_nor22": [
+[
+0.0,
+2.03,
+"Can you dodge this?!"
+]
+],
+"ev_nor23": [
+[
+0.0,
+1.65,
+"This is the end!"
+]
+],
+"ev_nor24": [
+[
+0.0,
+2.17,
+"Tremble! Cower!"
+]
+],
+"ev_nor25": [
+[
+0.0,
+3.66,
+"You are... Lady Aina's..."
+]
+],
+"ev_ral00": [
+[
+0.0,
+4.57,
+"I, Ramba Ral, will complete my mission even with my bare hands!"
+]
+],
+"ev_ral01": [
+[
+0.0,
+3.27,
+"This is no Zaku, boy! No Zaku!"
+]
+],
+"ev_ral02": [
+[
+0.0,
+3.55,
+"Amateur! Your distance is all wrong!"
+]
+],
+"ev_ral04": [
+[
+0.0,
+2.16,
+"You can't dodge this!"
+]
+],
+"ev_ral05": [
+[
+0.0,
+1.96,
+"Y-you're good!"
+]
+],
+"ev_ral06": [
+[
+0.0,
+2.57,
+"I need no shield!"
+]
+],
+"ev_ral07": [
+[
+0.0,
+5.51,
+"H-his aim is accurate. That's what makes it easy for a computer to predict!"
+]
+],
+"ev_ral08": [
+[
+0.0,
+3.3,
+"You have nerve. I like that."
+]
+],
+"ev_ral09": [
+[
+0.0,
+4.29,
+"Not bad! That mobile suit's pilot!"
+]
+],
+"ev_ral11": [
+[
+0.0,
+6.48,
+"Watch closely. This is what it means to lose a battle!"
+]
+],
+"ev_ral12": [
+[
+0.0,
+2.28,
+"Hamon! Forgive me!"
+]
+],
+"ev_ral13": [
+[
+0.0,
+3.17,
+"Hmph! Found you, mobile suit!"
+]
+],
+"ev_ral14": [
+[
+0.0,
+3.29,
+"Hmph, so where were you hiding?"
+]
+],
+"ev_ral15": [
+[
+0.0,
+4.59,
+"Oh, a daring pilot. This one is tough."
+]
+],
+"ev_ral16": [
+[
+0.0,
+3.4,
+"Splendid. But I won't let you!"
+]
+],
+"ev_ral17": [
+[
+0.0,
+3.36,
+"You're inexperienced. I feel sorry for you, but you're mine!"
+]
+],
+"ev_ral18": [
+[
+0.0,
+1.69,
+"All right!"
+]
+],
+"ev_ral19": [
+[
+0.0,
+2.87,
+"Hamon! Get the drinks ready!"
+]
+],
+"ev_ral20": [
+[
+0.0,
+3.51,
+"This is Ramba Ral. Target destroyed!"
+]
+],
+"ev_ral21": [
+[
+0.0,
+1.68,
+"Careless fool!"
+]
+],
+"ev_ral22": [
+[
+0.0,
+2.3,
+"I've got you, mobile suit!"
+]
+],
+"ev_ral23": [
+[
+0.0,
+2.06,
+"All right, this is the end!"
+]
+],
+"ev_ral24": [
+[
+0.0,
+2.25,
+"You won't last at this range!"
+]
+],
+"ev_ral25": [
+[
+0.0,
+2.42,
+"If only I can bring this to close combat..."
+]
+],
+"ev_ral26": [
+[
+0.0,
+3.11,
+"Oh? Is that a mobile suit, too?"
+]
+],
+"ev_ral27": [
+[
+0.0,
+2.69,
+"S-so this is the Gundam!"
+]
+],
+"ev_rly00": [
+[
+0.0,
+2.22,
+"Well, let's begin!"
+]
+],
+"ev_rly01": [
+[
+0.0,
+1.41,
+"Take this!!"
+]
+],
+"ev_rly02": [
+[
+0.0,
+1.38,
+"You're mine!"
+]
+],
+"ev_rly03": [
+[
+0.0,
+1.77,
+"At this distance...!"
+]
+],
+"ev_rly04": [
+[
+0.0,
+1.86,
+"Don't hold it against me!"
+]
+],
+"ev_rly05": [
+[
+0.0,
+2.98,
+"Kh, not yet!"
+]
+],
+"ev_rly06": [
+[
+0.0,
+2.89,
+"Tch! Defense is down!"
+]
+],
+"ev_rly07": [
+[
+0.0,
+3.49,
+"Kh, what a warm welcome..."
+]
+],
+"ev_rly08": [
+[
+0.0,
+1.96,
+"They hit me!"
+]
+],
+"ev_rly09": [
+[
+0.0,
+2.14,
+"This one's pretty good!"
+]
+],
+"ev_rly10": [
+[
+0.0,
+3.09,
+"Veterans, every one of them."
+]
+],
+"ev_rly11": [
+[
+0.0,
+4.05,
+"This is Larry. Sorry. Take care of the rest."
+]
+],
+"ev_rly12": [
+[
+0.0,
+3.4,
+"It's Larry! Sorry, but I'm ejecting!"
+]
+],
+"ev_rly13": [
+[
+0.0,
+2.5,
+"This is Larry. Enemy machine sighted!"
+]
+],
+"ev_rly14": [
+[
+0.0,
+2.93,
+"This is Larry. Enemy in sight."
+]
+],
+"ev_rly15": [
+[
+0.0,
+3.51,
+"Pathetic, Anish. Well, get some rest."
+]
+],
+"ev_rly16": [
+[
+0.0,
+5.33,
+"What are you doing, Anish?! Though I'm having a hard time here, too."
+]
+],
+"ev_rly17": [
+[
+0.0,
+2.65,
+"This is Larry. Enemy machine destroyed!"
+]
+],
+"ev_rly18": [
+[
+0.0,
+2.87,
+"Enemy machine destroyed! Now, who's next?!"
+]
+],
+"ev_rly19": [
+[
+0.0,
+2.65,
+"This is Larry. Enemy machine destroyed!"
+]
+],
+"ev_rly20": [
+[
+0.0,
+2.87,
+"Enemy machine destroyed! Now, who's next?!"
+]
+],
+"ev_rly21": [
+[
+0.0,
+2.04,
+"How's this!"
+]
+],
+"ev_rly23": [
+[
+0.0,
+2.22,
+"I'll show you what I can do!"
+]
+],
+"ev_rly24": [
+[
+0.0,
+1.83,
+"The end!"
+]
+],
+"ev_san00": [
+[
+0.0,
+2.62,
+"We'll win this battle and go home to the Moon!"
+]
+],
+"ev_san01": [
+[
+0.0,
+1.12,
+"How's that?!"
+]
+],
+"ev_san02": [
+[
+0.0,
+1.3,
+"Go down!"
+]
+],
+"ev_san03": [
+[
+0.0,
+1.32,
+"There!"
+]
+],
+"ev_san04": [
+[
+0.0,
+2.16,
+"I'll end it with this!"
+]
+],
+"ev_san05": [
+[
+0.0,
+3.76,
+"Kh, I can't let them follow up..."
+]
+],
+"ev_san06": [
+[
+0.0,
+3.56,
+"Hm? My shield's been destroyed?"
+]
+],
+"ev_san07": [
+[
+0.0,
+3.09,
+"Wh-what?!"
+]
+],
+"ev_san08": [
+[
+0.0,
+3.12,
+"Ooh! They caught me off guard!"
+]
+],
+"ev_san09": [
+[
+0.0,
+4.5,
+"I won't let them die. I won't let a single one of them die!"
+]
+],
+"ev_san10": [
+[
+0.0,
+3.21,
+"Not yet! Come and get me!"
+]
+],
+"ev_san11": [
+[
+0.0,
+3.84,
+"Strong... Aaaagh!"
+]
+],
+"ev_san12": [
+[
+0.0,
+3.2,
+"Wh-what an enemy..."
+]
+],
+"ev_san13": [
+[
+0.0,
+3.01,
+"Enemy sighted. Let's go!"
+]
+],
+"ev_san14": [
+[
+0.0,
+4.65,
+"An enemy mobile suit. Opening fire!"
+]
+],
+"ev_san15": [
+[
+0.0,
+5.01,
+"Damn... Am I... really the Reaper?!"
+]
+],
+"ev_san16": [
+[
+0.0,
+4.84,
+"Eject! Please! I can't take any more of this!"
+]
+],
+"ev_san17": [
+[
+0.0,
+3.94,
+"Got one! Come on, who's next?!"
+]
+],
+"ev_san18": [
+[
+0.0,
+3.63,
+"I felt that hit, but it doesn't seem to be the leader's machine."
+]
+],
+"ev_san19": [
+[
+0.0,
+5.52,
+"I'm... I'm... not the Reaper!"
+]
+],
+"ev_san20": [
+[
+0.0,
+3.72,
+"I got the leader! D-did we win?"
+]
+],
+"ev_san21": [
+[
+0.0,
+2.58,
+"I won't let anyone die!"
+]
+],
+"ev_san22": [
+[
+0.0,
+1.86,
+"I won't let you!"
+]
+],
+"ev_san23": [
+[
+0.0,
+1.79,
+"Leave this to me!"
+]
+],
+"ev_san25": [
+[
+0.0,
+2.82,
+"This one's an ace! Be careful!"
+]
+],
+"ev_sir00": [
+[
+0.0,
+3.43,
+"I don't want another Side 2!"
+]
+],
+"ev_sir01": [
+[
+0.0,
+1.28,
+"There!"
+]
+],
+"ev_sir02": [
+[
+0.0,
+1.52,
+"That's what you get for coming out!"
+]
+],
+"ev_sir06": [
+[
+0.0,
+2.03,
+"Kh! My shield!"
+]
+],
+"ev_sir07": [
+[
+0.0,
+1.84,
+"I won't give up!"
+]
+],
+"ev_sir08": [
+[
+0.0,
+2.5,
+"So this one's a cut above me!"
+]
+],
+"ev_sir09": [
+[
+0.0,
+2.39,
+"I'm going to live!"
+]
+],
+"ev_sir10": [
+[
+0.0,
+3.58,
+"Beaten up this badly, I can't be choosy about how I fight!"
+]
+],
+"ev_sir11": [
+[
+0.0,
+2.85,
+"I'm a failure as a commander!"
+]
+],
+"ev_sir12": [
+[
+0.0,
+3.0,
+"So if I only defend, I'll lose!"
+]
+],
+"ev_sir13": [
+[
+0.0,
+1.97,
+"Enemies! Be careful!"
+]
+],
+"ev_sir14": [
+[
+0.0,
+1.56,
+"Come on, then!"
+]
+],
+"ev_sir15": [
+[
+0.0,
+4.72,
+"I'm pathetic... \"Leave it to me\"? What was I saying?!"
+]
+],
+"ev_sir16": [
+[
+0.0,
+3.6,
+"Damn it! Couldn't I have saved you?!"
+]
+],
+"ev_sir17": [
+[
+0.0,
+1.38,
+"Got one!"
+]
+],
+"ev_sir18": [
+[
+0.0,
+2.77,
+"Not yet! I've got to get the leader!"
+]
+],
+"ev_sir19": [
+[
+0.0,
+2.87,
+"If you try hard enough, you can do it!"
+]
+],
+"ev_sir20": [
+[
+0.0,
+1.26,
+"Is it over?!"
+]
+],
+"ev_sir21": [
+[
+0.0,
+1.41,
+"I'll get you!"
+]
+],
+"ev_sir22": [
+[
+0.0,
+1.97,
+"Go!"
+]
+],
+"ev_sir23": [
+[
+0.0,
+2.07,
+"I'll pay you back double!"
+]
+],
+"ev_sir24": [
+[
+0.0,
+2.55,
+"How's this!"
+]
+],
+"ev_sir25": [
+[
+0.0,
+2.71,
+"This one's an ace!"
+]
+],
+"ev_sir26": [
+[
+0.0,
+2.64,
+"A Skirt! It's fast!"
+]
+],
+"ev_ste00": [
+[
+0.0,
+2.8,
+"All right! Beginning the mission!"
+]
+],
+"ev_ste01": [
+[
+0.0,
+1.61,
+"There!"
+]
+],
+"ev_ste02": [
+[
+0.0,
+1.59,
+"Too slow!"
+]
+],
+"ev_ste03": [
+[
+0.0,
+1.89,
+"You've left an opening!"
+]
+],
+"ev_ste04": [
+[
+0.0,
+1.49,
+"That's three!"
+]
+],
+"ev_ste05": [
+[
+0.0,
+2.63,
+"Kh! Not bad!"
+]
+],
+"ev_ste06": [
+[
+0.0,
+3.39,
+"The armor... That's a nuisance."
+]
+],
+"ev_ste07": [
+[
+0.0,
+2.9,
+"Damage like this is no problem."
+]
+],
+"ev_ste08": [
+[
+0.0,
+2.33,
+"So the enemy's desperate, too!"
+]
+],
+"ev_ste09": [
+[
+0.0,
+3.05,
+"Ugh! Not yet!"
+]
+],
+"ev_ste10": [
+[
+0.0,
+3.32,
+"Just one more step! I can't die yet!"
+]
+],
+"ev_ste11": [
+[
+0.0,
+3.55,
+"Has the mission... failed?!"
+]
+],
+"ev_ste12": [
+[
+0.0,
+3.87,
+"How unsightly of me."
+]
+],
+"ev_ste13": [
+[
+0.0,
+3.85,
+"Enemy machine sighted! Right on schedule!"
+]
+],
+"ev_ste14": [
+[
+0.0,
+3.58,
+"All right! Enemy machine in range!"
+]
+],
+"ev_ste15": [
+[
+0.0,
+3.65,
+"You'll pay for that."
+]
+],
+"ev_ste16": [
+[
+0.0,
+3.12,
+"I'll avenge you!"
+]
+],
+"ev_ste17": [
+[
+0.0,
+3.52,
+"Got one. Now for the leader's machine!"
+]
+],
+"ev_ste18": [
+[
+0.0,
+3.33,
+"Did that take care of one? That leaves..."
+]
+],
+"ev_ste19": [
+[
+0.0,
+3.07,
+"Mission complete. Returning to base!"
+]
+],
+"ev_ste20": [
+[
+0.0,
+4.36,
+"So it's settled, somehow. Pull out!"
+]
+],
+"ev_ste22": [
+[
+0.0,
+1.88,
+"I won't let you!"
+]
+],
+"ev_ste23": [
+[
+0.0,
+2.26,
+"I'll make use of this!"
+]
+],
+"ev_ste24": [
+[
+0.0,
+1.74,
+"How's this?"
+]
+],
+"ev_ste25": [
+[
+0.0,
+4.67,
+"A Gundam for Newtypes, eh? This is for Andy!"
+]
+],
+"ev_top00": [
+[
+0.0,
+4.15,
+"I didn't mean to fight, but it looks like I can't avoid it."
+]
+],
+"ev_top01": [
+[
+0.0,
+1.16,
+"Go down!"
+]
+],
+"ev_top02": [
+[
+0.0,
+1.2,
+"There!"
+]
+],
+"ev_top04": [
+[
+0.0,
+1.4,
+"Got you!!"
+]
+],
+"ev_top05": [
+[
+0.0,
+2.18,
+"What? A direct hit!"
+]
+],
+"ev_top06": [
+[
+0.0,
+2.21,
+"My armor! Damn you!"
+]
+],
+"ev_top07": [
+[
+0.0,
+3.33,
+"Kh, I can't let my guard down."
+]
+],
+"ev_top09": [
+[
+0.0,
+2.83,
+"Looks like I've run into one hell of an enemy."
+]
+],
+"ev_top10": [
+[
+0.0,
+3.71,
+"Looks like they're completely serious."
+]
+],
+"ev_top11": [
+[
+0.0,
+3.55,
+"In a place... like this...!!"
+]
+],
+"ev_top12": [
+[
+0.0,
+2.39,
+"How can this be!"
+]
+],
+"ev_top13": [
+[
+0.0,
+2.52,
+"Enemies? Come and get me!"
+]
+],
+"ev_top14": [
+[
+0.0,
+2.31,
+"Enemy mobile suit sighted!"
+]
+],
+"ev_top15": [
+[
+0.0,
+2.44,
+"Pull yourself together!"
+]
+],
+"ev_top16": [
+[
+0.0,
+2.92,
+"Looks like they don't mean to let us get away."
+]
+],
+"ev_top17": [
+[
+0.0,
+2.85,
+"Hey, where's the leader's machine?"
+]
+],
+"ev_top18": [
+[
+0.0,
+2.19,
+"Small fry should stay out of this!"
+]
+],
+"ev_top19": [
+[
+0.0,
+3.94,
+"Got it? No point staying here. We're getting out!"
+]
+],
+"ev_top20": [
+[
+0.0,
+3.34,
+"I'm not so feeble that you can beat me!"
+]
+],
+"ev_top21": [
+[
+0.0,
+2.12,
+"Hmph! Amateur!"
+]
+],
+"ev_top22": [
+[
+0.0,
+1.68,
+"Go down!"
+]
+],
+"ev_top23": [
+[
+0.0,
+2.23,
+"I'm putting an end to this!"
+]
+],
+"ev_top24": [
+[
+0.0,
+1.25,
+"The finish!"
+]
+],
+"ev_top25": [
+[
+0.0,
+4.14,
+"Hah, I've run into a troublesome one."
+]
+],
+"ev_vis00": [
+[
+0.0,
+4.71,
+"I have nothing left to protect, and no more doubts. Let's settle this!"
+]
+],
+"ev_vis01": [
+[
+0.0,
+1.57,
+"Too soft!"
+]
+],
+"ev_vis02": [
+[
+0.0,
+1.45,
+"You're open!"
+]
+],
+"ev_vis03": [
+[
+0.0,
+1.69,
+"You're mine!"
+]
+],
+"ev_vis04": [
+[
+0.0,
+2.25,
+"There! What's the matter?"
+]
+],
+"ev_vis05": [
+[
+0.0,
+2.81,
+"Not yet!"
+]
+],
+"ev_vis06": [
+[
+0.0,
+5.1,
+"It took my armor. Truly, my back is to the wall."
+]
+],
+"ev_vis07": [
+[
+0.0,
+2.58,
+"Oh, so that's your move."
+]
+],
+"ev_vis08": [
+[
+0.0,
+2.69,
+"You're as good as I thought!"
+]
+],
+"ev_vis09": [
+[
+0.0,
+2.93,
+"So you mean to fight to the very end."
+]
+],
+"ev_vis10": [
+[
+0.0,
+3.79,
+"Kh, you do entertain me!"
+]
+],
+"ev_vis11": [
+[
+0.0,
+3.99,
+"Hmph. Has my devil's luck run out?"
+]
+],
+"ev_vis12": [
+[
+0.0,
+7.77,
+"To lose my own machine... I must be getting old."
+]
+],
+"ev_vis13": [
+[
+0.0,
+1.56,
+"Found you!"
+]
+],
+"ev_vis14": [
+[
+0.0,
+2.87,
+"There is no opponent who can never be beaten!"
+]
+],
+"ev_vis15": [
+[
+0.0,
+2.01,
+"Well done."
+]
+],
+"ev_vis16": [
+[
+0.0,
+3.56,
+"Kh, damn it. You'll pay for that!"
+]
+],
+"ev_vis17": [
+[
+0.0,
+3.84,
+"Only a fool loses his life in a hurry for glory!"
+]
+],
+"ev_vis18": [
+[
+0.0,
+3.51,
+"Hmph, your teamwork is weak."
+]
+],
+"ev_vis19": [
+[
+0.0,
+3.81,
+"I thank God that I could fight you at the end!"
+]
+],
+"ev_vis20": [
+[
+0.0,
+4.37,
+"Remember the name of Visch Donahue, the Desert Lightning."
+]
+],
+"ev_vis21": [
+[
+0.0,
+1.35,
+"Here I come!"
+]
+],
+"ev_vis22": [
+[
+0.0,
+3.51,
+"Hmph, that was a bad move!"
+]
+],
+"ev_vis23": [
+[
+0.0,
+3.63,
+"You did well. But..."
+]
+],
+"ev_vis24": [
+[
+0.0,
+2.46,
+"You can't dodge this blow!"
+]
+],
+"ev_you00": [
+[
+0.0,
+2.67,
+"EXAM drives me onto the battlefield."
+]
+],
+"ev_you01": [
+[
+0.0,
+1.1,
+"Take this!"
+]
+],
+"ev_you02": [
+[
+0.0,
+1.08,
+"There you are!"
+]
+],
+"ev_you04": [
+[
+0.0,
+1.07,
+"The finish!"
+]
+],
+"ev_you06": [
+[
+0.0,
+2.01,
+"Kh, my shield!"
+]
+],
+"ev_you07": [
+[
+0.0,
+1.54,
+"Not bad!"
+]
+],
+"ev_you08": [
+[
+0.0,
+2.29,
+"Kh, I can still fight!"
+]
+],
+"ev_you09": [
+[
+0.0,
+0.91,
+"What?!"
+]
+],
+"ev_you10": [
+[
+0.0,
+1.24,
+"Not yet!"
+]
+],
+"ev_you11": [
+[
+0.0,
+2.68,
+"Couldn't I handle this machine?"
+]
+],
+"ev_you12": [
+[
+0.0,
+2.18,
+"No choice! Ejecting!"
+]
+],
+"ev_you13": [
+[
+0.0,
+1.27,
+"Enemy machine sighted!"
+]
+],
+"ev_you14": [
+[
+0.0,
+2.41,
+"If I don't beat them, they'll beat me!"
+]
+],
+"ev_you15": [
+[
+0.0,
+2.08,
+"Tch, did they get you?!"
+]
+],
+"ev_you16": [
+[
+0.0,
+1.88,
+"Damn!"
+]
+],
+"ev_you17": [
+[
+0.0,
+1.16,
+"Enemy machine destroyed!"
+]
+],
+"ev_you18": [
+[
+0.0,
+1.55,
+"Enemy neutralized!"
+]
+],
+"ev_you19": [
+[
+0.0,
+1.37,
+"Mission complete!"
+]
+],
+"ev_you20": [
+[
+0.0,
+2.09,
+"Where is the next battlefield?"
+]
+],
+"ev_you21": [
+[
+0.0,
+1.13,
+"Here I go!"
+]
+],
+"ev_you23": [
+[
+0.0,
+1.25,
+"Pierce through!"
+]
+],
+"ev_you24": [
+[
+0.0,
+1.19,
+"You're open!"
+]
+],
+"ev_you25": [
+[
+0.0,
+2.53,
+"Did the two EXAMs call out to each other?"
+]
+],
+"ev_you26": [
+[
+0.0,
+4.45,
+"EXAM is resonating... Is the enemy a Newtype?!"
+]
+],
+"ev_you27": [
+[
+0.0,
+3.06,
+"EXAM System, stand by!"
+]
+],
+"ev_leo05": [
+[
+0.0,
+1.17,
+"Damn it!"
+]
+],
+"ev_sir04": [
+[
+0.0,
+1.8,
+"Why, you!"
+]
+],
+"tbe000": [
+[
+0.0,
+4.36,
+"Leader's machine hit. No effect on operation."
+]
+],
+"tbe001": [
+[
+0.0,
+4.11,
+"Commander, you're taking more hits. Be careful!"
+]
+],
+"tbe002": [
+[
+0.0,
+4.57,
+"Commander! Your machine is at its limit! Please eject!"
+]
+],
+"tbe003": [
+[
+0.0,
+2.94,
+"Larry is engaging the enemy!"
+]
+],
+"tbe004": [
+[
+0.0,
+1.84,
+"Larry is in danger!"
+]
+],
+"tbe005": [
+[
+0.0,
+4.49,
+"Larry's machine is wrecked! The pilot has ejected."
+]
+],
+"tbe006": [
+[
+0.0,
+2.94,
+"Anish's machine is damaged!"
+]
+],
+"tbe007": [
+[
+0.0,
+4.16,
+"Anish's damage is increasing. It's dangerous."
+]
+],
+"tbe008": [
+[
+0.0,
+4.85,
+"Anish's machine is wrecked! The pilot seems to be safe."
+]
+],
+"tbe009": [
+[
+0.0,
+1.59,
+"Enemy machines have appeared!"
+]
+],
+"tbe010": [
+[
+0.0,
+3.28,
+"Combat has begun. Good luck!"
+]
+],
+"tbe011": [
+[
+0.0,
+4.63,
+"Mission accomplished! You did it, Commander!"
+]
+],
+"tbe012": [
+[
+0.0,
+1.97,
+"Mission accomplished!"
+]
+],
+"tbe013": [
+[
+0.0,
+3.2,
+"Thank you for your hard work. Please return to base."
+]
+],
+"tbe014": [
+[
+0.0,
+5.61,
+"Please return to base. Commander, I'm so glad you're safe."
+]
+],
+"tbe015": [
+[
+0.0,
+4.87,
+"Commander, the target we're defending is under enemy attack."
+]
+],
+"tbe016": [
+[
+0.0,
+5.88,
+"The defense target is taking more damage! It won't hold much longer!"
+]
+],
+"tbe017": [
+[
+0.0,
+5.15,
+"Oh no! The defense target has been destroyed!"
+]
+],
+"tbe018": [
+[
+0.0,
+6.46,
+"The defense target has safely left the combat area. \"You saved us. Thank you!\""
+]
+],
+"tbe019": [
+[
+0.0,
+4.42,
+"Attack target destroyed! You did it!"
+]
+],
+"tbe020": [
+[
+0.0,
+4.06,
+"The attack target has appeared. Be on your guard!"
+]
+],
+"tbe021": [
+[
+0.0,
+6.34,
+"Commander! The attack target is passing through the combat area. Please hurry!"
+]
+],
+"tbe022": [
+[
+0.0,
+4.48,
+"The attack target is still intact. Keep at it!"
+]
+],
+"tbe023": [
+[
+0.0,
+3.68,
+"The attack target has left the combat area."
+]
+],
+"tbe024": [
+[
+0.0,
+3.49,
+"Unfortunately, the mission has failed."
+]
+],
+"tbe025": [
+[
+0.0,
+2.62,
+"All units, Arrow Formation!"
+]
+],
+"tbe026": [
+[
+0.0,
+2.25,
+"All units, spread out!"
+]
+],
+"tbe027": [
+[
+0.0,
+3.37,
+"Enemy reinforcements confirmed! Be careful!"
+]
+],
+"tbe028": [
+[
+0.0,
+2.04,
+"Friendly units are requesting support."
+]
+],
+"tbe029": [
+[
+0.0,
+4.67,
+"Friendly units are fighting the enemy! Please support them!"
+]
+],
+"tbe030": [
+[
+0.0,
+6.49,
+"Commander, the friendly units are nearly wiped out. We'll have to manage on our own."
+]
+],
+"tbe031": [
+[
+0.0,
+5.03,
+"Commander! You're outside the combat area. Please come back!"
+]
+],
+"tbe032": [
+[
+0.0,
+5.2,
+"The leader's machine has left the combat area! Withdrawing!"
+]
+],
+"tbe033": [
+[
+0.0,
+4.91,
+"It seems we pushed too hard. We missed the right time to pull back."
+]
+],
+"tbe034": [
+[
+0.0,
+6.14,
+"Enemy recon plane shot down. That should reduce the enemy's ability to find us."
+]
+],
+"tbe035": [
+[
+0.0,
+5.7,
+"Mission complete. You are now permitted to withdraw from the combat area."
+],
+[
+5.7,
+8.27,
+"The rest is up to you, Commander."
+]
+],
+"tbe036": [
+[
+0.0,
+3.93,
+"Enemy strength is dropping! Keep it up!"
+]
+],
+"tbe037": [
+[
+0.0,
+3.31,
+"15 minutes of operation time left."
+]
+],
+"tbe038": [
+[
+0.0,
+4.55,
+"5 minutes of operation time left. Keep at it!"
+]
+],
+"tbe039": [
+[
+0.0,
+5.22,
+"Operation time is up. Unfortunately, we have to pull out."
+]
+],
+"tbe040": [
+[
+0.0,
+4.37,
+"You've entered the combat area. Please be very careful."
+]
+],
+"tbe041": [
+[
+0.0,
+7.6,
+"Enemy units approaching. Prepare for combat. Don't let the enemy get near the Big Tray."
+]
+],
+"tbe042": [
+[
+0.0,
+9.39,
+"Enemy units are approaching. So far we see no sign of the Gaws. The rain makes it hard to see, so be careful."
+]
+],
+"tbe043": [
+[
+0.0,
+4.62,
+"Enemy units approaching. This city is already deserted,"
+],
+[
+4.62,
+10.41,
+"so don't worry about damage to the buildings and use them as shields."
+]
+],
+"tbe044": [
+[
+0.0,
+4.34,
+"You've entered the combat area. Please stay on your guard."
+]
+],
+"tbe045": [
+[
+0.0,
+7.28,
+"First, let's do everything we can to find the friendly machine. Visibility is poor, so be careful."
+]
+],
+"tbe046": [
+[
+0.0,
+6.07,
+"Enemy units approaching! Defend the entrance to the underground facility and intercept them!"
+]
+],
+"tbe047": [
+[
+0.0,
+6.43,
+"Many enemies have broken in. Defend the armored hatch and wipe them out."
+]
+],
+"tbe048": [
+[
+0.0,
+6.71,
+"You've entered the combat area. Find the camouflaged supplies and destroy them."
+]
+],
+"tbe049": [
+[
+0.0,
+6.1,
+"We don't have much time. Head for the Zanzibar at once and destroy its bridge!"
+]
+],
+"tbe050": [
+[
+0.0,
+6.14,
+"There still seem to be strong forces left at this base. Be cautious."
+]
+],
+"tbe051": [
+[
+0.0,
+7.39,
+"The target is large but seems to be very mobile. Make sure you bring it down."
+]
+],
+"tbe052": [
+[
+0.0,
+3.93,
+"Enemy units closing in fast! Please intercept!"
+]
+],
+"tbe053": [
+[
+0.0,
+6.09,
+"Enemy mobile units approaching. Defend the nuclear storage and wipe out the enemy."
+]
+],
+"tbe054": [
+[
+0.0,
+4.57,
+"Unidentified mobile weapon approaching! I believe it's the target!"
+]
+],
+"tbe055": [
+[
+0.0,
+6.69,
+"Commander, we've detected the defense target. I'm sending the data to your radar. Please make contact."
+]
+],
+"tbe056": [
+[
+0.0,
+2.0,
+"Defense target found!"
+],
+[
+2.0,
+5.0,
+"\"Good to see you. The agent is safe with us,"
+],
+[
+5.0,
+11.5,
+"but this is the only machine left. Please guard us until we reach safety.\""
+],
+[
+11.5,
+17.01,
+"Understood! Commander, please escort them until they leave the combat area."
+]
+],
+"tbe057": [
+[
+0.0,
+4.39,
+"The watch pillboxes are under attack. Please support them!"
+]
+],
+"tbe058": [
+[
+0.0,
+5.62,
+"The pillboxes in this sector have been wiped out. The enemy is stronger than expected."
+]
+],
+"tbe059": [
+[
+0.0,
+3.53,
+"The gun turrets seem to be taking heavy damage. Please support them."
+]
+],
+"tbe060": [
+[
+0.0,
+5.14,
+"The gun turrets in this sector have been wiped out. Our firepower is reduced."
+]
+],
+"tbe061": [
+[
+0.0,
+3.5,
+"A Gaw has appeared! Be on your guard!"
+]
+],
+"tbe062": [
+[
+0.0,
+3.27,
+"Gaw shot down! You did it!"
+]
+],
+"tbe063": [
+[
+0.0,
+3.8,
+"New mobile suits have dropped from the Gaw."
+]
+],
+"tbe064": [
+[
+0.0,
+3.2,
+"It's going to explode! Don't get caught in it!"
+]
+],
+"tbe065": [
+[
+0.0,
+4.2,
+"The new mobile suit Alex, which is to be sent to space,"
+],
+[
+4.2,
+9.7,
+"will join the interception. It's a precious machine, so please cover it."
+]
+],
+"tbe066": [
+[
+0.0,
+3.05,
+"The Zanzibar's launch has been stopped."
+]
+],
+"tbe067": [
+[
+0.0,
+4.89,
+"The Zanzibar is going to launch. Hurry and destroy the bridge!"
+]
+],
+"tbe068": [
+[
+0.0,
+6.91,
+"Ah! The Zanzibar has fired its boosters! It can't be stopped anymore."
+]
+],
+"tbe069": [
+[
+0.0,
+8.31,
+"Unidentified enemy mobile suit approaching. That one machine has caused us heavy losses. Be careful!"
+]
+],
+"tbe070": [
+[
+0.0,
+8.28,
+"A friendly prototype has sortied. The test pilot seems to have no combat experience, so please give support."
+]
+],
+"tbe071": [
+[
+0.0,
+4.99,
+"Begin combat! Good luck, everyone!"
+]
+],
+"tbe072": [
+[
+0.0,
+3.9,
+"That's it! The Red Team wins!"
+]
+],
+"tbe073": [
+[
+0.0,
+3.97,
+"Well done. The Blue Team wins!"
+]
+],
+"tbe074": [
+[
+0.0,
+3.95,
+"That was a close match. This time it's a draw."
+]
+],
+"tbe075": [
+[
+0.0,
+3.87,
+"This is the Gundam of the White Base unit. I'll help you."
+]
+],
+"tbe076": [
+[
+0.0,
+4.06,
+"So the Federation has an ace pilot like you, too."
+]
+],
+"tbe077": [
+[
+0.0,
+6.42,
+"It seems the enemy got underground from another place. I'll head there, so please take care of things here!"
+]
+],
+"tbe078": [
+[
+0.0,
+5.18,
+"This is Christina Mackenzie, test pilot of the new Gundam, the Alex."
+],
+[
+5.18,
+9.22,
+"The Alex isn't in top form yet, so please support me."
+]
+],
+"tbe079": [
+[
+0.0,
+3.66,
+"Amazing. You really are used to combat."
+]
+],
+"tbe080": [
+[
+0.0,
+7.83,
+"Phew. I was worried because I'd never been in combat, but you saved me. Thank you."
+]
+],
+"tbe081": [
+[
+0.0,
+3.62,
+"I would rather not fight, if I could..."
+]
+],
+"tbe082": [
+[
+0.0,
+2.17,
+"I don't want to shoot, but..."
+]
+],
+"tbe083": [
+[
+0.0,
+2.9,
+"If you can, please surrender!"
+]
+],
+"tbe085": [
+[
+0.0,
+2.59,
+"So you insist on fighting."
+]
+],
+"tbe086": [
+[
+0.0,
+1.98,
+"How reckless..."
+]
+],
+"tbe087": [
+[
+0.0,
+3.94,
+"Ah, the plasma cylinder is falling!"
+]
+],
+"tbe088": [
+[
+0.0,
+2.91,
+"Get away! Do you want to die?!"
+]
+],
+"tbe089": [
+[
+0.0,
+4.36,
+"Commander, this is Larry. Target detected. Sending you its position!"
+]
+],
+"tbe090": [
+[
+0.0,
+3.71,
+"All right, Commander, that seems to be the end of it."
+]
+],
+"tbe091": [
+[
+0.0,
+3.38,
+"Got it! Larry, taking the right rear!"
+]
+],
+"tbe092": [
+[
+0.0,
+4.41,
+"Roger! Spreading out! Now I'll show what I can really do!"
+]
+],
+"tbe093": [
+[
+0.0,
+6.19,
+"You Zeon bastards, don't think all Federation mobile suit pilots are amateurs!"
+]
+],
+"tbe094": [
+[
+0.0,
+3.39,
+"All right! Shall we clean this up quickly?"
+]
+],
+"tbe095": [
+[
+0.0,
+4.31,
+"Hey, hey! \"Zeon has no soldiers left\"? That was a lie!"
+]
+],
+"tbe096": [
+[
+0.0,
+1.94,
+"Still more coming?"
+]
+],
+"tbe097": [
+[
+0.0,
+4.15,
+"Damned Zeon, where did they have forces like these..."
+]
+],
+"tbe098": [
+[
+0.0,
+2.5,
+"They're pretty stubborn."
+]
+],
+"tbe099": [
+[
+0.0,
+3.47,
+"Still more coming? You must be joking!"
+]
+],
+"tbe100": [
+[
+0.0,
+2.54,
+"I wish they'd give it a rest."
+]
+],
+"tbe101": [
+[
+0.0,
+3.76,
+"This is Anish. Target found. Sending you its position!"
+]
+],
+"tbe102": [
+[
+0.0,
+3.2,
+"Yes! And that's the end of that."
+]
+],
+"tbe103": [
+[
+0.0,
+3.33,
+"Roger. Leave the left rear to me."
+]
+],
+"tbe104": [
+[
+0.0,
+5.0,
+"This is Anish. Commander, please save me if I get into trouble."
+]
+],
+"tbe105": [
+[
+0.0,
+5.56,
+"Heh heh, Ensign Larry, it's times like this when you mustn't rush."
+]
+],
+"tbe106": [
+[
+0.0,
+2.89,
+"I'll do it! Of course I will!"
+]
+],
+"tbe107": [
+[
+0.0,
+5.27,
+"Now, now, Ensign Larry. You'd better not speak ill of General Revil."
+]
+],
+"tbe108": [
+[
+0.0,
+3.81,
+"Good grief, I wish they'd let us rest a little."
+]
+],
+"tbe109": [
+[
+0.0,
+5.01,
+"Really. Commander, please don't miss the right time to pull back."
+]
+],
+"tbe110": [
+[
+0.0,
+5.54,
+"Commander, sometimes knowing when to pull back is what counts. Please."
+]
+],
+"tbe111": [
+[
+0.0,
+2.76,
+"They really just keep popping up like some kind of joke."
+]
+],
+"tbe112": [
+[
+0.0,
+3.78,
+"Still more? What is this, a one-day sale?"
+]
+],
+"tbe113": [
+[
+0.0,
+4.22,
+"Don't attack the boosters, whatever you do! Aim for the bridge!"
+]
+],
+"tbe114": [
+[
+0.0,
+5.24,
+"Avoid attacking the Zanzibar's hull. Destroy only the bridge."
+]
+],
+"tbe115": [
+[
+0.0,
+3.8,
+"The bridge will be silenced in a moment. Keep at it!"
+]
+],
+"tbe116": [
+[
+0.0,
+6.67,
+"We've found a Gallop! That's an attack target, too! Please try to destroy it!"
+]
+],
+"tbe117": [
+[
+0.0,
+4.68,
+"The Gallop is taking heavy damage. Just a little more!"
+]
+],
+"tbe118": [
+[
+0.0,
+3.31,
+"Yes! The Gallop is silenced!"
+]
+],
+"tbe119": [
+[
+0.0,
+6.94,
+"Supply container destroyed. Keep it up: find the rest and destroy them."
+]
+],
+"tbe120": [
+[
+0.0,
+4.82,
+"All the supply containers seem to be destroyed. You did it!"
+]
+],
+"tbe121": [
+[
+0.0,
+3.66,
+"Unfortunately, your wingmen can no longer fight."
+]
+],
+"tbe122": [
+[
+0.0,
+4.46,
+"Stay calm! You can do it even on your own, Commander!"
+]
+],
+"tbe123": [
+[
+0.0,
+4.67,
+"Time's up. Too bad. It's a draw."
+]
+],
+"tbe124": [
+[
+0.0,
+4.23,
+"10 minutes left. It's a good match."
+]
+],
+"tbe125": [
+[
+0.0,
+4.98,
+"5 minutes left. It's going to be a draw!"
+]
+],
+"tbe126": [
+[
+0.0,
+3.63,
+"Unit 1 is wrecked. The mission has failed."
+]
+],
+"tbe127": [
+[
+0.0,
+3.38,
+"Unit 2 is wrecked. The mission has failed."
+]
+],
+"tbe128": [
+[
+0.0,
+5.2,
+"Heavy damage to the defense target! Please concentrate on protecting it."
+]
+],
+"tbe129": [
+[
+0.0,
+7.42,
+"Find the Midea that made the forced landing, and protect it until it's repaired and gets away."
+],
+[
+7.42,
+9.63,
+"I believe you two can do it."
+]
+],
+"tbe130": [
+[
+0.0,
+6.13,
+"The Midea has left the combat area. Please withdraw when the time is right."
+]
+],
+"tbe131": [
+[
+0.0,
+5.44,
+"The Midea has taken off. Please escort it until it leaves the area."
+]
+],
+"tbe132": [
+[
+0.0,
+3.45,
+"The Midea is on the move! Don't let your guard down!"
+]
+],
+"tbe133": [
+[
+0.0,
+9.34,
+"Withdrawal confirmed. Both of you, please pull out. That was splendid. Thank you for your hard work."
+]
+],
+"tbe134": [
+[
+0.0,
+6.32,
+"You've wiped out the enemy mobile suits. Amazing! I can't believe it!"
+]
+],
+"tbe135": [
+[
+0.0,
+5.26,
+"The Blue Team takes the points! The Blue Team wins."
+]
+],
+"tbe136": [
+[
+0.0,
+5.43,
+"The Red Team has reached the required points! The Red Team wins!"
+]
+],
+"tbe137": [
+[
+0.0,
+4.69,
+"Please choose your mobile suits with the mission in mind."
+]
+],
+"tbe138": [
+[
+0.0,
+5.38,
+"Mobile suit team, sortie. Please stay safe."
+]
+],
+"tbe139": [
+[
+0.0,
+8.62,
+"Mobile suit team, launch! Commander, please be back in time for dinner, okay?"
+]
+],
+"tbe140": [
+[
+0.0,
+3.88,
+"I will register you as a Federation mobile suit pilot."
+]
+],
+"tbe141": [
+[
+0.0,
+3.51,
+"Now, please choose your mission."
+]
+],
+"tbe142": [
+[
+0.0,
+2.72,
+"All units, V Formation."
+]
+],
+"tbe143": [
+[
+0.0,
+2.53,
+"Larry, moving up to the right front!"
+]
+],
+"tbe144": [
+[
+0.0,
+2.88,
+"Anish, watching the left front!"
+]
+],
+"tbe145": [
+[
+0.0,
+6.24,
+"They're trying to pass as unidentified? Dirty tricks from the Federation..."
+]
+],
+"tbe146": [
+[
+0.0,
+4.62,
+"Enemy units approaching. This city is already deserted,"
+],
+[
+4.62,
+10.41,
+"so don't worry about damage to the buildings and use them as shields."
+]
+],
+"tbz000": [
+[
+0.0,
+1.63,
+"Leader's machine hit!"
+]
+],
+"tbz001": [
+[
+0.0,
+3.12,
+"Commander! Damage is rising! Be careful!"
+]
+],
+"tbz002": [
+[
+0.0,
+3.72,
+"Commander! Your machine won't last! Please eject!"
+]
+],
+"tbz003": [
+[
+0.0,
+2.14,
+"Garsky is engaging the enemy!"
+]
+],
+"tbz004": [
+[
+0.0,
+1.97,
+"Garsky's machine is heavily damaged..."
+]
+],
+"tbz005": [
+[
+0.0,
+2.94,
+"Garsky's machine is wrecked! The pilot has ejected!"
+]
+],
+"tbz006": [
+[
+0.0,
+2.49,
+"Jake is engaging the enemy!"
+]
+],
+"tbz007": [
+[
+0.0,
+3.0,
+"Commander, Jake is in danger."
+]
+],
+"tbz008": [
+[
+0.0,
+3.58,
+"Jake's machine is wrecked! The pilot has ejected!"
+]
+],
+"tbz009": [
+[
+0.0,
+2.93,
+"Commander, enemies have appeared."
+]
+],
+"tbz010": [
+[
+0.0,
+3.38,
+"Engaging the enemy! Good luck..."
+]
+],
+"tbz011": [
+[
+0.0,
+3.18,
+"Operation complete. Splendid, Commander."
+]
+],
+"tbz012": [
+[
+0.0,
+1.7,
+"Operation complete."
+]
+],
+"tbz013": [
+[
+0.0,
+1.99,
+"All units, pulling out!"
+]
+],
+"tbz014": [
+[
+0.0,
+4.82,
+"All units, pull out! Commander, I'm glad you're safe."
+]
+],
+"tbz015": [
+[
+0.0,
+3.66,
+"Commander, the target we're defending is under attack."
+]
+],
+"tbz016": [
+[
+0.0,
+3.77,
+"The defense target is in danger. Please step up your support."
+]
+],
+"tbz017": [
+[
+0.0,
+4.96,
+"Commander, the defense target... has been destroyed."
+]
+],
+"tbz018": [
+[
+0.0,
+3.24,
+"The defense target has left the combat area."
+]
+],
+"tbz019": [
+[
+0.0,
+3.63,
+"Attack target confirmed destroyed. You did it!"
+]
+],
+"tbz020": [
+[
+0.0,
+3.1,
+"Attack target spotted! Stay focused!"
+]
+],
+"tbz021": [
+[
+0.0,
+5.37,
+"Commander, the attack target is still intact. Keep at it."
+]
+],
+"tbz022": [
+[
+0.0,
+3.95,
+"The attack target is still intact. Keep at it..."
+]
+],
+"tbz023": [
+[
+0.0,
+2.18,
+"Attack target lost!"
+]
+],
+"tbz024": [
+[
+0.0,
+3.48,
+"I'm sorry, but the mission has failed."
+]
+],
+"tbz025": [
+[
+0.0,
+2.24,
+"All units, Arrow Formation!"
+]
+],
+"tbz026": [
+[
+0.0,
+1.9,
+"All units, spread out!"
+]
+],
+"tbz027": [
+[
+0.0,
+3.02,
+"Enemy reinforcements have appeared! Be on your guard!"
+]
+],
+"tbz028": [
+[
+0.0,
+2.6,
+"Friendly units are requesting support."
+]
+],
+"tbz029": [
+[
+0.0,
+3.86,
+"Friendly units are fighting the enemy. Please support them."
+]
+],
+"tbz030": [
+[
+0.0,
+5.79,
+"Commander, the friendly units are nearly wiped out. We're the only ones left."
+]
+],
+"tbz031": [
+[
+0.0,
+3.13,
+"Commander, that's outside the combat area."
+]
+],
+"tbz032": [
+[
+0.0,
+3.98,
+"The leader's machine has left the combat area. Pulling out!"
+]
+],
+"tbz033": [
+[
+0.0,
+2.87,
+"Oh no... You pushed yourself too hard..."
+]
+],
+"tbz034": [
+[
+0.0,
+4.24,
+"Commander, the mission is complete. From now on you're permitted"
+],
+[
+4.24,
+8.35,
+"to leave the combat area. Please don't push yourself too hard."
+]
+],
+"tbz035": [
+[
+0.0,
+3.18,
+"Enemy strength is dropping. It looks like we can do it."
+]
+],
+"tbz036": [
+[
+0.0,
+2.7,
+"15 minutes of operation time left."
+]
+],
+"tbz037": [
+[
+0.0,
+3.66,
+"5 minutes of operation time left. Please hurry."
+]
+],
+"tbz038": [
+[
+0.0,
+4.9,
+"Operation time is up. I'm sorry, but we're leaving the front."
+]
+],
+"tbz039": [
+[
+0.0,
+6.18,
+"Be careful not to miss the Mideas as they pass. Let's shoot down as many as we can."
+]
+],
+"tbz040": [
+[
+0.0,
+7.93,
+"The target still seems to be hiding in this area. Find and destroy it before it gets away."
+]
+],
+"tbz041": [
+[
+0.0,
+9.73,
+"Charge in and destroy the Big Tray. Its firepower is concentrated at the front, so try to get to its side or rear."
+]
+],
+"tbz042": [
+[
+0.0,
+6.59,
+"Before the Gaws arrive, eliminate as many enemy units as you can, starting with those with the most firepower."
+]
+],
+"tbz043": [
+[
+0.0,
+5.75,
+"Our units have already passed. Now we only have to hold up the pursuing enemy"
+],
+[
+5.75,
+11.12,
+"for a set time. The city is deserted, so make good use of the buildings."
+]
+],
+"tbz044": [
+[
+0.0,
+6.12,
+"This is Jaburo, after all. Expect strong resistance, but clear away the enemy,"
+],
+[
+6.12,
+9.97,
+"find the entrance near the target and destroy it."
+]
+],
+"tbz045": [
+[
+0.0,
+7.0,
+"Before our drop units rush in, please destroy all the gun turrets and watch pillboxes in this area."
+]
+],
+"tbz046": [
+[
+0.0,
+6.88,
+"We've made it inside, at least. Next we have to find and destroy the armored hatch that leads to the next block."
+]
+],
+"tbz047": [
+[
+0.0,
+6.4,
+"Enemy units closing in fast. Defend the supplies and the Gallop, and wipe out the attackers."
+]
+],
+"tbz048": [
+[
+0.0,
+6.62,
+"The Zanzibar seems to be having trouble preparing for launch. Please keep the enemy from getting near."
+]
+],
+"tbz049": [
+[
+0.0,
+5.28,
+"We'll stay here as long as we can to buy time for the units pulling out."
+],
+[
+5.28,
+10.64,
+"The enemy's numbers are overwhelming. Please fight cautiously. Take care."
+]
+],
+"tbz050": [
+[
+0.0,
+7.16,
+"Enemy units are already deployed. Please take back the Apsaras and protect it until friendly forces arrive."
+]
+],
+"tbz051": [
+[
+0.0,
+5.48,
+"Begin the assault. Destroy the Midea that seems to be carrying the target."
+]
+],
+"tbz052": [
+[
+0.0,
+7.51,
+"Wipe out the mobile suits defending the base and capture it. Please keep damage to the facilities low."
+]
+],
+"tbz053": [
+[
+0.0,
+7.23,
+"A white... mobile suit... Commander! It's the Gundam! Be careful!"
+]
+],
+"tbz054": [
+[
+0.0,
+4.09,
+"The Gundam is destroyed! Amazing! You did it!"
+]
+],
+"tbz055": [
+[
+0.0,
+5.78,
+"Commander, clear out the enemies around the Apsaras and make contact with it."
+]
+],
+"tbz056": [
+[
+0.0,
+5.52,
+"The Apsaras is secured. Commander, please defend it until the recovery unit arrives."
+]
+],
+"tbz057": [
+[
+0.0,
+6.86,
+"Aina... It's all right. Please leave it to us. Right, Commander?"
+]
+],
+"tbz058": [
+[
+0.0,
+5.11,
+"The fighting is spreading around the Zanzibar. Please draw the enemy away."
+]
+],
+"tbz059": [
+[
+0.0,
+5.84,
+"So this is the Federation's war of numbers. We're in danger at this rate. Hold on!"
+]
+],
+"tbz060": [
+[
+0.0,
+3.63,
+"The gun turrets seem to be taking heavy damage. Please support them."
+]
+],
+"tbz061": [
+[
+0.0,
+5.72,
+"The Magella Attacks in this sector have been wiped out. Our strength is down 10%."
+]
+],
+"tbz062": [
+[
+0.0,
+3.97,
+"The Gaws have entered the combat area. Please escort them."
+]
+],
+"tbz063": [
+[
+0.0,
+3.45,
+"A Gaw has been shot down!"
+]
+],
+"tbz064": [
+[
+0.0,
+4.49,
+"The supplies are being destroyed. Please save at least one of them!"
+]
+],
+"tbz065": [
+[
+0.0,
+5.05,
+"A high energy reading... It's going to explode! Be careful!"
+]
+],
+"tbz066": [
+[
+0.0,
+6.75,
+"Oh no... Commander, it's terrible! The new mobile suit we were to attack is already running!"
+],
+[
+6.75,
+10.94,
+"Change of plan! Please destroy the new enemy mobile suit!"
+]
+],
+"tbz067": [
+[
+0.0,
+4.71,
+"Ah, the Zanzibar can't launch... Oh no..."
+]
+],
+"tbz068": [
+[
+0.0,
+3.87,
+"The Zanzibar has finished its launch preparations. Just a little more."
+]
+],
+"tbz069": [
+[
+0.0,
+4.0,
+"The Zanzibar has fired its boosters! We did it!"
+],
+[
+4.0,
+11.08,
+"\"This is the Zanzibar. Thank you! We pray that you get out safely, too! Sieg Zeon!\""
+]
+],
+"tbz070": [
+[
+0.0,
+9.7,
+"An unidentified enemy mobile suit is approaching. It's fast. It's just like... a Blue Reaper."
+]
+],
+"tbz071": [
+[
+0.0,
+5.44,
+"That's a Gundam-type mobile suit I've never seen before. Please be on your guard."
+]
+],
+"tbz072": [
+[
+0.0,
+7.13,
+"The enemy units in this sector have been destroyed. Now the Zanzibar can launch safely."
+]
+],
+"tbz073": [
+[
+0.0,
+3.61,
+"Commander, the container is empty."
+]
+],
+"tbz074": [
+[
+0.0,
+4.02,
+"This is Char Aznable of the Mad Angler Squadron. I'll support you!"
+]
+],
+"tbz075": [
+[
+0.0,
+6.18,
+"Not bad. I wish I had a pilot as good as you among my own men."
+]
+],
+"tbz076": [
+[
+0.0,
+2.52,
+"I leave this place to you. I'm counting on you!"
+]
+],
+"tbz077": [
+[
+0.0,
+4.27,
+"What's wrong? This shouldn't be the place where you die!"
+]
+],
+"tbz078": [
+[
+0.0,
+3.23,
+"Oh, for my sake..."
+]
+],
+"tbz079": [
+[
+0.0,
+3.07,
+"Oh no... Please be alive..."
+]
+],
+"tbz080": [
+[
+0.0,
+3.1,
+"How long will this war go on..."
+]
+],
+"tbz081": [
+[
+0.0,
+3.48,
+"This, too, is fate, isn't it..."
+]
+],
+"tbz082": [
+[
+0.0,
+8.73,
+"There are a great many enemies. I can't put you in danger, too. Please leave. I will blow up the Apsaras."
+]
+],
+"tbz083": [
+[
+0.0,
+4.71,
+"I understand. But please don't push yourselves too hard."
+]
+],
+"tbz084": [
+[
+0.0,
+10.41,
+"Thank you so much. We didn't lose the precious machine or the test data. So this is how you fight."
+]
+],
+"tbz085": [
+[
+0.0,
+4.14,
+"Support unit, can you hear me? The Apsaras is hit!"
+]
+],
+"tbz086": [
+[
+0.0,
+4.56,
+"This is the Apsaras. At this rate..."
+]
+],
+"tbz087": [
+[
+0.0,
+4.67,
+"Ah, hurry! The Apsaras won't last any longer!"
+]
+],
+"tbz088": [
+[
+0.0,
+5.68,
+"Boss, this is Garsky. Target detected. I'm sending you its position!"
+]
+],
+"tbz089": [
+[
+0.0,
+4.89,
+"Phew! Commander, looks like the mission's a success!"
+]
+],
+"tbz090": [
+[
+0.0,
+3.72,
+"Roger. I'll take the right rear."
+]
+],
+"tbz091": [
+[
+0.0,
+4.42,
+"All right, I'll spread out and go wild!"
+]
+],
+"tbz092": [
+[
+0.0,
+4.87,
+"Shall we teach the Federation boys what real mobile suit combat is?"
+]
+],
+"tbz093": [
+[
+0.0,
+3.4,
+"Commander, let's get this over with quickly!"
+]
+],
+"tbz094": [
+[
+0.0,
+4.77,
+"Good grief, they don't know when to give up."
+]
+],
+"tbz095": [
+[
+0.0,
+5.09,
+"Ugh. Still more coming? They never learn."
+]
+],
+"tbz096": [
+[
+0.0,
+3.76,
+"Hey, hey, you still want more?"
+]
+],
+"tbz097": [
+[
+0.0,
+4.59,
+"Argh! They just keep popping up, one after another!"
+]
+],
+"tbz098": [
+[
+0.0,
+4.62,
+"So the Federation's been saving up all this time, huh?"
+]
+],
+"tbz099": [
+[
+0.0,
+5.31,
+"Such numbers... Damn, this is nothing but brute force!"
+]
+],
+"tbz100": [
+[
+0.0,
+3.96,
+"This is Jake. Target detected. Sending you its position."
+]
+],
+"tbz101": [
+[
+0.0,
+3.14,
+"Hmph, that was nothing much."
+]
+],
+"tbz102": [
+[
+0.0,
+4.17,
+"Got it. Jake, covering the left rear."
+]
+],
+"tbz103": [
+[
+0.0,
+3.24,
+"Roger. I'll do as I like, then."
+]
+],
+"tbz104": [
+[
+0.0,
+4.0,
+"They're lucky to get lessons from us."
+]
+],
+"tbz105": [
+[
+0.0,
+3.37,
+"Commander, don't you hold me back!"
+]
+],
+"tbz106": [
+[
+0.0,
+3.84,
+"Still, they're just a bunch of amateurs."
+]
+],
+"tbz107": [
+[
+0.0,
+2.8,
+"It makes no difference how many small fry turn up."
+]
+],
+"tbz108": [
+[
+0.0,
+3.76,
+"These boys really never learn, do they, Garsky?"
+]
+],
+"tbz109": [
+[
+0.0,
+7.42,
+"Even for me, this is tough. Commander, don't make the wrong decision."
+]
+],
+"tbz110": [
+[
+0.0,
+5.19,
+"True. But there is no victory for those without conviction."
+]
+],
+"tbz111": [
+[
+0.0,
+4.36,
+"One after another, you Federation scum!"
+]
+],
+"tbz112": [
+[
+0.0,
+4.84,
+"Even the Big Tray can't take much more. One last push."
+]
+],
+"tbz113": [
+[
+0.0,
+5.56,
+"Commander, Colonel Norris of the Apsaras base has come to support us."
+]
+],
+"tbz114": [
+[
+0.0,
+5.34,
+"The Gaws are passing through the combat airspace. Please keep the enemy away from them."
+]
+],
+"tbz115": [
+[
+0.0,
+3.38,
+"It seems our air units will support us."
+]
+],
+"tbz116": [
+[
+0.0,
+5.54,
+"Friendly units approaching. They should enter the combat area in a few minutes."
+]
+],
+"tbz117": [
+[
+0.0,
+5.27,
+"Friendly units will reach the combat area in just a moment. Hold on!"
+]
+],
+"tbz118": [
+[
+0.0,
+2.96,
+"You're the only one left, Commander!"
+]
+],
+"tbz119": [
+[
+0.0,
+2.44,
+"Please get through this on your own!"
+]
+],
+"tbz120": [
+[
+0.0,
+6.42,
+"A message from the Federation: the domed buildings seem to be nuclear storage. Please be careful."
+]
+],
+"tbz121": [
+[
+0.0,
+7.51,
+"The nuclear storage is taking more damage. If it explodes, we're done for, too. Be careful!"
+]
+],
+"tbz122": [
+[
+0.0,
+6.53,
+"To get into Jaburo, we have no choice but to destroy this blast-proof armored hatch. Keep at it!"
+]
+],
+"tbz123": [
+[
+0.0,
+5.06,
+"The armor is very strong, but it should only take a little more. Don't give up!"
+]
+],
+"tbz124": [
+[
+0.0,
+4.57,
+"The mobile suits that came to intercept us in this sector seem to be wiped out."
+],
+[
+4.57,
+7.75,
+"Now we only have to find and destroy the armored hatch."
+]
+],
+"tbz125": [
+[
+0.0,
+2.17,
+"The destruction of the gun turrets is going well."
+]
+],
+"tbz126": [
+[
+0.0,
+2.71,
+"The gun turrets in this sector have been cleared."
+]
+],
+"tbz127": [
+[
+0.0,
+3.86,
+"The destruction of the watch pillboxes is going well. Keep it up..."
+]
+],
+"tbz128": [
+[
+0.0,
+2.99,
+"The watch pillboxes in this sector are wiped out!"
+]
+],
+"tbz129": [
+[
+0.0,
+4.43,
+"Now all the watch pillboxes and gun turrets in this sector are wiped out."
+],
+[
+4.43,
+9.28,
+"That should be the best possible support for the drop units' assault. Well done."
+]
+],
+"tbz130": [
+[
+0.0,
+4.38,
+"The mobile suits that came to intercept us in this sector seem to be wiped out."
+],
+[
+4.38,
+7.09,
+"That should be enough support for the drop units."
+]
+],
+"tbz131": [
+[
+0.0,
+6.23,
+"The mobile suits in this sector seem to be wiped out. Now, if we can just destroy the armored hatch..."
+]
+],
+"tbz132": [
+[
+0.0,
+6.91,
+"There's no sign of any more enemy mobile suits in this sector. That was a hard fight."
+]
+],
+"tbz133": [
+[
+0.0,
+8.45,
+"Ah! The Gallop has been destroyed! At least protect the supply containers that are left!"
+]
+],
+"tbz134": [
+[
+0.0,
+5.81,
+"I'm sorry. All the supply containers have been destroyed."
+]
+],
+"tbz135": [
+[
+0.0,
+3.32,
+"Unit 1 is wrecked. The mission has failed."
+]
+],
+"tbz136": [
+[
+0.0,
+3.45,
+"Unit 2 is wrecked. The mission has failed."
+]
+],
+"tbz137": [
+[
+0.0,
+4.5,
+"The Big Tray is confirmed destroyed. Please withdraw when the time is right."
+]
+],
+"tbz138": [
+[
+0.0,
+5.55,
+"Withdrawal request confirmed. Both of you, please return to base. That was splendid."
+]
+],
+"tbz139": [
+[
+0.0,
+6.03,
+"The main attack target is the Big Tray. Please find and destroy it quickly."
+]
+],
+"tbz140": [
+[
+0.0,
+5.89,
+"I can't believe it. I never knew the two of you were this strong. I'm moved."
+]
+],
+"tbz141": [
+[
+0.0,
+4.85,
+"Please choose your mobile suits to suit this mission."
+]
+],
+"tbz142": [
+[
+0.0,
+3.43,
+"Mobile suit team, please sortie."
+]
+],
+"tbz143": [
+[
+0.0,
+6.74,
+"Mobile suit team, sortie! Commander, please take care."
+]
+],
+"tbz144": [
+[
+0.0,
+4.04,
+"I will register you as a Zeon mobile suit pilot."
+]
+],
+"tbz145": [
+[
+0.0,
+2.55,
+"Please choose the mission for your sortie."
+]
+],
+"tbz146": [
+[
+0.0,
+2.57,
+"All units, shift to V Formation."
+]
+],
+"tbz147": [
+[
+0.0,
+3.24,
+"Garsky, moving up to the right front!"
+]
+],
+"tbz148": [
+[
+0.0,
+3.16,
+"Jake, moving to watch the left front."
+]
+]
+}

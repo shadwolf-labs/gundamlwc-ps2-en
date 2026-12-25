@@ -1,0 +1,23 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.cue
+*.xdelta
+work/
+captures/
+out/
+release/
+script/*.xlsx
+tools/xdelta3.exe
+# working notes and unrelated research scripts
+CLAUDE.md
+CLAUDE_CODE_PROMPT.md
+REVIEW_LOG.md
+docs/progress.md
+docs/PLAN.md
+tools/re/*.py
+# Python / misc
+__pycache__/
+*.pyc

@@ -1,0 +1,217 @@
+// adm: older Zeon officer
+adm00: We will show the world our cause!
+adm01: Go!
+adm04: I'll skewer you!
+adm05: Gah! I can't dodge them all!
+adm06: The Dom's armor! Curse you!
+adm07: Kh! But I must not falter!
+adm08: It still moves! I'll pay you back double!
+adm09: A tough one... but not yet!
+adm10: I won't die until I've fired my last shot!
+adm11: Wh-what an enemy! Kh... to fall halfway...
+adm13: Enemy machines sighted! Let's begin!
+adm14: Found you, mobile suit!
+adm15: Kh! I'll avenge you at once!
+adm16: What?! I won't forgive this!
+adm17: There's no time! Hurry, Commander!
+adm18: You're no match for me. Come at me all together!
+adm19: All right, have we won?
+adm20: I haven't survived this long for nothing!
+adm21: Look, over here!
+adm23: I'll shoot you down!
+adm24: Hmph, take this!
+adm25: Hmph, the latest model? But how good is the pilot?
+// aka: Mad Angler Squadron pilot
+aka00: I'll show you the pride of the Mad Angler Squadron!
+aka01: Hit!
+aka02: Stop darting about!
+aka03: Damn you!
+aka04: Take this!
+aka06: Whoa! Where did it go?!
+aka07: That's hardly any damage!
+aka08: I'm not beaten yet!
+aka09: They have weapons like that?!
+aka10: Wh-what power!
+aka12: It wasn't supposed to be like this!
+aka13: There you are! You won't get away!
+aka14: An enemy mobile suit, eh?
+aka15: I won't let you do any more!
+aka16: A-answer me! Did they get you?!
+aka17: All right! A little more and we win!
+aka18: Hm?! Did I get it?!
+aka19: That was easier than I thought.
+aka20: I've destroyed the enemy leader!
+aka22: Don't take me lightly!
+aka23: I'll finish you off!
+aka24: You insolent...!
+aka25: C-Captain Char?! No, that's impossible!
+// amr: Amuro
+amr00: Do this right, Amuro!
+amr01: Go down!!
+amr02: There!
+amr03: How's that?!
+// amr04: a cry without words (three models)
+amr06: Not yet! I've only lost my shield!
+amr07: I can still fight!
+amr08: I won't let you!
+amr09: Damn! I'm not going to lose in a place like this!
+amr10: Please, hold together!
+amr11: Move! Move, will you! Damn it!
+amr12: I'm the one who can handle the Gundam best!
+amr13: Found you!
+amr14: There?!
+amr15: They got you?! Damn it!
+amr16: Please be all right!
+amr17: I-I did it!
+amr18: One enemy mobile suit destroyed!
+amr19: Amuro, Gundam, returning to base!
+amr20: I-is it over...?
+amr21: Go!
+amr22: You won't get away!
+amr23: I'll do it! I'll do it!
+amr24: How careless of you!
+amr25: Damn Zaku!
+amr26: It's Char! I can't afford to be hit by him!
+amr27: This one's different! Its armor and power are nothing like a Zaku's!
+// ans: Anish Roffman
+ans00: All right, it's showtime!
+ans01: There!
+ans02: There you are!
+ans04: This is the finish!
+ans05: H-hey, it's nothing serious...
+ans06: Whoa! Defense is down! Not good!
+ans07: Oh! The enemy's desperate, too!
+ans08: Kh! You got me good!
+ans09: This is Anish! I'm in a bit of trouble here!
+ans10: Not yet! I can still do it!
+ans11: This is Anish! I'm out. Take care of the rest!
+ans12: This is Anish! No good! I'm ejecting!
+ans13: There they are! Commander, enemies!
+ans14: This is Anish! I found the enemy!
+ans15: You slipped up, Ensign Larry.
+ans16: Ensign Larry! Well, go on ahead and have some tea.
+ans17: This is Anish! Enemy destroyed! How about that?
+ans18: This is Anish! Enemy down! At this rate, it'll be an easy win.
+ans19: This is Anish! Enemy destroyed! How about that?
+ans20: This is Anish! Enemy down! At this rate, it'll be an easy win.
+ans21: I can see right through you!
+ans23: You've had your way long enough!
+ans24: Will this do it?!
+// bar: Bernie Wiseman
+bar00: I can't run away!
+bar01: How about this!
+bar02: There!
+bar03: Take this!!
+bar06: My shield...
+bar07: I have to be the one to do it.
+bar08: I can't lose my nerve here!
+bar09: Don't underestimate a Zaku!
+bar10: Hey! Don't be so rough on my machine!
+bar11: Is this the end...?
+bar12: Damn it!
+bar13: Here they come!
+bar14: Found you!
+bar15: Did they... get you?
+bar16: Damn, it's my fault!
+bar17: Get them before they get me, or I'm the one who's done for!
+bar18: I'm no rookie anymore!
+bar19: Ha ha ha, this is a piece of cake!
+bar20: Even a Zaku can win. It's all in how you fight.
+bar21: There!
+bar22: How's this!
+bar23: Go!
+bar24: All right, that's a good boy. Take this!
+bar25: I've got nothing against the pilot, but I'm going to take down the Gundam myself!
+// bob: Aiguille-like Zeon veteran
+bob00: I stake everything on this battle!
+bob01: There!
+bob02: Die!
+bob04: Go to sleep like a good boy!
+bob05: Wh-what?!
+bob06: Damage to the armor?!
+bob07: Th-this is nothing.
+bob08: Don't think it will be that easy!
+bob09: I must see it through. I made a promise.
+bob10: Not good. Any more than this and...
+bob11: At least I'll take you with me...
+bob12: How can this be!
+bob13: Hm? Something flickered. There!
+bob14: The enemy. So you were here.
+bob15: As I thought, this won't be simple.
+bob16: That one seems to be no ordinary pilot.
+bob17: That wasn't the commander's machine.
+bob18: One down. Victory is near!
+bob19: I-I did it! I got the commander's machine!
+bob20: With this, our long-cherished wish will be fulfilled!
+bob21: You're in the way!
+bob22: I won't let you!
+bob23: With this one shot!
+bob24: This will blow you away!
+bob25: So that's the Gundam. Accursed thing.
+// bsv: Zeon ace
+bsv00: The enemy should be around here. Let's go!
+bsv01: Why, you!
+bsv02: I'll hit it!
+bsv04: Take this!
+bsv06: M-my armor! Is it weaker than it looks?!
+bsv07: This much is still nothing!
+bsv08: Kh! That was a big hit!
+bsv09: They're resisting harder than I expected!
+bsv10: Heavy damage! Is there no backup?!
+bsv12: I'm hit! Impossible!!
+bsv13: Found you! I can't let you slip by!
+bsv14: That reading... enemy machines sighted!
+bsv15: Wh-what?! Th-they're strong!
+bsv16: Kh! They're pushing us back!
+bsv17: How's that? Did you see?
+bsv18: The enemy is still off guard. If we strike, it's now!
+bsv19: Yes! The operation is a success!
+bsv20: Leader's machine destroyed! Just as planned!
+bsv21: I'll smash you!
+bsv22: Can you dodge this?!
+bsv23: I'll break you to pieces!
+bsv24: I won't go easy on you!
+bsv25: So that's the Federation's White Devil. I can't let my guard down!
+// cha: Char Aznable
+cha00: Heh heh heh. I'll teach you that the performance of a mobile suit is not what decides a battle!
+cha01: How's that?!
+cha02: Too soft!
+cha03: Too slow!
+cha05: The balancer's gone?!
+cha06: Kh, did they get my shield?!
+cha07: Not bad!
+cha09: It's not over yet!
+cha10: This is no joke!
+cha11: I don't want to admit it.
+cha12: A direct hit? I'm ejecting!
+cha13: Found you! I am in luck.
+cha14: There!
+cha15: They got you?!
+cha17: War is merciless!
+cha18: Sorry, but I can't let you do that.
+cha19: Who do you think I am?
+cha20: This is why they call me the Red Comet.
+cha21: I won't let you!
+cha22: You will die!
+cha23: Go down!
+cha24: You are dangerous!
+cha25: Kh! Are the Federation's mobile suits monsters?
+cha26: Ha ha ha ha! It is your father's fault!
+cha27: All show!
+// crs: Christina Mackenzie
+crs00: You'd better not take a test pilot lightly.
+crs01: Hit!
+crs02: How about this!
+crs04: This is the end!
+crs05: Kh! Not yet!
+crs06: Even without a shield, the Alex's mobility will...
+crs07: Uh, you're good.
+crs08: Ugh! Now it's my turn!
+crs09: Kh, for the honor of the G-4 unit, I can't lose!
+crs10: I won't run!
+crs11: Can't I handle the Alex?
+crs12: They got me... The Alex...
+crs13: Enemy sighted!
+crs14: There! I'm attacking now!
+crs15: They got you?!
+crs16: What's wrong? Don't tell me...

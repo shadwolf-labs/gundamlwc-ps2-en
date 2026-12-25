@@ -1,0 +1,134 @@
+nim23: Face the judgment of EXAM!
+nim24: Be judged by my hand!
+nim25: EXAM need only live up to my expectations!
+nim26: EXAM System, stand by!
+// nor: Norris Packard
+nor00: A man's life is measured by what he has achieved. I shall carry out this mission splendidly!
+nor01: You're mine!
+nor02: There!
+nor04: I win!
+nor05: Heh, not bad!
+nor06: I never needed a shield!
+nor07: Hmph, is that all!
+nor08: Ha ha ha! You entertain me!
+nor09: Lady Aina, I have found the place where I shall die.
+nor10: It's about time I made my move!
+nor11: Hmph! How careless of me!
+nor12: To be beaten proves one incompetent as a soldier.
+nor13: Hmph, here they come!
+nor14: The enemy? Their numbers mean nothing!
+nor15: Hm? It seems I played around too much.
+nor16: They got you! That's what comes of being bound by gravity!
+nor17: Hmph, sorry about that.
+nor18: This is my duty as a soldier!
+nor19: You lose!
+nor20: Ha ha ha! I've won!
+nor21: You're wide open!
+nor22: Can you dodge this?!
+nor23: This is the end!
+nor24: Tremble! Cower!
+nor25: You are... Lady Aina's...
+// ral: Ramba Ral
+ral00: I, Ramba Ral, will complete my mission even with my bare hands!
+ral01: This is no Zaku, boy! No Zaku!
+ral02: Amateur! Your distance is all wrong!
+ral04: You can't dodge this!
+ral05: Y-you're good!
+ral06: I need no shield!
+ral07: H-his aim is accurate. That's what makes it easy for a computer to predict!
+ral08: You have nerve. I like that.
+ral09: Not bad! That mobile suit's pilot!
+ral11: Watch closely. This is what it means to lose a battle!
+ral12: Hamon! Forgive me!
+ral13: Hmph! Found you, mobile suit!
+ral14: Hmph, so where were you hiding?
+ral15: Oh, a daring pilot. This one is tough.
+ral16: Splendid. But I won't let you!
+ral17: You're inexperienced. I feel sorry for you, but you're mine!
+ral18: All right!
+ral19: Hamon! Get the drinks ready!
+ral20: This is Ramba Ral. Target destroyed!
+ral21: Careless fool!
+ral22: I've got you, mobile suit!
+ral23: All right, this is the end!
+ral24: You won't last at this range!
+ral25: If only I can bring this to close combat...
+ral26: Oh? Is that a mobile suit, too?
+ral27: S-so this is the Gundam!
+// rly: Larry Radley
+rly00: Well, let's begin!
+rly01: Take this!!
+rly02: You're mine!
+rly03: At this distance...!
+rly04: Don't hold it against me!
+rly05: Kh, not yet!
+rly06: Tch! Defense is down!
+rly07: Kh, what a warm welcome...
+rly08: They hit me!
+rly09: This one's pretty good!
+rly10: Veterans, every one of them.
+rly11: This is Larry. Sorry. Take care of the rest.
+rly12: It's Larry! Sorry, but I'm ejecting!
+rly13: This is Larry. Enemy machine sighted!
+rly14: This is Larry. Enemy in sight.
+rly15: Pathetic, Anish. Well, get some rest.
+rly16: What are you doing, Anish?! Though I'm having a hard time here, too.
+rly17: This is Larry. Enemy machine destroyed!
+rly18: Enemy machine destroyed! Now, who's next?!
+rly19: This is Larry. Enemy machine destroyed!
+rly20: Enemy machine destroyed! Now, who's next?!
+rly21: How's this!
+rly23: I'll show you what I can do!
+rly24: The end!
+// san: Terry Sanders Jr. (the "Reaper")
+san00: We'll win this battle and go home to the Moon!
+san01: How's that?!
+san02: Go down!
+san03: There!
+san04: I'll end it with this!
+san05: Kh, I can't let them follow up...
+san06: Hm? My shield's been destroyed?
+san07: Wh-what?!
+san08: Ooh! They caught me off guard!
+san09: I won't let them die. I won't let a single one of them die!
+san10: Not yet! Come and get me!
+san11: Strong... Aaaagh!
+san12: Wh-what an enemy...
+san13: Enemy sighted. Let's go!
+san14: An enemy mobile suit. Opening fire!
+san15: Damn... Am I... really the Reaper?!
+san16: Eject! Please! I can't take any more of this!
+san17: Got one! Come on, who's next?!
+san18: I felt that hit, but it doesn't seem to be the leader's machine.
+san19: I'm... I'm... not the Reaper!
+san20: I got the leader! D-did we win?
+san21: I won't let anyone die!
+san22: I won't let you!
+san23: Leave this to me!
+// san24: a cry without words (three models)
+san25: This one's an ace! Be careful!
+// sir: Shiro Amada
+sir00: I don't want another Side 2!
+sir01: There!
+sir02: That's what you get for coming out!
+sir06: Kh! My shield!
+sir07: I won't give up!
+sir08: So this one's a cut above me!
+sir09: I'm going to live!
+sir10: Beaten up this badly, I can't be choosy about how I fight!
+sir11: I'm a failure as a commander!
+sir12: So if I only defend, I'll lose!
+sir13: Enemies! Be careful!
+sir14: Come on, then!
+sir15: I'm pathetic... "Leave it to me"? What was I saying?!
+sir16: Damn it! Couldn't I have saved you?!
+sir17: Got one!
+sir18: Not yet! I've got to get the leader!
+sir19: If you try hard enough, you can do it!
+sir20: Is it over?!
+sir21: I'll get you!
+sir22: Go!
+sir23: I'll pay you back double!
+sir24: How's this!
+sir25: This one's an ace!
+sir26: A Skirt! It's fast!

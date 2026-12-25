@@ -1,0 +1,192 @@
+crs17: Even I can handle the Alex!
+crs18: The rest are... there!
+crs19: Nobody but a Newtype could beat this Alex!
+crs20: You did well, considering you were up against the Alex.
+crs21: No choice, then. Here I go!
+crs22: Please hit!
+crs23: This will finish it!
+crs24: I can't let you do any more!
+crs25: A Gundam? Are you Ensign Amuro?
+crs26: Unit 6... The Mudrock is finished?!
+crs27: A Gundam I don't know... It's strong... but I can't lose!
+// eig: Ford Romfellow (Gundam Unit 6)
+eig00: I'll show you what my Gundam can do!
+// eig01: a cry without words (three models)
+eig02: I'll finish you off!
+eig04: Go!!
+eig06: My armor! Damn, then I'll win with mobility!
+eig07: Kh, I won't lose!
+eig08: As if a Gundam could fall to something like that!
+eig09: Damn, what do I do...
+eig10: Wh-what?!
+eig11: I-impossible! A Gundam can't be beaten!
+eig12: Am I going down?! Why?!!
+eig13: Enemy sighted!
+eig14: Enemies? Here they come again!
+eig15: Damn! I'll pay you back for this!
+eig16: They got you?! No way!
+eig17: Enemy destroyed!
+eig18: One enemy destroyed!
+eig19: Heh! As if a Gundam could ever lose!
+eig20: Mission complete!
+eig21: How about this!
+eig22: Take this!
+eig23: Behold the power of the Gundam!
+eig24: Try and take this!
+eig25: Let's see whose Gundam is stronger!
+// fil: Philip Hughes
+fil00: Well then, shall we get going? Work, work.
+fil01: There you go!
+fil02: Got you!
+fil04: I'll finish it with this one!
+fil05: Whoops, that was close.
+fil06: Tch, my shield...
+fil07: Hey, hey, give me a break.
+fil08: Kh, the enemy's fighting back harder than I thought.
+fil09: Good grief, this has turned into a real mess.
+fil10: Kh, they're desperate, too.
+fil11: Ah, this one's had it. I'm ejecting!
+fil12: Damn, am I going to die in an iron coffin?
+fil13: Here comes the enemy.
+fil14: Tch, guess I've got no choice...
+fil15: Good grief. Well, leave the rest to me.
+fil16: Did they get you? You'll catch a cold if you sleep there.
+fil17: That's what you get for sneaking around over there.
+fil18: Enemies like these won't give me any trouble.
+fil19: Sorry. I've decided that when I die, it'll be in bed.
+fil20: Well, that's about how it's done.
+fil21: Don't be mad!
+fil23: There! You're mine!
+fil24: Don't hold it against me!
+fil25: Wh-what? The output's rising. So this is EXAM. Can anyone handle a thing like this?
+// gad: Gadem
+gad00: To think that I, from the supply corps, have to fight.
+gad01: You're green!
+gad02: Too slow!
+gad04: Take this!
+gad05: Not yet, not yet!
+gad06: Did they get my armor?!
+gad07: This much damage can be fixed in no time!
+gad08: Bah, just a scratch!
+gad09: Ooh... You're good!
+gad10: Hah, it still moves!
+gad11: To think that I would make such a blunder!
+gad12: Aagh! What a mobile suit...
+gad13: I've found the enemy! Leave this to me!
+gad14: There you are, enemy mobile suit!
+gad15: Oh, come on! What are you dawdling for?!
+gad16: They got you?! They got you, you say?!
+gad17: Ha ha ha ha! Green! You're still green!
+gad18: Heh heh heh. It's been a while since my last kill mark.
+gad19: I'm not so slow that the likes of you can beat me!
+gad20: Ha ha ha! This Zaku has come through a hundred battles!
+gad21: This is how I fight!
+gad22: Rank amateur! You don't see what's around you!
+gad23: I'll throw everything I've got at you!
+gad24: I'll bring you down with one blow!
+gad25: Is that it?! The mobile suit the Federation built!
+// gar: Garma Zabi
+gar00: Ground combat isn't to my taste, but it's a good chance to make a name for myself.
+gar01: You're mine!
+gar02: Go down!
+gar04: Just a failure after all!
+gar05: Me, losing my cool?
+gar06: Did they get my shield?
+gar07: It seems to be on a whole other level from any mobile suit so far.
+gar08: Tougher than I thought.
+gar09: Like this I can't face my sister!
+gar10: I, too, am a man of the house of Zabi!
+gar11: Glory to the Principality of Zeon!
+gar12: Icelina! Forgive me!
+gar13: Beginning my attack now!
+gar14: The enemy! The credit for this will be mine!
+gar15: It seems we must rethink our plan.
+gar16: What?! They got you?!
+gar17: We must bring down their leader and stop them...
+gar18: Did you see that?!
+gar19: I won! Icelina!
+gar20: With this, my honor is saved.
+gar21: I'll bring you down!
+gar22: Let me have my moment of glory!
+gar23: With this I'm sure to win!
+gar24: You monster! Fall! Fall!
+gar25: Curse the Federation! What a mobile suit they've built!
+gar26: Char, you set me up! Char!
+gar27: This excuse for a mobile suit is worth the Zeon Cross?!
+// gia: Gaia (Black Tri-Stars)
+gia00: Curse them, where have they crept off to?
+gia01: Not bad, mobile suit!
+gia02: We can do it!
+gia04: You can't pull off a trick like this!
+gia05: Uh! Not bad!
+gia06: Damn! My armor!
+gia07: You got me good!
+gia08: That's the Dom for you. Barely a scratch!
+gia09: That pilot is a Newtype, no doubt about it!
+gia11: W-without avenging my comrades...
+gia12: To only this many mobile suits...
+gia13: Enemy in sight! Beginning my attack now!
+gia14: There they are!
+gia15: Th-they got you?! O soul, fly to space and drift forever in joy.
+gia16: Did you take a direct hit?!
+gia17: Hmph! Too soft!
+gia18: You had the bad luck to meet me!
+gia19: This is Gaia of the Black Tri-Stars. Target destroyed!
+gia20: Ha ha ha, that's how it's done!
+gia21: Here I come!
+gia22: Take this!
+gia23: All right, I'll finish you here!
+gia24: How about this!
+gia25: Hmph! The Federation's mobile suit isn't what the rumors make it out to be!
+gia26: What?! It used me as a stepping stone?!
+gia27: Hit the mobile suit with a Jet Stream Attack!
+// gne: Gene
+gne00: Once I've earned some glory, I'll have it made.
+gne02: Take this!
+gne03: I've got to do it...
+gne04: Go down!
+gne05: M-my balance...
+gne06: Kh, my armor!
+gne07: Wh-what a mobile suit!
+gne08: Whoa! What was that just now?!
+gne09: Help me!
+gne10: Damn it, what the hell is this?!
+gne11: I-I don't want to die!
+gne13: This mobile suit's scared.
+gne14: Enemy mobile suit sighted!
+gne15: They got you already?!
+gne16: At this rate, the enemy will only...
+gne17: What a pushover.
+gne18: Heh heh, the sooner you take out an enemy, the better.
+gne19: I did it! I got the enemy!
+gne20: Now I'll get that promotion, too.
+gne21: Take this, I said!
+gne23: I'll do it. No matter how thick its armor is.
+gne24: If we're going to hit them, it's now!
+gne25: A new model? Weren't they just parts?
+// gsk: Garsky Zinobiev
+gsk00: All right, shall we begin?
+gsk01: There!
+gsk02: You're mine!
+gsk03: Too soft!
+gsk04: That ought to be the end!
+gsk05: Hey, hey, that hurts.
+gsk06: Whoa! Defense is down! Well, it's no big problem.
+gsk07: Even a bad shot hits if he fires enough, I guess.
+gsk08: You hit me? Not bad.
+gsk09: I felt that one a little!
+gsk10: Shouldn't let my guard down.
+gsk11: Sorry, Commander! I'm ejecting!
+gsk12: Boss! I blew it! I'm ejecting!
+gsk13: Boss! Enemies!
+gsk14: This is Garsky! Enemy machine sighted!
+gsk15: Jake, what happened to your usual spirit?
+gsk16: Ha ha, looks like you got careless, Jake.
+gsk17: This is Garsky. Got one. Next is...
+gsk18: It's Garsky! I took one down!
+gsk19: This is Garsky. Got one. Next is...
+gsk20: It's Garsky! I took one down!
+gsk21: Come on, come on, your guard is weak!
+gsk22: Too soft! Too soft!
+gsk23: Sorry, but it's my job.
+gsk24: Can you dodge this?!
