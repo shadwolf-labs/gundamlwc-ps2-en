@@ -7,7 +7,7 @@ with mission briefings, radio chatter and animated story scenes.
 
 Also known as: Mobile Suit Gundam Senki, Gundam Senki, 機動戦士ガンダム戦記 Lost War Chronicles.
 
-**Current version: 1.0** (25 December 2026). Download it from [Releases](../../releases/latest).
+**Current version: 1.1** (30 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -39,8 +39,8 @@ There is one patch for each edition. Use the one for your Redump image.
 
 | Your copy (Redump) | Patch |
 |---|---|
-| `Mobile Suit Gundam - Lost War Chronicles (Japan).iso` | `Gundam.Lost.War.Chronicles.PS2.English.v1.0.xdelta` |
-| `Mobile Suit Gundam - Lost War Chronicles (Japan) (Limited Box).iso` | `Gundam.Lost.War.Chronicles.PS2.English.v1.0.Limited.Box.xdelta` |
+| `Mobile Suit Gundam - Lost War Chronicles (Japan).iso` | `Gundam.Lost.War.Chronicles.PS2.English.v1.1.xdelta` |
+| `Mobile Suit Gundam - Lost War Chronicles (Japan) (Limited Box).iso` | `Gundam.Lost.War.Chronicles.PS2.English.v1.1.Limited.Box.xdelta` |
 
 Apply it to the `.iso` with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or another xdelta patcher.
 Check your image first:
@@ -73,7 +73,7 @@ numpy, on Windows (the pictures use the Windows font Trebuchet MS). This reposit
 2. `python -X utf8 -I tools/mb.py list`, then `python -X utf8 tools/xts.py dump` (lists the archives and unpacks the pictures).
 3. `python -X utf8 tools/build.py` writes the translated disc, `test_j.iso`. For the Limited Box, add
    `--edition limited --out FILE.iso`.
-4. `python -X utf8 tools/release.py v1.0 normal=test_j.iso limited=FILE.iso` makes the patches in `work/release/`.
+4. `python -X utf8 tools/release.py v1.1 normal=test_j.iso limited=FILE.iso` makes the patches in `work/release/`.
 
 The English text is in [`script/en/`](script/en/). [`NOTES.md`](NOTES.md) lists the game's formats and addresses.
 
@@ -87,4 +87,6 @@ This is an unofficial fan project, not affiliated with the rights holders. Pleas
 
 ## Version history
 
+- **1.1** (2026-12-30): fixed doubled, flickering subtitles in ten story scenes (the operators' and mechanics' last scenes
+  and the endings), and moved the subtitles of those scenes away from the edge of the screen.
 - **1.0** (2026-12-25): first release.

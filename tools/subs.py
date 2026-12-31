@@ -123,7 +123,6 @@ FG = Font(18, 256, 256, 25, 22, 512 / 640, 448 / 480)           # game: 512 x 44
 PLACE = {"ev": (250, 52, "top", 330), "bri": (256, 396, "bottom", 440), "na": (256, 396, "bottom", 440),
          "tb": (256, 396, "bottom", 440)}
 MENU = {"tbe%d" % i for i in range(137, 142)} | {"tbz%d" % i for i in range(141, 146)}    # operator lines of the menus (bottom; found in briefing.olm, title.olm); the others play in missions
-SIZE720 = {"noel09", "anie08", "rach09", "ed_e1", "ed_e2", "yuki09", "may07", "jane09", "ed_z1", "ed_z2"}    # 720-wide movies
 
 
 def place(name):
@@ -196,13 +195,12 @@ def record(items, name, movie):
         if not text:
             continue
         if movie:
-            big = name in SIZE720
-            cx, limit = (360, 600) if big else (320, 560)
+            cx, limit = 320, 560                                   # 720-wide movies too: the screen shows their left 640 columns
             hud = name[:-2] in ("tut", "demo")                     # play footage: under the TUTORIAL label, left of the pad picture
             if hud:
                 cx, limit = 220, 340
             lines = wrapn(text, f, limit, 4 if hud else 2)
-            y = 56 if hud else (480 - 40 if big else 448 - 46 if name in ("efsf", "zeon") else 448 - 24) - f.line * len(lines)
+            y = 56 if hud else (448 - 46 if name in ("efsf", "zeon") else 448 - 24) - f.line * len(lines)
         else:
             cx, y, how, limit = place(name)
             lines = wrapn(text, f, limit)
@@ -337,6 +335,7 @@ sub_movie:                          # a0 = upload chain, s0 = 0: first buffer, s
     lui a2, %hi(DYNU)
     addiu a2, a2, %lo(DYNU)
     lw t0, 0x34(s4)
+    addiu t0, t0, 63                # round up like the game (720 -> 12)
     srl t1, t0, 6                   # FBW: 10 or 12
     if s0 pages
     sll t1, t1, 16

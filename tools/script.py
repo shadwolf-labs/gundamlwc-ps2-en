@@ -12,7 +12,7 @@ def fits(t, k, mov):
     """the same limits as subs.record"""
     import subs
     if mov:
-        hud = k[:-2] in ("tut", "demo"); f, lim, n = subs.FM, 340 if hud else 600 if k in subs.SIZE720 else 560, 4 if hud else 2
+        hud = k[:-2] in ("tut", "demo"); f, lim, n = subs.FM, 340 if hud else 560, 4 if hud else 2
     else:
         f, n = subs.FG, 3; lim = subs.place(k)[3]
     lines, cur = 1, ""

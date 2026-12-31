@@ -59,4 +59,7 @@ First survey 2026-12-25 (from the Claude app, scripts in tools/survey/).
 - game.olm holds the operators' tables (gmeve_*, form_voice_name); briefing.olm and title.olm use only tbe137-141, tbz141-145.
 - na_ms = the gallery's narrator, who reads the profile text that is on the screen.
 - Loading pictures (ld_bg_*, ld_nl_*): "XTS\0", 80-byte entries, 24-bit tiles; all English already. No movie has burned-in Japanese.
+- Eleven movies are 720 x 480 (anie08, noel09, noel09t, rach09, yuki09, may07, jane09, ed_*), the rest 640 x 448. The game rounds the
+  buffer width up to 64 (720 -> FBW 12); so must sub_movie (v1.0 rounded down: doubled text). PCSX2 shows the left 640 columns only;
+  subtitles use the same place as in the 640-wide movies.
 - Save states keep the old subtitle block: after a build, start the game afresh.

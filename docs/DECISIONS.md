@@ -17,3 +17,5 @@ unattended go here, each with how to reverse it.
 7. **Gallery narration** (na_ms, 33 clips) has no subtitles: the voice reads the profile text that stands on the screen in English.
    Reverse: add the clips to script/en/.
 8. **Tutorial and demo movies**: subtitles at the top left with a box, because the game display fills the bottom. Reverse: record() in tools/subs.py.
+9. **720-wide movies** (2026-12-30): subtitles where the other movies have them (centre 320, last line ending at 424), because the right
+   80 columns lie outside the picture. Reverse: record() in tools/subs.py.
